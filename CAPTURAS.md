@@ -1,0 +1,666 @@
+# Capturas de campo a acrescentar
+
+Todas as fichas do compêndio têm imagem. Esta lista identifica os pontos sem uma vista própria nem uma imagem de tema ligada. Nos pontos com fotografia de espécie, desenho ou carta, a legenda distingue o assunto do cenário. Cada referência abre no guia com o sufixo indicado após index.html. Para ver todos os pontos, escolhe Mostrar tudo e desactiva o filtro de conteúdo perturbador.
+
+Para cada referência abaixo, regista o enquadramento do exterior com o minimapa, o caminho desde o acesso mais próximo e uma aproximação à interacção. Para as cartas, acrescenta o ponto de recolha correspondente. Para a caça, acrescenta o indicador de qualidade, a arma e o vestuário criado. Para Guarma, regista o percurso do acampamento até aos troncos e à cascata. A listagem pode incluir revelações da história.
+
+- #mapa/4 · New Hanover · Acampamentos · Horseshoe Overlook
+- #mapa/5 · New Hanover · Barras de ouro · Limpany
+- #mapa/6 · New Hanover · Povoações · Emerald Ranch
+- #mapa/11 · New Hanover · Estações · Flatneck Station
+- #mapa/12 · Ambarino · Lagos · O’Creagh’s Run
+- #mapa/13 · New Hanover · Vilas · Van Horn
+- #mapa/14 · New Hanover · Cartazes · Ellie Anne Swan
+- #mapa/15 · Lemoyne · Cartazes · Lindsey Wofford
+- #mapa/16 · West Elizabeth · Cartazes · Joshua Brown
+- #mapa/17 · West Elizabeth · Cartazes · Otis Skinner
+- #mapa/18 · New Austin · Cartazes · Joaquin Arroyo
+- #mapa/19 · Lemoyne · Cartazes · Mark Johnson
+- #mapa/20 · Lemoyne · Cartazes · Anthony Foreman
+- #mapa/21 · Lemoyne · Cartazes · Robbie Laidlaw
+- #mapa/22 · West Elizabeth · Cartazes · Elias Green
+- #mapa/23 · New Hanover · Cartazes · Benedict Allbright
+- #mapa/24 · New Austin · Cartazes · Esteban Cortez
+- #mapa/25 · West Elizabeth · Cartazes · Herman Zizendorf
+- #mapa/26 · Lemoyne · Cartazes · Camille de Millemont
+- #mapa/27 · West Elizabeth · Cartazes · Bart Cavanaugh
+- #mapa/172 · New Hanover · Pedidos de caça · Pedidos de caça · Valentine
+- #mapa/173 · West Elizabeth · Pedidos de caça · Pedidos de caça · Strawberry
+- #mapa/174 · Lemoyne · Pedidos de caça · Pedidos de caça · Rhodes
+- #mapa/175 · Lemoyne · Pedidos de caça · Pedidos de caça · Saint Denis
+- #mapa/176 · New Hanover · Pedidos de caça · Pedidos de caça · Van Horn Trading Post
+- #mapa/3597 · Ambarino · Pontos de interesse · Mysterious Hill Home
+- #mapa/3646 · West Elizabeth · Pontos de interesse · Mysterious Aztec Writing #5
+- #mapa/3647 · West Elizabeth · Pontos de interesse · Mysterious Aztec Writing #3
+- #mapa/3648 · West Elizabeth · Pontos de interesse · Mysterious Aztec Writing #1
+- #mapa/3649 · West Elizabeth · Pontos de interesse · Mysterious Aztec Writing #6
+- #mapa/3651 · West Elizabeth · Pontos de interesse · Mysterious Aztec Writing #4
+- #mapa/3652 · West Elizabeth · Pontos de interesse · Mysterious Aztec Writing #2
+- #mapa/3653 · New Hanover · Pontos de interesse · Coal Mine Writing
+- #mapa/3654 · Ambarino · Cabanas · Flattened Cabin
+- #mapa/3655 · New Hanover · Cabanas · Hani's Bethel
+- #mapa/3656 · Lemoyne · Cabanas · Old Harry Fen Shack
+- #mapa/3657 · West Elizabeth · Cabanas · Lenora View
+- #mapa/3658 · Ambarino · Cabanas · Clawson's Rest
+- #mapa/3659 · Ambarino · Cabanas · Dodd's Bluff
+- #mapa/3660 · New Hanover · Cabanas · Lucky's Cabin
+- #mapa/3661 · Ambarino · Cabanas · Fairvale Shanty
+- #mapa/3662 · Ambarino · Cabanas · Dormin Crest
+- #mapa/3663 · New Hanover · Cabanas · Ridge View Cabin
+- #mapa/3664 · New Hanover · Cabanas · Osman Grove Cabin
+- #mapa/3665 · Lemoyne · Cabanas · Old Trail Rise
+- #mapa/3666 · Lemoyne · Cabanas · Robard Farm
+- #mapa/3667 · Ambarino · Cabanas · Martha's Swain
+- #mapa/3668 · West Elizabeth · Cabanas · Vetter's Echo Cabin
+- #mapa/3669 · West Elizabeth · Cabanas · Shepherd's Rise Cabin
+- #mapa/3670 · Lemoyne · Cabanas · Bayall Edge Shack
+- #mapa/3671 · West Elizabeth · Cabanas · Bear Claw
+- #mapa/3672 · Lemoyne · Cabanas · Argil Rise Cabin
+- #mapa/3673 · Lemoyne · Cabanas · Crawdad Willies
+- #mapa/3674 · New Hanover · Cabanas · Old Greenbank Mill
+- #mapa/3675 · West Elizabeth · Cabanas · Taxidermist House
+- #mapa/3676 · Ambarino · Cabanas · Adler Ranch
+- #mapa/3677 · Lemoyne · Cabanas · Canebreak Manor
+- #mapa/3678 · New Hanover · Cabanas · MacLean's House
+- #mapa/3679 · Lemoyne · Cabanas · Trapper's Cabin
+- #mapa/3680 · New Hanover · Cabanas · Roadside Brothel
+- #mapa/3681 · New Hanover · Cabanas · Sawbone Clearing
+- #mapa/3682 · New Hanover · Cabanas · Manito Glade
+- #mapa/3683 · New Hanover · Cabanas · Reed Cottage
+- #mapa/3684 · New Hanover · Cabanas · Deer Cottage
+- #mapa/3685 · West Elizabeth · Cabanas · Lone Mule Stead
+- #mapa/3686 · West Elizabeth · Cabanas · Swadbass Point
+- #mapa/3687 · West Elizabeth · Cabanas · Tanner's Reach
+- #mapa/3688 · New Austin · Cabanas · Abandoned Mission
+- #mapa/3689 · New Austin · Cabanas · Rio del Lobo House
+- #mapa/3690 · New Austin · Cabanas · Lake Don Julio House
+- #mapa/3691 · New Austin · Cabanas · Silent Stead
+- #mapa/3692 · New Austin · Cabanas · The Scratching Post
+- #mapa/3693 · New Austin · Cabanas · Pleasance House
+- #mapa/3694 · New Austin · Cabanas · Venter's Place
+- #mapa/3695 · New Austin · Cabanas · Greenhollow
+- #mapa/3696 · New Hanover · Cabanas · Firwood Rise
+- #mapa/3697 · West Elizabeth · Cabanas · Stilt Shack
+- #mapa/3698 · New Austin · Cabanas · The Old Bacchus Place
+- #mapa/3699 · New Austin · Cabanas · Stillwater Cabin
+- #mapa/3700 · Lemoyne · Cabanas · Radley's House
+- #mapa/3701 · New Hanover · Cabanas · Fire Lookout Tower
+- #mapa/3702 · New Hanover · Cabanas · Doverhill
+- #mapa/3703 · Lemoyne · Cabanas · Compson's Stead
+- #mapa/3704 · West Elizabeth · Cabanas · Watson's Cabin
+- #mapa/3705 · New Hanover · Cabanas · Clingman
+- #mapa/3706 · Ambarino · Cabanas · Witches Cauldron
+- #mapa/3707 · New Hanover · Cabanas · Willard's Rest
+- #mapa/3708 · Ambarino · Cabanas · Cairn Lodge
+- #mapa/3709 · Ambarino · Cabanas · Planters Bawn
+- #mapa/3710 · Ambarino · Cabanas · Chez Porter
+- #mapa/3711 · Ambarino · Cabanas · Veteran's Homestead
+- #mapa/3712 · New Hanover · Cabanas · Van Horn Mansion
+- #mapa/3713 · Lemoyne · Cabanas · Houseboat
+- #mapa/3714 · Lemoyne · Cabanas · Catfish Jacksons
+- #mapa/3715 · New Hanover · Cabanas · Six Point Cabin
+- #mapa/3716 · New Hanover · Cabanas · Gill Landing
+- #mapa/3717 · New Hanover · Cabanas · Larned Sod
+- #mapa/3718 · New Hanover · Tesouros · All That Glitters - Jack Hall Gang Map 1
+- #mapa/3719 · Ambarino · Tesouros · All That Glitters - Jack Hall Gang Map 2
+- #mapa/3720 · Ambarino · Tesouros · All That Glitters - Jack Hall Gang Treasure
+- #mapa/3721 · Ambarino · Tesouros · Money Lending and Other Sins
+- #mapa/3722 · Lemoyne · Tesouros · Poisonous Trail Treasure Hunt - Map 2
+- #mapa/3723 · New Hanover · Tesouros · Poisonous Trail Treasure Hunt - Map 3
+- #mapa/3724 · New Hanover · Tesouros · Poisonous Trail Treasure
+- #mapa/3725 · Ambarino · Tesouros · Poisonous Trail Treasure Hunt - Start
+- #mapa/3726 · New Hanover · Tesouros · High Stakes Treasure Map - Map 2
+- #mapa/3727 · Ambarino · Tesouros · High Stakes Treasure Map - Map 3
+- #mapa/3728 · New Hanover · Tesouros · High Stakes Treasure
+- #mapa/3729 · New Austin · Tesouros · Otis Miller's Treasure
+- #mapa/3730 · New Hanover · Tesouros · Reed Cottage Treasure - Start
+- #mapa/3731 · New Hanover · Tesouros · Reed Cottage Treasure
+- #mapa/3732 · Lemoyne · Barras de ouro · Barra de ouro · Braithwaite Manor
+- #mapa/3733 · New Hanover · Tesouros · Le Tresor Des Morts Treasure - Start
+- #mapa/3734 · Lemoyne · Tesouros · Le Tresor Des Morts Treasure - Map 2
+- #mapa/3735 · Lemoyne · Tesouros · Le Tresor Des Morts Treasure
+- #mapa/3736 · New Austin · Tesouros · The Elemental Trail Treasure Hunt - Start
+- #mapa/3737 · New Austin · Tesouros · The Elemental Trail Treasure Hunt - Map 2
+- #mapa/3738 · New Austin · Tesouros · The Elemental Trail Treasure Hunt - Map 3
+- #mapa/3739 · New Austin · Tesouros · The Elemental Trail Treasure
+- #mapa/3740 · West Elizabeth · Tesouros · Landmarks of Riches Treasure Hunt - Start
+- #mapa/3741 · Lemoyne · Tesouros · Landmarks of Riches Treasure Hunt - Map 2
+- #mapa/3742 · Ambarino · Tesouros · Landmarks of Riches Treasure Hunt - Map 3
+- #mapa/3743 · Lemoyne · Tesouros · Landmarks of Riches Treasure Hunt - Map 4
+- #mapa/3744 · West Elizabeth · Tesouros · Landmarks of Riches Treasure
+- #mapa/3750 · Ambarino · Barras de ouro · Barra de ouro · Wapiti Indian Reservation
+- #mapa/3784 · Lemoyne · Cavalos selvagens · Kentucky Saddler
+- #mapa/3785 · Lemoyne · Cavalos selvagens · Kentucky Saddler
+- #mapa/3786 · New Hanover · Cavalos selvagens · Kentucky Saddler
+- #mapa/3787 · New Austin · Cavalos selvagens · Kentucky Saddler
+- #mapa/3788 · New Austin · Cavalos selvagens · American Paint
+- #mapa/3789 · New Hanover · Cavalos selvagens · Tennessee Walker
+- #mapa/3790 · New Hanover · Cavalos selvagens · Mustang
+- #mapa/3791 · New Hanover · Cavalos selvagens · American Thoroughbred
+- #mapa/3792 · New Hanover · Cavalos selvagens · Tennessee Walker
+- #mapa/3793 · Ambarino · Cavalos selvagens · Kentucky Saddler
+- #mapa/3794 · Ambarino · Cavalos selvagens · American Paint
+- #mapa/3795 · Ambarino · Cavalos selvagens · Tennessee Walker
+- #mapa/3796 · New Hanover · Cavalos selvagens · Morgan
+- #mapa/3797 · New Hanover · Cavalos selvagens · American Standardbred
+- #mapa/3798 · Ambarino · Cavalos selvagens · Kentucky Saddler
+- #mapa/3799 · Ambarino · Cavalos selvagens · Appaloosa
+- #mapa/3800 · Ambarino · Cavalos selvagens · Appaloosa
+- #mapa/3801 · Ambarino · Cavalos selvagens · Kentucky Saddler
+- #mapa/3802 · West Elizabeth · Cavalos selvagens · Morgan
+- #mapa/3803 · West Elizabeth · Cavalos selvagens · American Standardbred
+- #mapa/3804 · West Elizabeth · Cavalos selvagens · Kentucky Saddler
+- #mapa/3805 · West Elizabeth · Cavalos selvagens · Appaloosa
+- #mapa/3806 · West Elizabeth · Cavalos selvagens · Tennessee Walker
+- #mapa/3807 · West Elizabeth · Cavalos selvagens · Hungarian Half-Bred
+- #mapa/3808 · West Elizabeth · Cavalos selvagens · Kentucky Saddler
+- #mapa/3809 · West Elizabeth · Cavalos selvagens · Kentucky Saddler
+- #mapa/3810 · West Elizabeth · Cavalos selvagens · Morgan
+- #mapa/3811 · West Elizabeth · Cavalos selvagens · Nokota
+- #mapa/3812 · West Elizabeth · Cavalos selvagens · Morgan
+- #mapa/3813 · New Austin · Cavalos selvagens · Nokota
+- #mapa/3814 · New Austin · Cavalos selvagens · Morgan
+- #mapa/3815 · New Austin · Cavalos selvagens · American Thoroughbred
+- #mapa/3816 · New Austin · Cavalos selvagens · Tennessee Walker
+- #mapa/3817 · New Austin · Cavalos selvagens · Mustang
+- #mapa/3818 · New Austin · Cavalos selvagens · Tennessee Walker
+- #mapa/3819 · New Austin · Cavalos selvagens · Mustang
+- #mapa/3820 · New Austin · Cavalos selvagens · Tennessee Walker
+- #mapa/3821 · New Austin · Cavalos selvagens · American Paint
+- #mapa/3822 · New Austin · Cavalos selvagens · Kentucky Saddler
+- #mapa/3823 · New Austin · Cavalos selvagens · American Standardbred
+- #mapa/3824 · New Austin · Cavalos selvagens · Morgan
+- #mapa/3825 · New Austin · Cavalos selvagens · Nokota
+- #mapa/3826 · New Austin · Cavalos selvagens · Morgan
+- #mapa/3827 · New Austin · Cavalos selvagens · Nokota
+- #mapa/3828 · New Austin · Cavalos selvagens · American Standardbred
+- #mapa/3829 · New Austin · Cavalos selvagens · Hungarian Half-Bred
+- #mapa/3830 · New Austin · Cavalos selvagens · American Thoroughbred
+- #mapa/3831 · New Austin · Cavalos selvagens · Appaloosa
+- #mapa/3832 · New Austin · Cavalos selvagens · Kentucky Saddler
+- #mapa/3833 · New Austin · Cavalos selvagens · Mustang
+- #mapa/3834 · New Austin · Cavalos selvagens · Morgan
+- #mapa/3835 · New Austin · Cavalos selvagens · American Paint
+- #mapa/3836 · New Austin · Cavalos selvagens · Nokota
+- #mapa/3837 · New Austin · Cavalos selvagens · Morgan
+- #mapa/3841 · New Hanover · Cavalos selvagens · Appaloosa
+- #mapa/3842 · West Elizabeth · Cavalos selvagens · American Paint & Suffolk Punch
+- #mapa/3843 · Ambarino · Cavalos selvagens · American Paint
+- #mapa/3844 · Lemoyne · Loja de iscos · Iscos e amostras · Lagras
+- #mapa/3845 · Lemoyne · Barbeiros · Barbeiros · Saint Denis
+- #mapa/3846 · New Hanover · Barbeiros · Barbeiros · Valentine
+- #mapa/3847 · West Elizabeth · Barbeiros · Barbeiros · Blackwater
+- #mapa/3848 · Lemoyne · Talhantes · Talhantes · Saint Denis
+- #mapa/3849 · Lemoyne · Talhantes · Talhantes · Rhodes
+- #mapa/3850 · New Austin · Talhantes · Talhantes · Tumbleweed
+- #mapa/3851 · West Elizabeth · Talhantes · Talhantes · Strawberry
+- #mapa/3852 · New Hanover · Talhantes · Talhantes · Valentine
+- #mapa/3853 · West Elizabeth · Talhantes · Talhantes · Blackwater
+- #mapa/3854 · Lemoyne · Médicos · Médicos · Saint Denis
+- #mapa/3855 · New Hanover · Médicos · Médicos · Valentine
+- #mapa/3856 · West Elizabeth · Povoações · Beecher's Hope
+- #mapa/3857 · Lemoyne · Povoações · Caliga Hall
+- #mapa/3858 · New Hanover · Povoações · Cornwall Kerosene & Tar
+- #mapa/3859 · Lemoyne · Povoações · Braithwaite Manor
+- #mapa/3861 · New Hanover · Povoações · Butcher Creek
+- #mapa/3862 · Ambarino · Povoações · Wapiti Indian Reservation
+- #mapa/3863 · West Elizabeth · Povoações · Pronghorn Ranch
+- #mapa/3864 · West Elizabeth · Povoações · Manzanita Trading Post
+- #mapa/3867 · New Austin · Povoações · MacFarlane's Ranch
+- #mapa/3869 · New Austin · Povoações · Thieves Landing
+- #mapa/3870 · New Austin · Povoações · Benedict Point
+- #mapa/3871 · Lemoyne · Receptadores · Receptadores · Saint Denis
+- #mapa/3872 · Lemoyne · Receptadores · Receptadores · Rhodes
+- #mapa/3873 · New Hanover · Receptadores · Receptadores · Van Horn Trading Post
+- #mapa/3874 · New Hanover · Receptadores · Receptadores · Emerald Ranch
+- #mapa/3875 · Lemoyne · Receptadores · Receptador de cavalos · Clemens Cove
+- #mapa/3876 · Lemoyne · Lojas · Lojas · Saint Denis
+- #mapa/3877 · West Elizabeth · Lojas · Lojas · Strawberry
+- #mapa/3878 · Lemoyne · Lojas · Lojas · Rhodes
+- #mapa/3879 · New Austin · Lojas · Lojas · Tumbleweed
+- #mapa/3880 · West Elizabeth · Lojas · Lojas · Strawberry
+- #mapa/3881 · New Hanover · Lojas · Lojas · Valentine
+- #mapa/3882 · New Austin · Lojas · Lojas · Armadillo
+- #mapa/3883 · West Elizabeth · Lojas · Lojas · Blackwater
+- #mapa/3884 · Lemoyne · Armeiros · Armeiros · Saint Denis
+- #mapa/3885 · Lemoyne · Armeiros · Armeiros · Rhodes
+- #mapa/3886 · New Hanover · Armeiros · Armeiros · Valentine
+- #mapa/3887 · New Austin · Armeiros · Armeiros · Tumbleweed
+- #mapa/3888 · New Hanover · Armeiros · Armeiros · Annesburg
+- #mapa/3889 · New Hanover · Hotéis · Hotéis · Van Horn Trading Post
+- #mapa/3890 · West Elizabeth · Hotéis · Hotéis · Strawberry
+- #mapa/3891 · New Hanover · Hotéis · Hotéis · Valentine
+- #mapa/3892 · Lemoyne · Correios · Correios · Saint Denis
+- #mapa/3893 · New Hanover · Correios · Correios · Valentine
+- #mapa/3894 · West Elizabeth · Correios · Correios · Strawberry
+- #mapa/3895 · Lemoyne · Correios · Correios · Rhodes
+- #mapa/3896 · West Elizabeth · Correios · Correios · Strawberry
+- #mapa/3897 · West Elizabeth · Correios · Correios · Blackwater
+- #mapa/3898 · New Hanover · Correios · Correios · Van Horn Trading Post
+- #mapa/3899 · New Hanover · Correios · Correios · Emerald Ranch
+- #mapa/3900 · West Elizabeth · Correios · Correios · Strawberry
+- #mapa/3901 · New Austin · Correios · Correios · Benedict Point
+- #mapa/3902 · New Hanover · Correios · Correios · Annesburg
+- #mapa/3903 · Lemoyne · Salões · Salões · Saint Denis
+- #mapa/3904 · Lemoyne · Salões · Salões · Saint Denis
+- #mapa/3905 · New Hanover · Salões · Salões · Valentine
+- #mapa/3906 · Lemoyne · Salões · Salões · Rhodes
+- #mapa/3907 · West Elizabeth · Salões · Salões · Blackwater
+- #mapa/3908 · New Hanover · Salões · Salões · Valentine
+- #mapa/3909 · New Hanover · Salões · Salões · Van Horn Trading Post
+- #mapa/3910 · New Austin · Salões · Salões · Armadillo
+- #mapa/3911 · New Austin · Salões · Salões · Tumbleweed
+- #mapa/3912 · Lemoyne · Estábulos · Estábulos · Saint Denis
+- #mapa/3913 · West Elizabeth · Estábulos · Estábulos · Blackwater
+- #mapa/3914 · New Hanover · Estábulos · Estábulos · Valentine
+- #mapa/3915 · New Hanover · Estábulos · Estábulos · Van Horn
+- #mapa/3916 · West Elizabeth · Estábulos · Estábulos · Strawberry
+- #mapa/3917 · Lemoyne · Estábulos · Estábulos · Scarlett Meadows
+- #mapa/3918 · New Austin · Estábulos · Estábulos · Tumbleweed
+- #mapa/3919 · Lemoyne · Diligências · Diligências · Saint Denis
+- #mapa/3920 · New Hanover · Diligências · Diligências · Valentine
+- #mapa/3921 · New Hanover · Diligências · Diligências · Emerald Ranch
+- #mapa/3922 · Lemoyne · Diligências · Diligências · Rhodes
+- #mapa/3923 · West Elizabeth · Diligências · Diligências · Strawberry
+- #mapa/3924 · West Elizabeth · Diligências · Diligências · Blackwater
+- #mapa/3925 · New Austin · Diligências · Diligências · Tumbleweed
+- #mapa/3926 · New Hanover · Diligências · Diligências · Van Horn Trading Post
+- #mapa/3927 · New Austin · Diligências · Diligências · Armadillo
+- #mapa/3928 · New Austin · Diligências · Diligências · MacFarlane's Ranch
+- #mapa/3929 · New Hanover · Diligências · Diligências · Annesburg
+- #mapa/3930 · Ambarino · Diligências · Diligências · Colter
+- #mapa/3931 · Ambarino · Diligências · Diligências · Wapiti Indian Reservation
+- #mapa/3932 · Lemoyne · Alfaiates · Alfaiates · Saint Denis
+- #mapa/3933 · West Elizabeth · Alfaiates · Alfaiates · Blackwater
+- #mapa/3934 · New Austin · Estações · Estação · Benedict Point
+- #mapa/3935 · New Hanover · Estações · Estação · Van Horn
+- #mapa/3936 · New Hanover · Estações · Estação · Valentine
+- #mapa/3937 · New Hanover · Estações · Estação · Emerald Station
+- #mapa/3938 · Lemoyne · Estações · Estação · Rhodes
+- #mapa/3939 · Lemoyne · Estações · Estação · Saint Denis
+- #mapa/3940 · New Hanover · Estações · Estação · Annesburg
+- #mapa/3941 · West Elizabeth · Estações · Estação · Wallace Station
+- #mapa/3942 · West Elizabeth · Estações · Estação · Riggs Station
+- #mapa/3943 · Lemoyne · Armadilheiros · Armadilheiros · Saint Denis
+- #mapa/3944 · New Hanover · Armadilheiros · Armadilheiros · Butcher Creek
+- #mapa/3945 · West Elizabeth · Armadilheiros · Armadilheiros · Blackwater
+- #mapa/3946 · West Elizabeth · Armadilheiros · Armadilheiros · Manzanita Trading Post
+- #mapa/3947 · West Elizabeth · Armadilheiros · Armadilheiros · Pronghorn Ranch
+- #mapa/3961 · Lemoyne · Missões secundárias · Fundraiser
+- #mapa/3962 · New Hanover · Missões secundárias · All That Glitters - Jack Hall Gang Treasure Hunt
+- #mapa/3963 · New Hanover · Missões secundárias · The Noblest of Men, and a Woman
+- #mapa/3964 · West Elizabeth · Missões secundárias · Arcadia For Amateurs (I)
+- #mapa/3965 · New Hanover · Missões secundárias · A Test of Faith
+- #mapa/3966 · New Hanover · Missões secundárias · The Smell of the Grease Paint
+- #mapa/3967 · Lemoyne · Missões secundárias · The Mercies of Knowledge (I)
+- #mapa/3968 · Lemoyne · Missões secundárias · He's British, of Course
+- #mapa/3969 · Lemoyne · Missões secundárias · The Iniquities of History
+- #mapa/3970 · New Hanover · Missões secundárias · A Fisher of Fish
+- #mapa/3971 · West Elizabeth · Missões secundárias · Geology for Beginners
+- #mapa/3972 · New Hanover · Missões secundárias · American Dreams
+- #mapa/3973 · New Hanover · Missões secundárias · Smoking and Other Hobbies
+- #mapa/3974 · Lemoyne · Missões secundárias · A Bright Bouncing Boy (I)
+- #mapa/3975 · Lemoyne · Missões secundárias · The Artist's Way (I)
+- #mapa/3976 · Lemoyne · Missões secundárias · Idealism and Pragmatism for Beginners
+- #mapa/3977 · Lemoyne · Missões secundárias · No Good Deed
+- #mapa/3978 · Lemoyne · Missões secundárias · Help a Brother Out
+- #mapa/3979 · New Hanover · Missões secundárias · Oh, Brother
+- #mapa/3980 · Lemoyne · Missões secundárias · The Ties that Bind Us
+- #mapa/3981 · Lemoyne · Missões secundárias · Duchesses and Other Animals
+- #mapa/3982 · West Elizabeth · Missões secundárias · The American Inferno, Burnt Out
+- #mapa/3983 · Lemoyne · Missões secundárias · A Fine Night For It
+- #mapa/3984 · Ambarino · Missões secundárias · The Veteran
+- #mapa/3985 · New Hanover · Missões secundárias · The Wisdom of the Elders
+- #mapa/3986 · New Hanover · Missões secundárias · The Widow of Willard's Rest
+- #mapa/3987 · Lemoyne · Missões secundárias · Of Men and Angels
+- #mapa/3988 · Lemoyne · Missões secundárias · Brothers and Sisters, One and All
+- #mapa/3989 · New Hanover · Missões secundárias · Do Not Seek Absolution
+- #mapa/3990 · New Hanover · Missões secundárias · To the Ends of the Earth
+- #mapa/3991 · Lemoyne · Missões secundárias · Arcadia For Amateurs (IV)
+- #mapa/3992 · New Hanover · Missões secundárias · Arcadia For Amateurs (V)
+- #mapa/3993 · New Hanover · Missões secundárias · Arcadia For Amateurs (III)
+- #mapa/3994 · West Elizabeth · Missões secundárias · Arcadia For Amateurs (II)
+- #mapa/3995 · New Hanover · Missões secundárias · Oh, Brother (III)
+- #mapa/3996 · New Hanover · Missões secundárias · Oh, Brother (II)
+- #mapa/3997 · Lemoyne · Missões secundárias · The Ties That Bind Us (II)
+- #mapa/3998 · West Elizabeth · Missões secundárias · The Ties That Bind Us (V)
+- #mapa/3999 · New Hanover · Missões secundárias · A Bright Bouncing Boy (II)
+- #mapa/4000 · Lemoyne · Missões secundárias · The Artist's Way (II)
+- #mapa/4001 · Lemoyne · Missões secundárias · The Artist's Way (III)
+- #mapa/4002 · Lemoyne · Missões secundárias · The Mercies of Knowledge (II)
+- #mapa/4003 · Lemoyne · Missões secundárias · The Mercies of Knowledge (III)
+- #mapa/4004 · New Hanover · Missões secundárias · The Mercies of Knowledge (VI)
+- #mapa/4005 · New Hanover · Missões secundárias · A Better World, A New Friend
+- #mapa/4006 · Lemoyne · Blackjack · Blackjack · Rhodes
+- #mapa/4007 · New Hanover · Blackjack · Blackjack · Van Horn Trading Post
+- #mapa/4008 · West Elizabeth · Blackjack · Blackjack · Blackwater
+- #mapa/4009 · Lemoyne · Dominó · Dominó · Saint Denis
+- #mapa/4010 · New Hanover · Dominó · Dominó · Emerald Ranch
+- #mapa/4011 · West Elizabeth · Dominó · Dominó · Blackwater
+- #mapa/4012 · Lemoyne · Jogo da faca · Jogo da faca · Braithwaite Manor
+- #mapa/4013 · New Hanover · Jogo da faca · Jogo da faca · Van Horn Trading Post
+- #mapa/4014 · West Elizabeth · Jogo da faca · Jogo da faca · Strawberry
+- #mapa/4015 · New Hanover · Jogo da faca · Jogo da faca · Valentine
+- #mapa/4016 · Lemoyne · Póquer · Póquer · Braithwaite Manor
+- #mapa/4017 · Lemoyne · Póquer · Póquer · Saint Denis
+- #mapa/4018 · New Hanover · Póquer · Póquer · Valentine
+- #mapa/4019 · New Hanover · Póquer · Póquer · Blackwater
+- #mapa/4020 · New Austin · Póquer · Póquer · Tumbleweed
+- #mapa/4021 · West Elizabeth · Póquer · Póquer · Blackwater
+- #mapa/4022 · Lemoyne · Acampamentos · Clemens Point Camp
+- #mapa/4023 · New Hanover · Acampamentos · Beaver Hollow Camp
+- #mapa/4024 · Lemoyne · Acampamentos · Lakay Camp
+- #mapa/4026 · Lemoyne · Acampamentos · Shady Belle Camp
+- #mapa/4027 · West Elizabeth · Acampamentos · Pronghorn Ranch
+- #mapa/4028 · New Hanover · Segredos · UFO
+- #mapa/4029 · Lemoyne · Mistérios · Massive Dead Snake
+- #mapa/4030 · Ambarino · Mistérios · Witch's Cauldron
+- #mapa/4031 · Ambarino · Mistérios · Robot
+- #mapa/4032 · Ambarino · Mistérios · Conversation with a Giant - Starting Point
+- #mapa/4033 · Lemoyne · Segredos · Ghost Train
+- #mapa/4034 · New Hanover · Mistérios · Deformed Singer
+- #mapa/4035 · Lemoyne · Segredos · Vampire
+- #mapa/4036 · Ambarino · Mistérios · Conversation with a Giant - Cave
+- #mapa/4037 · New Austin · Mistérios · Mexico Glitch
+- #mapa/4038 · New Hanover · Mistérios · Glowing Pentagram
+- #mapa/4039 · New Hanover · Mistérios · Whiskey Tree
+- #mapa/4040 · New Hanover · Mistérios · Sheep Lover
+- #mapa/4041 · Lemoyne · Mistérios · Josiah Trelawny's House
+- #mapa/4042 · New Hanover · Mistérios · Missing Princess Poster
+- #mapa/4043 · West Elizabeth · Mistérios · Manzanita Post Mystery
+- #mapa/4044 · New Austin · Mistérios · Alchemist's House
+- #mapa/4045 · New Hanover · Mistérios · The Whispering Forest
+- #mapa/4046 · West Elizabeth · Mistérios · Taxidermy Gorilla
+- #mapa/4047 · Ambarino · Mistérios · Frozen Cattle Drive
+- #mapa/4048 · Lemoyne · Mistérios · Well
+- #mapa/4049 · New Austin · Segredos · Strange Man Portrait
+- #mapa/4050 · West Elizabeth · Segredos · UFO #2
+- #mapa/4051 · West Elizabeth · Mistérios · Blackwater Athletics Team
+- #mapa/4052 · West Elizabeth · Mistérios · Rock Painting #1
+- #mapa/4053 · West Elizabeth · Mistérios · Rock Painting #2
+- #mapa/4054 · West Elizabeth · Mistérios · Rock Painting #3
+- #mapa/4055 · West Elizabeth · Mistérios · Rock Painting #4
+- #mapa/4056 · Ambarino · Mistérios · Leader X Tree
+- #mapa/4057 · Lemoyne · Mistérios · Shallow Grave
+- #mapa/4058 · Lemoyne · Mistérios · Severed Arm
+- #mapa/4059 · Lemoyne · Mistérios · Pagan Symbols on a Tree (1/3)
+- #mapa/4060 · West Elizabeth · Mistérios · Pagan Ritual Painting
+- #mapa/4061 · Ambarino · Mistérios · New Hanover Rock Arrangement
+- #mapa/4062 · Lemoyne · Mistérios · Pagan Symbols on a Tree (2/3)
+- #mapa/4063 · New Hanover · Mistérios · Rains Fall
+- #mapa/4064 · New Hanover · Mistérios · Meteor Shower
+- #mapa/4065 · New Hanover · Mistérios · Joshua Burgess
+- #mapa/4066 · New Hanover · Mistérios · Miriam Wegner
+- #mapa/4067 · Lemoyne · Mistérios · Workers' Gravestone
+- #mapa/4068 · New Austin · Mistérios · El Presidio
+- #mapa/4069 · West Elizabeth · Mistérios · Precarious Wagon
+- #mapa/4070 · New Hanover · Mistérios · "Why" Trees
+- #mapa/4071 · West Elizabeth · Mistérios · Pagan Grave
+- #mapa/4072 · Lemoyne · Mistérios · Pagan Symbols on a Tree 3/3
+- #mapa/4073 · New Austin · Mistérios · Hanging Man & Hearse
+- #mapa/4074 · New Austin · Mistérios · Legendary Channel Catfish
+- #mapa/4075 · Lemoyne · Mistérios · Bayonet in Tree
+- #mapa/4076 · Lemoyne · Segredos · Ghosts of Bolger Glade
+- #mapa/4077 · West Elizabeth · Mistérios · Pan Tree
+- #mapa/4078 · Lemoyne · Mistérios · Tilly Jackson
+- #mapa/4079 · West Elizabeth · Mistérios · Greta Van Der Linde
+- #mapa/4080 · New Hanover · Mistérios · Chain Gang
+- #mapa/4081 · New Hanover · Mistérios · Cave Painting
+- #mapa/4082 · Lemoyne · Mistérios · Shiver Me Timbers
+- #mapa/4083 · New Austin · Mistérios · A Cowboy of No Name
+- #mapa/4084 · Lemoyne · Mistérios · Simon Pearson
+- #mapa/4085 · Lemoyne · Mistérios · Boat in Tree
+- #mapa/4086 · New Hanover · Mistérios · Mary-Beth Gaskill
+- #mapa/4087 · New Hanover · Mistérios · Lillie <3 Alfred
+- #mapa/4088 · New Austin · Mistérios · Thirsty Work
+- #mapa/4089 · West Elizabeth · Referências · Mount Shann
+- #mapa/4090 · New Hanover · Referências · Caliban's Seat
+- #mapa/4091 · Ambarino · Referências · Window Rock
+- #mapa/4092 · Ambarino · Referências · Cotorra Springs
+- #mapa/4093 · Ambarino · Referências · Barrow Lagoon
+- #mapa/4095 · New Hanover · Referências · Downes Ranch
+- #mapa/4096 · Lemoyne · Referências · Hill Haven Ranch
+- #mapa/4097 · New Hanover · Referências · Reed Cottage
+- #mapa/4098 · Lemoyne · Referências · Lonnie's Shack
+- #mapa/4099 · West Elizabeth · Referências · Black Bone Forest
+- #mapa/4100 · West Elizabeth · Referências · Beryl's Dream
+- #mapa/4101 · New Hanover · Referências · Emerald Station
+- #mapa/4102 · New Hanover · Referências · Granger's Hoggery
+- #mapa/4103 · Lemoyne · Referências · Hagen Orchards
+- #mapa/4104 · New Hanover · Referências · Fort Brennand
+- #mapa/4105 · New Hanover · Referências · Huron Glen
+- #mapa/4106 · New Hanover · Referências · Black Balsam Rise
+- #mapa/4107 · West Elizabeth · Referências · Millesani Claim
+- #mapa/4108 · West Elizabeth · Referências · Wallace Overlook
+- #mapa/4109 · West Elizabeth · Referências · Painted Sky
+- #mapa/4110 · West Elizabeth · Referências · Valley View
+- #mapa/4111 · New Austin · Referências · Pike's Basin
+- #mapa/4112 · New Austin · Referências · Cueva Seca
+- #mapa/4113 · New Austin · Referências · Ridgewood Farm
+- #mapa/4114 · New Austin · Referências · Repentance
+- #mapa/4115 · New Austin · Referências · Rattlesnake Hollow
+- #mapa/4116 · New Austin · Referências · Oddfellow's Rest
+- #mapa/4117 · New Austin · Referências · The Hanging Rock
+- #mapa/4118 · New Austin · Referências · Two Crows
+- #mapa/4119 · New Austin · Referências · Riley's Charge
+- #mapa/4120 · New Austin · Referências · Coot's Chapel
+- #mapa/4121 · New Austin · Referências · Brittlebrush Trawl
+- #mapa/4122 · West Elizabeth · Referências · Nekoti Rock
+- #mapa/4123 · West Elizabeth · Referências · Broken Tree
+- #mapa/4124 · West Elizabeth · Referências · Evelyn Miller Camp
+- #mapa/4125 · West Elizabeth · Referências · Cochinay
+- #mapa/4126 · West Elizabeth · Referências · Fort Riggs
+- #mapa/4127 · Lemoyne · Referências · Face Rock
+- #mapa/4128 · Lemoyne · Referências · Siltwater Strand
+- #mapa/4129 · Lemoyne · Referências · Copperhead Landing
+- #mapa/4130 · New Hanover · Referências · Mossy Flats
+- #mapa/4131 · Ambarino · Referências · Ewing Basin
+- #mapa/4132 · Lemoyne · Referências · Radley's Pasture
+- #mapa/4133 · Ambarino · Referências · The Loft
+- #mapa/4134 · West Elizabeth · Referências · Old Tom's Blind
+- #mapa/4135 · New Hanover · Referências · Carmody Dell
+- #mapa/4136 · Ambarino · Referências · Micah's Hideout
+- #mapa/4137 · Lemoyne · Referências · Prinz & Co
+- #mapa/4138 · New Austin · Referências · Gaptooth Breach
+- #mapa/4139 · New Austin · Referências · Solomon's Folly
+- #mapa/4140 · West Elizabeth · Referências · Beecher's Hope
+- #mapa/4141 · West Elizabeth · Referências · Hanging Dog Ranch
+- #mapa/4142 · New Hanover · Referências · Castor's Ridge
+- #mapa/4143 · New Hanover · Referências · Chadwick Farm
+- #mapa/4144 · New Hanover · Referências · Beaver Hollow
+- #mapa/4145 · Lemoyne · Referências · Macomb's End
+- #mapa/4146 · Lemoyne · Referências · Merkins Waller
+- #mapa/4147 · Lemoyne · Referências · Fishing Spot
+- #mapa/4148 · Lemoyne · Referências · Clemens Point
+- #mapa/4149 · Lemoyne · Referências · Shady Belle
+- #mapa/4150 · New Hanover · Referências · Guthrie Farm
+- #mapa/4151 · New Hanover · Ossos de dinossauro · Osso de dinossauro · 01
+- #mapa/4152 · New Hanover · Ossos de dinossauro · Osso de dinossauro · 02
+- #mapa/4153 · New Hanover · Ossos de dinossauro · Osso de dinossauro · 03
+- #mapa/4154 · New Hanover · Ossos de dinossauro · Osso de dinossauro · 04
+- #mapa/4155 · West Elizabeth · Ossos de dinossauro · Osso de dinossauro · 05
+- #mapa/4156 · Ambarino · Ossos de dinossauro · Osso de dinossauro · 06
+- #mapa/4157 · New Hanover · Ossos de dinossauro · Osso de dinossauro · 07
+- #mapa/4158 · New Hanover · Ossos de dinossauro · Osso de dinossauro · 08
+- #mapa/4159 · New Austin · Ossos de dinossauro · Osso de dinossauro · 09
+- #mapa/4160 · New Austin · Ossos de dinossauro · Osso de dinossauro · 10
+- #mapa/4161 · New Austin · Ossos de dinossauro · Osso de dinossauro · 11
+- #mapa/4162 · New Austin · Ossos de dinossauro · Osso de dinossauro · 12
+- #mapa/4163 · New Hanover · Ossos de dinossauro · Osso de dinossauro · 13
+- #mapa/4164 · Ambarino · Ossos de dinossauro · Osso de dinossauro · 14
+- #mapa/4165 · Ambarino · Ossos de dinossauro · Osso de dinossauro · 15
+- #mapa/4166 · Ambarino · Ossos de dinossauro · Osso de dinossauro · 16
+- #mapa/4167 · Ambarino · Ossos de dinossauro · Osso de dinossauro · 17
+- #mapa/4168 · Ambarino · Ossos de dinossauro · Osso de dinossauro · 18
+- #mapa/4169 · New Hanover · Ossos de dinossauro · Osso de dinossauro · 19
+- #mapa/4170 · New Hanover · Ossos de dinossauro · Osso de dinossauro · 20
+- #mapa/4171 · New Hanover · Ossos de dinossauro · Osso de dinossauro · 21
+- #mapa/4172 · New Hanover · Ossos de dinossauro · Osso de dinossauro · 22
+- #mapa/4173 · Ambarino · Ossos de dinossauro · Osso de dinossauro · 23
+- #mapa/4174 · West Elizabeth · Ossos de dinossauro · Osso de dinossauro · 24
+- #mapa/4175 · New Hanover · Ossos de dinossauro · Osso de dinossauro · 25
+- #mapa/4176 · West Elizabeth · Ossos de dinossauro · Osso de dinossauro · 26
+- #mapa/4177 · New Austin · Ossos de dinossauro · Osso de dinossauro · 27
+- #mapa/4178 · New Austin · Ossos de dinossauro · Osso de dinossauro · 28
+- #mapa/4179 · New Austin · Ossos de dinossauro · Osso de dinossauro · 29
+- #mapa/4180 · New Austin · Ossos de dinossauro · Osso de dinossauro · 30
+- #mapa/4181 · Ambarino · Apanhadores de sonhos · Apanhador de sonhos · 01
+- #mapa/4182 · Ambarino · Apanhadores de sonhos · Apanhador de sonhos · 02
+- #mapa/4183 · Ambarino · Apanhadores de sonhos · Apanhador de sonhos · 03
+- #mapa/4184 · Ambarino · Apanhadores de sonhos · Apanhador de sonhos · 04
+- #mapa/4185 · New Hanover · Apanhadores de sonhos · Apanhador de sonhos · 05
+- #mapa/4186 · Lemoyne · Apanhadores de sonhos · Apanhador de sonhos · 06
+- #mapa/4187 · New Hanover · Apanhadores de sonhos · Apanhador de sonhos · 07
+- #mapa/4188 · New Hanover · Apanhadores de sonhos · Apanhador de sonhos · 08
+- #mapa/4189 · New Hanover · Apanhadores de sonhos · Apanhador de sonhos · 09
+- #mapa/4190 · New Hanover · Apanhadores de sonhos · Apanhador de sonhos · 10
+- #mapa/4191 · New Hanover · Apanhadores de sonhos · Apanhador de sonhos · 11
+- #mapa/4192 · New Hanover · Apanhadores de sonhos · Apanhador de sonhos · 12
+- #mapa/4193 · New Hanover · Apanhadores de sonhos · Apanhador de sonhos · 13
+- #mapa/4194 · New Hanover · Apanhadores de sonhos · Apanhador de sonhos · 14
+- #mapa/4195 · New Hanover · Apanhadores de sonhos · Apanhador de sonhos · 15
+- #mapa/4196 · New Hanover · Apanhadores de sonhos · Apanhador de sonhos · 16
+- #mapa/4197 · New Hanover · Apanhadores de sonhos · Apanhador de sonhos · 17
+- #mapa/4198 · New Hanover · Apanhadores de sonhos · Apanhador de sonhos · 18
+- #mapa/4199 · New Hanover · Apanhadores de sonhos · Apanhador de sonhos · 19
+- #mapa/4200 · Lemoyne · Apanhadores de sonhos · Apanhador de sonhos · 20
+- #mapa/4201 · Ambarino · Gravuras rupestres · Gravura · 01
+- #mapa/4202 · Ambarino · Gravuras rupestres · Gravura · 02
+- #mapa/4203 · Ambarino · Gravuras rupestres · Gravura · 03
+- #mapa/4204 · New Hanover · Gravuras rupestres · Gravura · 04
+- #mapa/4205 · West Elizabeth · Gravuras rupestres · Gravura · 05
+- #mapa/4206 · West Elizabeth · Gravuras rupestres · Gravura · 06
+- #mapa/4207 · New Hanover · Gravuras rupestres · Gravura · 07
+- #mapa/4208 · Ambarino · Gravuras rupestres · Gravura · 08
+- #mapa/4209 · New Hanover · Gravuras rupestres · Gravura · 09
+- #mapa/4210 · New Hanover · Gravuras rupestres · Gravura · 10
+- #mapa/4211 · Ambarino · Sepulturas · Sepultura · 01
+- #mapa/4212 · Ambarino · Sepulturas · Sepultura · 02
+- #mapa/4213 · Ambarino · Sepulturas · Sepultura · 03
+- #mapa/4214 · Lemoyne · Sepulturas · Sepultura · 04
+- #mapa/4215 · Ambarino · Sepulturas · Sepultura · 05
+- #mapa/4216 · Lemoyne · Sepulturas · Sepultura · 06
+- #mapa/4217 · Lemoyne · Sepulturas · Sepultura · 07
+- #mapa/4218 · New Hanover · Sepulturas · Sepultura · 08
+- #mapa/4219 · Lemoyne · Sepulturas · Sepultura · 09
+- #mapa/4407 · Lemoyne · Exóticos · Ovos de jacaré · 01
+- #mapa/4408 · Lemoyne · Exóticos · Ovos de jacaré · 02
+- #mapa/4409 · Lemoyne · Exóticos · Ovos de jacaré · 03
+- #mapa/4410 · Lemoyne · Exóticos · Ovos de jacaré · 04
+- #mapa/4411 · Lemoyne · Exóticos · Ovos de jacaré · 05
+- #mapa/4412 · Lemoyne · Exóticos · Ovos de jacaré · 06
+- #mapa/4413 · Lemoyne · Exóticos · Ovos de jacaré · 07
+- #mapa/4414 · Lemoyne · Exóticos · Ovos de jacaré · 08
+- #mapa/4415 · Lemoyne · Exóticos · Ovos de jacaré · 09
+- #mapa/4416 · Lemoyne · Exóticos · Ovos de jacaré · 10
+- #mapa/4417 · Lemoyne · Exóticos · Ovos de jacaré · 11
+- #mapa/4418 · Lemoyne · Exóticos · Ovos de jacaré · 12
+- #mapa/4419 · Lemoyne · Exóticos · Ovos de jacaré · 13
+- #mapa/4420 · Lemoyne · Exóticos · Ovos de jacaré · 14
+- #mapa/4421 · Lemoyne · Exóticos · Ovos de jacaré · 15
+- #mapa/4422 · Lemoyne · Exóticos · Ovos de jacaré · 16
+- #mapa/4423 · Lemoyne · Exóticos · Ovos de jacaré · 17
+- #mapa/4424 · Lemoyne · Exóticos · Ovos de jacaré · 18
+- #mapa/4425 · Lemoyne · Exóticos · Ovos de jacaré · 19
+- #mapa/4426 · Lemoyne · Exóticos · Ovos de jacaré · 20
+- #mapa/4427 · New Hanover · Baús · Baú · 01
+- #mapa/4428 · New Hanover · Baús · Baú · 02
+- #mapa/4429 · New Hanover · Baús · Baú · 03
+- #mapa/4430 · New Hanover · Baús · Baú · 04
+- #mapa/4431 · New Hanover · Baús · Baú · 05
+- #mapa/4432 · Lemoyne · Baús · Baú · 06
+- #mapa/4433 · Lemoyne · Baús · Baú · 07
+- #mapa/4434 · Lemoyne · Baús · Baú · 08
+- #mapa/4435 · Lemoyne · Baús · Baú · 09
+- #mapa/4436 · Ambarino · Baús · Baú · 10
+- #mapa/4437 · Lemoyne · Baús · Baú · 11
+- #mapa/4438 · Ambarino · Baús · Baú · 12
+- #mapa/4439 · New Hanover · Baús · Baú · 13
+- #mapa/4440 · Ambarino · Baús · Baú · 14
+- #mapa/4441 · West Elizabeth · Baús · Baú · 15
+- #mapa/4442 · Lemoyne · Baús · Baú · 16
+- #mapa/4443 · Ambarino · Baús · Baú · 17
+- #mapa/4444 · West Elizabeth · Baús · Baú · 18
+- #mapa/4445 · New Austin · Baús · Baú · 19
+- #mapa/4446 · Lemoyne · Baús · Baú · 20
+- #mapa/4447 · New Hanover · Baús · Baú · 21
+- #mapa/4448 · Ambarino · Baús · Baú · 22
+- #mapa/4449 · West Elizabeth · Baús · Baú · 23
+- #mapa/4450 · Lemoyne · Baús · Baú · 24
+- #mapa/4451 · Lemoyne · Baús · Baú · 25
+- #mapa/4452 · West Elizabeth · Baús · Baú · 26
+- #mapa/4453 · West Elizabeth · Baús · Baú · 27
+- #mapa/4454 · Lemoyne · Baús · Baú · 28
+- #mapa/4455 · West Elizabeth · Baús · Baú · 29
+- #mapa/4456 · New Hanover · Baús · Baú · 30
+- #mapa/4457 · Lemoyne · Baús · Baú · 31
+- #mapa/4458 · Ambarino · Baús · Baú · 32
+- #mapa/4459 · New Hanover · Baús · Baú · 33
+- #mapa/4460 · New Hanover · Baús · Baú · 34
+- #mapa/4461 · New Hanover · Baús · Baú · 35
+- #mapa/4462 · West Elizabeth · Baús · Baú · 36
+- #mapa/4463 · Lemoyne · Baús · Baú · 37
+- #mapa/4464 · New Hanover · Baús · Baú · 38
+- #mapa/4465 · Lemoyne · Baús · Baú · 39
+- #mapa/4466 · New Hanover · Baús · Baú · 40
+- #mapa/4467 · West Elizabeth · Baús · Baú · 41
+- #mapa/4468 · Lemoyne · Baús · Baú · 42
+- #mapa/4469 · New Hanover · Baús · Baú · 43
+- #mapa/4470 · New Hanover · Baús · Baú · 44
+- #mapa/4471 · New Hanover · Baús · Baú · 45
+- #mapa/4472 · Lemoyne · Baús · Baú · 46
+- #mapa/4473 · New Hanover · Baús · Baú · 47
+- #mapa/4474 · Lemoyne · Baús · Baú · 48
+- #mapa/4475 · Ambarino · Baús · Baú · 49
+- #mapa/4476 · New Hanover · Baús · Baú · 50
+- #mapa/4477 · Lemoyne · Baús · Baú · 51
+- #mapa/4478 · New Hanover · Baús · Baú · 52
+- #mapa/4479 · West Elizabeth · Baús · Baú · 53
+- #mapa/4480 · Ambarino · Baús · Baú · 54
+- #mapa/4481 · Ambarino · Baús · Baú · 55
+- #mapa/4482 · New Hanover · Baús · Baú · 56
+- #mapa/4483 · West Elizabeth · Baús · Baú · 57
+- #mapa/4484 · New Hanover · Baús · Baú · 58
+- #mapa/4485 · New Hanover · Baús · Baú · 59
+- #mapa/4486 · Ambarino · Baús · Baú · 60
+- #mapa/4487 · Lemoyne · Baús · Baú · 61
+- #mapa/4488 · New Austin · Baús · Baú · 62
+- #mapa/4489 · New Austin · Baús · Baú · 63
+- #mapa/4490 · New Austin · Baús · Baú · 64
+- #mapa/4491 · New Austin · Baús · Baú · 65
+- #mapa/4492 · New Austin · Baús · Baú · 66
+- #mapa/4493 · New Austin · Baús · Baú · 67
+- #mapa/4494 · New Austin · Baús · Baú · 68
+- #mapa/4495 · New Austin · Baús · Baú · 69
+- #mapa/4496 · New Austin · Baús · Baú · 70
+- #mapa/4497 · New Austin · Baús · Baú · 71
+- #mapa/4498 · New Austin · Baús · Baú · 72
+- #mapa/4499 · New Hanover · Baús · Baú · 73
+- #mapa/4500 · Lemoyne · Baús · Baú · 74
+- #mapa/4501 · West Elizabeth · Baús · Baú · 75
+- #mapa/4502 · West Elizabeth · Baús · Baú · 76
+- #mapa/4503 · New Hanover · Baús · Baú · 77
+- #mapa/4504 · New Hanover · Baús · Baú · 78
+- #mapa/4505 · Ambarino · Baús · Baú · 79
+- #mapa/4506 · Lemoyne · Baús · Baú · 80
+- #mapa/4507 · New Hanover · Baús · Baú · 81
+- #mapa/4508 · New Austin · Baús · Baú · 82
+- #mapa/4509 · Ambarino · Baús · Baú · 83
+- #mapa/4510 · Lemoyne · Exóticos · Toca de lagostim · 01
+- #mapa/4511 · Lemoyne · Exóticos · Toca de lagostim · 02
+- #mapa/4512 · Lemoyne · Exóticos · Toca de lagostim · 03
+- #mapa/4513 · Lemoyne · Exóticos · Toca de lagostim · 04
+- #mapa/4514 · Lemoyne · Exóticos · Toca de lagostim · 05
+- #mapa/4515 · Lemoyne · Exóticos · Toca de lagostim · 06
+- #mapa/4516 · Lemoyne · Exóticos · Toca de lagostim · 07
+- #mapa/4517 · Lemoyne · Exóticos · Toca de lagostim · 08
+- #mapa/4518 · Lemoyne · Exóticos · Toca de lagostim · 09
+- #mapa/4519 · Lemoyne · Exóticos · Toca de lagostim · 10
+- #mapa/4520 · Lemoyne · Exóticos · Toca de lagostim · 11
+- #mapa/4521 · Lemoyne · Exóticos · Toca de lagostim · 12
+- #mapa/4522 · Lemoyne · Exóticos · Toca de lagostim · 13
+- #mapa/4523 · Lemoyne · Exóticos · Toca de lagostim · 14
+- #mapa/4524 · Lemoyne · Exóticos · Toca de lagostim · 15
+- #mapa/4525 · Lemoyne · Exóticos · Toca de lagostim · 16
+- #mapa/4526 · Lemoyne · Exóticos · Toca de lagostim · 17
+- #mapa/5335 · Ambarino · Barras de ouro · Comboio descarrilado · Granite Pass

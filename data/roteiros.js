@@ -51,19 +51,3 @@ const novos = [
 ]
 const artigos = base.concat(novos.map(([title,cat,pic,chapter,level,refs,sections],i)=>({id:i+31,title,cat,pic,chapter,level,refs,sections})))
 const galeriaArtigo = {1:[1,'g2572',2,'steam4',3,'pdc18'],2:[0,'g2387',1,'pdc11'],4:[3,'steam2'],5:[2,'g2386',4,'g2387'],6:[3,'ps9'],7:[2,'g2564'],8:[0,'g2353'],9:[0,'g2400',3,'g2389',4,'g2382'],10:[1,'g2397',3,'g2398'],11:[3,'g2404'],12:[0,'g2268',2,'g3708'],13:[0,'g2268',3,'g2404'],14:[1,'g3712'],15:[0,'g3712'],16:[1,'steam4'],20:[1,'g2382'],25:[3,'g2359'],31:[0,'steam2',3,'g2384',4,'g2572'],32:[0,'g2572',1,'g2387',2,'pdc11'],33:[0,'steam2',2,'g2386'],34:[0,'g2387',3,'g3710'],35:[0,'g2565'],36:[1,'g2384',2,'g2389',3,'g3712']}
-const locais = [
- ['Lake Isabella','Ambarino','Cavalo',24,13,'g3715',33,'Margem oeste do lago. Leva roupa de Inverno e guarda a arma antes da aproximação.'],
- ['Strawberry','West Elizabeth','Vila',20,51,'g2271',19,'Procura o jogo da faca na povoação e segue para oeste até Owanjila.'],
- ['Owanjila','West Elizabeth','Caça',9,48,'g2384',10,'Procura castores junto à água. A estrada para norte conduz à zona de pumas.'],
- ['Valentine','New Hanover','Vila',44,35,'g2572',1,'Estábulo, armeiro, médico, salão e estação. É uma boa base para as primeiras compras.'],
- ['Horseshoe Overlook','New Hanover','Campo',45,48,'g3712',14,'Acampamento do capítulo 2. Fica a sul de Valentine, junto à escarpa sobre o Dakota.'],
- ['Limpany','New Hanover','Tesouro',36,54,'steam4',37,'Investiga os edifícios queimados a sudoeste do acampamento.'],
- ['Emerald Ranch','New Hanover','Comércio',64,44,'steam4',2,'Após The Spines of America, entrega carroças a Seamus. Há dominó na estação próxima.'],
- ['Rhodes','Lemoyne','Vila',63,71,'g2570',20,'Para vender ouro e relógios procura o receptador nos arredores. O salão tem blackjack.'],
- ['Saint Denis','Lemoyne','Cidade',85,81,'g2571',21,'Procura o mercado e os comerciantes. Desacelera nos cruzamentos do eléctrico.'],
- ['Lagras','Lemoyne','Pesca',82,62,'g2268',13,'Compra as amostras especiais depois de conheceres Gill. Verifica a margem antes de desmontar.'],
- ['Annesburg','New Hanover','Vila',88,23,'g2283',13,'Segue para norte junto ao rio para encontrar a zona da truta lendária.'],
- ['Flatneck Station','New Hanover','Jogos',47,62,'ps9',17,'Procura a mesa de póquer no edifício. Gill fica a sudeste, junto ao lago.'],
- ['O’Creagh’s Run','Ambarino','Caça',63,21,'g2403',11,'Procura o aviso de território lendário da caçada de Hosea nas proximidades do lago.'],
- ['Van Horn','New Hanover','Jogos',88,40,'g3708',19,'Joga blackjack e procura o farol para pescar o lúcio-almiscarado lendário.']
-]

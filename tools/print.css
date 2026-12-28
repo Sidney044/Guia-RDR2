@@ -32,3 +32,17 @@ body.book:before{display:none}
 .art{height:285px;background:linear-gradient(#211e1800,#211e1899),url(../assets/atlas.svg) center/cover;margin:50px -17mm 22px;background-size:cover}
 .front h1{font-size:39px;color:#fcf3de}
 .front .num{font-size:17px}
+
+.sheet .campoMap img{aspect-ratio:4/3}
+.campoMap svg,.grelhaLivro>div{width:100%;height:100%;position:absolute;inset:0}
+.campoMap b{font:700 12px/16px barlow-condensed;width:18px}
+.grelhaLivro>div{display:grid;grid-template-columns:repeat(12,1fr);grid-template-rows:repeat(9,1fr)}
+.grelhaLivro b{position:static;transform:none;width:auto;background:none;border:1px solid #59351577;border-radius:0;text-shadow:0 0 2px #fff;color:#241708;text-align:left;padding:3px}
+.sheet .printRow{display:grid;grid-template-columns:148px 1fr;gap:15px;align-items:center;padding:10px 0;border-bottom:1px solid #c9b48e;margin:0;min-height:133px}
+.sheet .printRow img{height:106px;object-fit:contain;background:#2e2922}
+.sheet .printRow p{font-size:13px;line-height:1.4}
+.sheet .printRow h3{margin-top:0}
+.sheet .territorio img{height:210px;margin:10px 0}
+.legendas .task{display:block;line-height:1.35}
+.legendas .task strong{color:#9a3021}
+.art{background-image:linear-gradient(#211e1800,#211e1899),url(../tmp/pdfs/mapa.jpg)}

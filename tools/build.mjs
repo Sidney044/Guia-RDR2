@@ -19,7 +19,7 @@ const v=JSON.parse(read('package.json')).version
 fs.mkdirSync('entrega',{recursive:true})
 const save=(n,obj)=>fs.writeFileSync('entrega/'+n+'-v'+v+'.zip',zipSync(obj,{level:5}))
 const extras={}
-for(const file of ['README.md','PROGRESSO.md','CHANGELOG.md','CREDITOS.md','package.json','package-lock.json','.gitignore','.gitattributes','.github/workflows/versao.yml'])if(fs.existsSync(file))extras[file]=read(file)
+for(const file of ['README.md','CAPTURAS.md','PROGRESSO.md','CHANGELOG.md','CREDITOS.md','package.json','package-lock.json','.gitignore','.gitattributes','.github/workflows/versao.yml'])if(fs.existsSync(file))extras[file]=read(file)
 for(const f of fs.readdirSync('tools'))extras['tools/'+f]=read('tools/'+f)
 save('Guia-portatil',{...all,'INSTRUCOES.txt':Buffer.from('Extrai a pasta inteira. Abre index.html no Edge, Brave ou Chrome. Os livros ficam na pasta livros. Usa a roda dentada para exportar as notas e o progresso. Para instalar a app, consulta o README do projecto.'),...extras['CREDITOS.md']?{'CREDITOS.md':extras['CREDITOS.md']}:{} })
 save('Guia-projecto',{...all,...extras})

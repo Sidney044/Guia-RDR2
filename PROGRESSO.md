@@ -1,25 +1,34 @@
-# Estado da edição 0.2.0
+# Edição 0.3.0
 
-## Disponível
+## Compêndio do Modo História
 
-- 38 guias em nove temas, 52 capturas do Modo História, 13 roteiros e 18 metas de aprendizagem.
-- 108 entradas de missões por capítulo, com algumas partes agrupadas, e 90 desafios em nove categorias.
-- Tabelas e ferramentas para seis armas, seis pelagens, vinte animais comuns, dezasseis lendários, treze peixes lendários, sete bolsas, seis receitas e póquer.
-- Mapa esquemático com catorze destinos, pesquisa, ampliação, deslocação, visitas e rota pessoal.
-- Tema de papel e tema escuro, notas, pesquisa, favoritos, histórico, modos de spoilers, cópias JSON e leitura portátil.
-- PDF integral de 62 páginas, edição sem spoilers de 54, atlas de 4 e listas de 13. Incluem texto e tabelas. As fotografias ficam na aplicação.
+A aplicação inclui as oito colecções. Cada ficha tem imagem, instruções em português, referências, favorito e registo de descoberta.
 
-## Testes de 28 de Dezembro de 2026
+| Colecção | Entradas | Conteúdo |
+| --- | ---: | --- |
+| Animais | 178 | Identificação, habitat, aproximação, equipamento, materiais e venda quando há informação. Inclui 16 caçadas lendárias. |
+| Peixes | 30 | 15 comuns, 13 para enviar a Gill e dois ligados a missões. |
+| Plantas | 43 | Reconhecimento, recolha, uso e zonas do atlas. |
+| Cavalos | 19 | 71 fichas de pelagem, incluindo recompensas e bónus de edição. |
+| Armas | 64 | Obtenção, acesso, munição, indicações de utilização e comparação. |
+| Equipamento | 79 | Bolsas, acessórios, talismãs, amuletos e utensílios. |
+| Gangues | 6 | Território e formas de lidar com os encontros. |
+| Cartas | 144 | 12 séries, imagens individuais, pistas e destinos. |
 
-- Edge em Windows, em perfil de teste. Abertura da edição portátil pelo sistema de ficheiros. Navegação por 58 vistas offline em larguras de 320, 390, 768, 1024, 1280, 1366 e 1920 píxeis, com detecção de erros JavaScript e de deslocamento horizontal.
-- Teste de instalação do service worker, leitura dos recursos em cache sem rede, pesquisa, filtros, favoritos, notas, exportação e importação, revelação de soluções, listas, mapas, exercícios, selecção de montadas, entregas e receitas.
-- Auditoria dos 38 artigos, ficheiros de imagem, identificadores e marcadores. Texto das secções comparado com os PDF relevantes. Contagem das ligações do índice e revisão visual de uma amostra de páginas.
-- Correcções de máscara tipográfica em ficheiros locais, pesquisa de peles perfeitas, selector de mapa, menu móvel e proporções do atlas.
+São 563 registos quando cada raça conta uma vez e 615 fichas ao contar as pelagens separadamente. Os bónus e requisitos podem variar com a edição do jogo. Os números do guia medem o que assinalaste. Para os 100% oficiais consulta Pausa › Progresso › Conclusão total.
 
-## Limites e continuidade
+## Atlas
 
-O catálogo e os trajectos são uma selecção. Faltam fichas exaustivas do compêndio, guias individuais com medalhas para todas as missões, valores de venda por espécie, expansão do atlas e revisão factual completa. Os marcadores indicam zonas relativas. A rota guarda a ordem das paragens. Não calcula caminhos do jogo. As percentagens medem itens assinalados no guia.
+A cartografia do continente tem 5 351 pontos ou zonas em 50 categorias. Inclui 30 ossos de dinossauro, 10 gravuras, 20 apanhadores de sonhos, 9 sepulturas, 144 cartas, 57 pontos de interesse e 187 zonas de orquídeas. Os 14 marcadores de peixes lendários incluem o lúcio de Hamish. O peixe-gato de Gill é narrativo.
 
-Faltam sequências de capturas próprias para o interior do gabinete do xerife em Limpany, a caixa e a barra, as pistas de Jack Hall, o indicador de três estrelas, o receituário de Pearson, as pelagens por raça, as fichas individuais das armas, ecrãs de configurações e mapas de cada coleccionável. As imagens de ambiente têm legenda e não indicam por si só o local exacto.
+Usa «Todas as categorias» ou pesquisa pelo nome. Os números em círculos indicam grupos. Selecciona um grupo para ampliar. Usa a lista para pontos sobrepostos. Em Preferências, «Mostrar tudo» revela as localizações protegidas. O filtro de conteúdo perturbador é independente. Uma entrada da rota pode ficar temporariamente oculta com os filtros de spoilers. Os primeiros 14 identificadores mantêm a ordem antiga para conservar rotas e visitas.
 
-A instalação física em Android, a execução em iOS e as medições de desempenho no computador do jogador estão por validar. A versão actual usa localStorage para o perfil e Cache Storage para a instalação integral. Não há sincronização entre aparelhos, pacotes offline por capítulo ou EPUB. A impressão do artigo usa o navegador.
+As estradas são referências de orientação. O território atribuído pela via próxima pode ser impreciso numa fronteira. A água é esquemática e a linha entre paragens indica apenas a ordem. O capítulo é uma sugestão de planeamento, salvo quando a ficha explica um requisito. As zonas de animais não garantem a presença de uma variante. Estão identificados os habitats adicionais inferidos de RDOMap. Guarma tem uma secção ilustrada independente, com referências de terreno para as sete espécies exclusivas, sem coordenadas inventadas no continente.
+
+As 737 imagens locais incluem capturas, desenhos do diário, cartas e ícones do jogo. Nem todos os destinos possuem uma fotografia própria. A [lista de capturas](CAPTURAS.md) regista os 660 pontos sem imagem associada. Uma carta ou uma fotografia de espécie ajuda a identificar o objecto procurado e não representa o local exacto da descoberta. Algumas acções ainda beneficiariam de sequências fotográficas feitas na própria partida. Os preços são referências e dependem da condição da peça, da edição e dos descontos. Os sinais de travessão nos gráficos indicam valores indisponíveis ou inaplicáveis.
+
+## Validação
+
+Os testes cobrem pesquisa, perfis e importação de dados antigos, rotas, favoritos, consulta de cartas, fichas, controlos, comparadores, listas e leitura offline. A auditoria verifica imagens locais, contagens por categoria, referências internas, ligações do índice e texto dos artigos nos livros. A validação de ecrãs usa Edge em Windows com sete larguras de 320 a 1920 píxeis. A instalação física em Android ou iOS e a verificação de cada ponto numa partida continuam por confirmar.
+
+O progresso fica no navegador. Exporta-o antes de mudares de perfil ou de dispositivo. As funcionalidades de outras áreas, como roteiros individuais de medalha por missão e EPUB, não fazem parte desta actualização.

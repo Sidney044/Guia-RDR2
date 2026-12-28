@@ -24,7 +24,7 @@ const perfil=(v={})=>{
  const val=v[key]
  if(typeof val!==typeof p[key]||val===null||Array.isArray(val)!==Array.isArray(p[key]))throw Error()
  if(Array.isArray(val)){
- if(val.length>3000||val.some(x=>key==='checks'?typeof x!=='string'||!/^[a-z0-9-]{1,60}$/i.test(x):key==='ingredientes'?!receitas.some(r=>r.slice(2).includes(x)):!Number.isInteger(x)||x<0||x>=(key==='rota'?locais.length:key==='sacos'?bolsas.length:artigos.length+1)))throw Error()
+ if(val.length>20000||val.some(x=>key==='checks'?typeof x!=='string'||!/^[a-z0-9-]{1,60}$/i.test(x):key==='ingredientes'?!receitas.some(r=>r.slice(2).includes(x)):!Number.isInteger(x)||x<0||x>=(key==='rota'?marcadores.length:key==='sacos'?bolsas.length:artigos.length+1)))throw Error()
  p[key]=[...new Set(val)]
  }else if(typeof val==='object'){
  for(const [k,x] of Object.entries(val)){

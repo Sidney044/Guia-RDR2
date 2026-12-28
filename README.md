@@ -1,6 +1,6 @@
 # Guia do Oeste · Red Dead Redemption 2
 
-Webapp em português de Portugal para consultar durante o Modo História. Inclui 38 guias, 52 capturas reais do jogo, um mapa esquemático, comparadores, listas e quatro PDF. É um projecto independente de fãs para uso pessoal e não comercial.
+Webapp em português de Portugal para consultar durante o Modo História. Inclui 38 guias, 615 fichas ilustradas, 737 imagens locais, um atlas com 5 351 pontos e zonas, comparadores, listas e quatro PDF. É um projecto independente de fãs para uso pessoal e não comercial.
 
 ## Começar
 
@@ -10,11 +10,17 @@ Para uma aplicação instalável, serve os ficheiros a partir de HTTPS ou execut
 
 As preferências, os locais visitados, as notas, os favoritos e as listas ficam guardados no navegador. Antes de mudar de aparelho, pasta, endereço ou perfil, usa a roda dentada para exportar o JSON. A importação pede confirmação antes de substituir os dados. A aplicação não lê gravações do jogo.
 
+## Explorar
+
+Abre o Compêndio e escolhe uma das oito colecções. Pesquisa em português ou inglês. Dentro de uma ficha, amplia a fotografia, marca a descoberta ou segue para o mapa. Para ver as pistas protegidas usa «Mostrar pistas e desbloqueios» ou as preferências de spoilers. O comparador fica no fim das listas de armas e cavalos.
+
+No atlas, pesquisa o nome do local ou selecciona uma camada. Amplia os grupos de pontos e consulta a indicação de direcção em cada ficha. Usa o marcador para guardar o local ou adiciona uma paragem à rota. A roda do rato amplia em redor do ponteiro. No telemóvel usa os botões de zoom. No teclado, foca o mapa e usa as setas, mais e menos.
+
 ## Biblioteca
 
 - [Guia integral](livros/guia.pdf) com os textos desta edição, tabelas e listas
 - [Leitura sem spoilers](livros/sem-spoilers.pdf) sem soluções nem lista de missões
-- [Atlas](livros/atlas.pdf) com 14 destinos e legenda
+- [Atlas](livros/atlas.pdf) com mapas numerados, regiões e quadrículas de fauna e flora
 - [Listas para imprimir](livros/listas.pdf) com os objectivos da campanha
 
 ## Desenvolvimento
@@ -32,7 +38,7 @@ npm test
 
 O comando start fica activo até Ctrl+C. Executa os restantes comandos num segundo terminal. O build actualiza o manifesto de cache, o service worker, a aplicação em dist e os ZIP em entrega. O comando book usa o navegador para paginar os conteúdos. O auditor extrai o texto dos quatro PDF e compara cada secção dos artigos com os dados de origem. O teste inicia o seu próprio servidor efémero.
 
-Edita os artigos em data/guia.js ou data/roteiros.js sem reutilizar identificadores. As fichas estão em data/catalogo.js, as listas em data/desafios.js e as legendas em data/imagens.js. Coloca as fotografias WebP em assets/fotos com o mesmo nome das chaves. Para reconstruir as fontes, ícones e texturas, usa `node tools/assets.mjs`. A gestão do perfil e pesquisa fica em js/estado.js.
+Edita os artigos em data/guia.js ou data/roteiros.js sem reutilizar identificadores. As fichas ilustradas estão em data/fichas.js e os destinos em data/atlas.js. Conserva os identificadores e a ordem dos destinos ao acrescentar locais. Os dados das ferramentas estão em data/catalogo.js, as listas em data/desafios.js e as legendas em data/imagens.js. Coloca as fotografias WebP em assets/fotos com o mesmo nome das chaves. Para reconstruir as fontes, ícones e texturas, usa `node tools/assets.mjs`. A gestão do perfil e pesquisa fica em js/estado.js.
 
 ## Versões
 

@@ -1,20 +1,11 @@
-const toolsMenu={armas:'Armas',cavalos:'Cavalos',caca:'Caça',lendarios:'Animais lendários',peixes:'Pesca',bolsas:'Bolsas',cozinha:'Receitas',controlos:'Controlos',poquer:'Póquer'}
+const toolsMenu={indice:'Colecções',fauna:'Animais',armas:'Armas',cavalos:'Cavalos',peixes:'Peixes',plantas:'Plantas',equipamento:'Equipamento',gangues:'Gangues',cartas:'Cartas',caca:'Caça rápida',lendarios:'Lendários',bolsas:'Bolsas',cozinha:'Receitas',controlos:'Controlos',poquer:'Póquer'}
 const goalsMenu={metas:'Metas',roteiros:'Roteiros',missoes:'Missões',desafios:'Desafios',total:'Conclusão a 100%',leituras:'Leituras'}
 const toolName=t=>({mapa:'Abrir mapa',progresso:'Abrir metas','compendio/armas':'Comparar armas','compendio/cavalos':'Comparar cavalos','compendio/caca':'Escolher a arma por espécie','compendio/bolsas':'Calcular materiais','compendio/cozinha':'Calcular receitas','compendio/poquer':'Treinar combinações'}[t]||'Consultar '+(toolsMenu[t.split('/')[1]]||goalsMenu[t.split('/')[1]]).toLowerCase())
 const tabs=(obj,active)=>`<nav class="tabs">${Object.entries(obj).map(([k,t])=>`<a href="#${page}/${k}" ${active===k?'aria-current="page"':''}>${t}</a>`).join('')}</nav>`
 const opcoes=(rows,val)=>opt(rows.map(r=>r[0]),val)
-let comparacao=[0,1],especie=0,mao=0
+let especie=0,mao=0
 const peixes=[['Bluegill','Sul de Clemens Point','Lago'],['Perch','Elysian Pool','Lago'],['Smallmouth Bass','Owanjila','Lago'],['Sockeye Salmon','Lake Isabella','Lago'],['Chain Pickerel','Dakota River, a noroeste de Flatneck','Rio'],['Lake Sturgeon','Ponte a sul de Saint Denis','Rio'],['Muskie','Farol de Van Horn','Rio'],['Steelhead Trout','Cascata a norte de Annesburg','Rio'],['Bullhead Catfish','Ilha de Sisika','Rio'],['Longnose Gar','Noroeste de Lakay','Pântano'],['Rock Bass','Aurora Basin','Lago'],['Redfin Pickerel','Stillwater Creek','Lago'],['Largemouth Bass','San Luis River','Rio']]
 const lendarios=[['Veado macho','Black Bone Forest'],['Urso','O’Creagh’s Run'],['Bisonte branco','Lake Isabella'],['Carneiro','Cattail Pond'],['Lobo','Cotorra Springs'],['Uapiti','A leste de Bacchus Station'],['Alce','Brandywine Drop'],['Castor','Sul de Elysian Pool'],['Javali','Bluewater Marsh'],['Raposa','Mattock Pond'],['Coiote','A noroeste de Rhodes'],['Jacaré','Bayou Nwa, após a missão de caça no pântano e o avanço para o capítulo 6'],['Pantera Giaguaro','Sul de Bolger Glade, Mestre Caçador 10'],['Puma','Gaptooth Ridge'],['Antilocapra','Rio Del Lobo Rock'],['Bisonte Tatanka','A sudeste de MacFarlane’s Ranch']]
-function fichas(k){
- const {labels,rows}=catalogos[k]
- return heading('Comparar '+k,link(k==='armas'?'artigo/8':'artigo/5','Ler guia'))+`<p>Escala de 0 a 100 do GTABase. Valores de referência antes de melhorias. ${k==='armas'?'Preços de catálogo do Modo História, sem descontos.':'A coragem não tem uma classificação confirmada.'}</p><div class="duo compare">${comparacao.map((id,j)=>{
- const [nome,valores,desc,local,slug]=rows[id]
- return `<div class="paper"><select aria-label="${k} · opção ${j+1}" data-compare="${j}">${opcoes(rows,id)}</select>
- <p>${desc}</p>${labels.map((s,i)=>`<span>${s}<b>${valores[i]}</b></span>${progress(valores[i],100)}`).join('')}
- <p>${local}</p><a class="more" target="_blank" rel="noreferrer" href="https://www.gtabase.com/red-dead-redemption-2/${k==='armas'?'weapons':'horses'}/${slug}">Ficha GTABase ${ic('external-link')}</a></div>`
- }).join('')}</div>`
-}
 function peles(){
  const total={}
  for(const i of user.sacos)for(const id of [0,...bolsas[i].slice(2)])total[id]=(total[id]||0)+1
@@ -31,10 +22,9 @@ function cozinha(){
  }).join('')}</div></div>`
 }
 function caca(){
- const [nome,en,onde,arma,pic]=animais[especie]
- return heading('Peles de três estrelas',link('artigo/9','Aprender a caçar'))+`<div class="duo"><div class="paper"><select aria-label="Animal" id="animal">${opt(animais.map(x=>x[0]+' · '+x[1]),especie)}</select><h3>${nome} · ${en}</h3>
- <p>${ic('map-pin')} ${onde}</p><h3>${arma}</h3><p>${municao[arma]}.</p><p>Estuda o animal com binóculos. Confirma as três estrelas e a arma no Compêndio do jogo. Faz um só disparo na zona vital.</p>
- ${link('compendio/bolsas','Calcular peles')}</div>${pic?photo(pic):`<div class="paper"><h3>Antes do disparo</h3><p>Aproxima-te agachado e deixa o vento levar o teu cheiro para longe do alvo. Se houver vegetação à frente, muda de posição.</p>${link('artigo/10','Guia por espécie')}</div>`}</div>`
+ const rows=coleccao('fauna').filter(a=>a.lg==null)
+ const a=rows[especie]
+ return heading('Arma e munição por espécie',link('artigo/9','Aprender a caçar'))+`<div class="duo"><div class="paper"><select aria-label="Animal" id="animal">${opt(rows.map(a=>esc(a.n+' · '+a.en)),especie)}</select><h3>${esc(a.n)}</h3><p>${esc(a.info[0][1])}</p><h3>${a.w}</h3><p>${a.info[3][1]}</p><div class="actions">${link(fichaUrl(a),'Abrir ficha')}${link('compendio/bolsas','Calcular peles')}</div></div>${albumFoto(a)}</div>`
 }
 function control(){
  return heading('Controlos essenciais',link('artigo/3','Ver guia'))+`<label>Dispositivo <select data-pref="device">${opt(dispositivos,user.device)}</select></label>
@@ -68,8 +58,9 @@ function cartas(){
  <div class="actions">${pokerHands.map(([x],i)=>btn('resposta:'+i,x,'','btn')).join('')}</div><p id="feedback" aria-live="polite"></p>${btn('nova','Exercício seguinte','arrow-right','btn primary')}</section>`
 }
 function ferramentas(){
- const k=Object.hasOwn(toolsMenu,param)?param:'armas'
- const pages={armas:()=>fichas(k),cavalos:()=>fichas(k),caca,lendarios:()=>listaEspecial(false),peixes:()=>listaEspecial(true),bolsas:peles,cozinha,controlos:control,poquer:cartas}
+ const k=Object.hasOwn(toolsMenu,param)?param:'indice'
+ if(k==='indice'||k==='lendarios'||Object.hasOwn(secoes,k))return paginasCampo(k)
+ const pages={caca,lendarios:()=>listaEspecial(false),peixes:()=>listaEspecial(true),bolsas:peles,cozinha,controlos:control,poquer:cartas}
  return cover('Compêndio','Compara equipamentos, planeia a caçada e pratica à mesa.','g2388')+`<div class="wrap zone">${tabs(toolsMenu,k)}${pages[k]()}</div>`
 }
 
@@ -96,60 +87,12 @@ function contar(){
  const [n,max]=stats($('main'));$('#resumo').innerHTML=`<b>${n} / ${max} · ${Math.round(n/max*100)}%</b> desta lista${progress(n,max)}`
  }
 }
-let zoom=1,local=3,filtroMapa='',tipoMapa='',dx=0,dy=0
-function pontos(){
- return locais.map((r,i)=>[...r,i]).filter(([n,reg,t])=>(!tipoMapa||tipoMapa===t)&&limpar(n+' '+reg).includes(limpar(filtroMapa))&&(t!=='Tesouro'||user.spoiler>=2))
-}
-function mapaDetalhe(){
- const r=locais[local]
- if(!r||!pontos().find(a=>a[8]===local))return '<p>Selecciona um local no mapa ou na lista.</p>'
- const [nome,reg,t,x,y,pic,id,desc]=r
- return `<button class="localfoto" data-act="foto:${pic}">${imagem(pic,fotos[pic])}</button><small>${reg} · ${t}</small><h3>${nome}</h3><p>${desc}</p>${link('artigo/'+id,'Abrir guia')}${check('v'+local,'Já visitei')}${btn('rota',user.rota.includes(local)?'Retirar da rota':'Adicionar à rota','route','btn')}`
-}
-function atlas(){
- if(!pontos().some(x=>x[8]===local))local=pontos()[0]?.[8]??-1
- return `<div class="wrap zone"><div class="heading"><h2>Mapa do Oeste</h2><i></i>${link('livros','Atlas em PDF')}</div><p>Esquema de orientação sem escala. Arrasta o mapa ou escolhe um destino. Os tesouros seguem a preferência de spoilers.</p><div class="filters"><label class="input">${ic('search')}<input id="buscarMapa" value="${esc(filtroMapa)}" type="search" placeholder="Local ou região…" aria-label="Pesquisar local ou região"></label>
- <select id="tipoMapa" aria-label="Tipo de local"><option value="">Todos os locais</option>${[...new Set(locais.map(x=>x[2]))].map(t=>`<option ${t===tipoMapa?'selected':''}>${t}</option>`).join('')}</select><select id="local" aria-label="Ir para local"></select></div>
- <div class="atlas"><div class="mapFrame"><div id="mapa"><div id="pins"></div></div><div class="mapButtons">${btn('zoom','Ampliar mapa','plus')}${btn('out','Reduzir mapa','minus')}${btn('centrar','Repor mapa','refresh-cw')}</div></div><div class="paper" id="detalhe"></div></div>
- ${heading('A minha rota')}<div class="actions">${user.rota.filter(id=>locais[id][2]!=='Tesouro'||user.spoiler>=2).map((id,i)=>btn('pin:'+id,(i+1)+' · '+locais[id][0],'map-pin','btn')).join('')||'<p>Adiciona um local para começar a planear a viagem.</p>'}</div></div>`
-}
-function posicionar(){
- const frame=$('.mapFrame')
- dx=Math.min(0,Math.max(dx,frame.clientWidth-$('#mapa').offsetWidth*zoom))
- dy=Math.min(0,Math.max(dy,frame.clientHeight-$('#mapa').offsetHeight*zoom))
- $('#mapa').style.transform=`translate(${dx}px,${dy}px) scale(${zoom})`
- $('#mapa').style.setProperty('--rev',1/zoom)
-}
-function centro(){
- const r=locais[local]
- if(!r)return
- dx=$('.mapFrame').clientWidth/2-$('#mapa').offsetWidth*zoom*r[3]/100
- dy=$('.mapFrame').clientHeight/2-$('#mapa').offsetHeight*zoom*r[4]/100
- posicionar()
-}
-function mostraPontos(){
- const a=pontos()
- if(!a.some(r=>r[8]===local))local=a[0]?.[8]??-1
- $('#local').innerHTML=a.map(r=>`<option value="${r[8]}" ${r[8]===local?'selected':''}>${r[0]}</option>`).join('')||'<option>Sem resultados</option>'
- $('#pins').innerHTML=a.map(([n,reg,t,x,y,p,id,desc,i])=>`<button data-act="pin:${i}" style="left:${x}%;top:${y}%" class="pin ${i===local?'active':''}">${ic('map-pin')}<span>${n}</span></button>`).join('')
- $('#detalhe').innerHTML=mapaDetalhe()
- centro()
-}
-function ligaMapa(){
- mostraPontos()
- $('#buscarMapa').oninput=e=>{filtroMapa=e.target.value;mostraPontos()}
- $('#local').onchange=e=>{local=+e.target.value;mostraPontos()}
- $('#tipoMapa').onchange=e=>{tipoMapa=e.target.value;mostraPontos()}
- let drag
- const el=$('.mapFrame')
- el.onpointerdown=e=>{if(e.target.closest('button'))return;el.setPointerCapture(e.pointerId);drag=[e.clientX-dx,e.clientY-dy]}
- el.onpointermove=e=>{if(drag){dx=e.clientX-drag[0];dy=e.clientY-drag[1];posicionar()}}
- el.onlostpointercapture=()=>drag=null
-}
 function ferramenta(action,v,b){
  if(action==='show'){b.nextElementSibling.hidden=false;b.remove();return}
  if(action==='offline'){guardarOffline();return}
  if(action==='actualizar'){window.aplicarEdicao=true;navigator.serviceWorker.getRegistration().then(r=>r?.waiting?.postMessage('update'));return}
+ if(accaoCampo(action,v))return
+ if(page==='mapa'){accaoMapa(action,v,b);return}
  if(action==='resposta'){
  const [n,,d]=pokerHands[ordem[mao]]
  $('#feedback').textContent=(ordem[mao]===+v?'Certo! ':'A melhor mão é '+n+'. ')+d;return
@@ -159,15 +102,10 @@ function ferramenta(action,v,b){
  if(action==='menos'||action==='mais'){
  user.materiais[v]=Math.min(99,Math.max(0,(user.materiais[v]||0)+(action==='menos'?-1:1)));save()
  }
- if(action==='zoom'||action==='out'||action==='centrar'){
- zoom=action==='centrar'?1:Math.min(3,Math.max(1,zoom+(action==='zoom'?.5:-.5)));centro();return
- }
- if(action==='pin'){local=+v;tipoMapa=filtroMapa=''}
- if(action==='rota')toggle(user.rota,local)
  render()
 }
 function mudarFerramenta(el){
- if(el.dataset.compare!==undefined)comparacao[+el.dataset.compare]=+el.value
+ if(el.dataset.compare!==undefined){cmp[param][+el.dataset.compare]=+el.value;$('.comparador').outerHTML=comparar(param);return}
  else if(el.id==='animal')especie=+el.value
  else if(el.dataset.bag!==undefined)toggle(user.sacos,+el.dataset.bag)
  else if(el.dataset.ing!==undefined)toggle(user.ingredientes,[...new Set(receitas.flatMap(x=>x.slice(2)))][+el.dataset.ing])

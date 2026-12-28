@@ -3,6 +3,7 @@ const painel=$('#painel'), lupa=$('#lupa')
 function render(reset=false){
  ;[page,param]=location.hash.slice(1).split('/')
  page=page||'inicio'
+ if(page!=='mapa')mapObs?.disconnect()
  if(reset){
    painel.close();lupa.close();revelado=false;document.body.classList.remove('reader')
    if(page==='artigo'&&artigo(param)){user.hist=[+param,...user.hist.filter(x=>x!==+param)].slice(0,40);save()}
@@ -11,10 +12,11 @@ function render(reset=false){
  document.body.classList.toggle('big',user.grande)
  document.body.classList.toggle('still',user.semMov)
  cabecalho()
- const pages={inicio:home,guias,artigo:()=>folha(artigo(param)),favoritos:()=>cover('Favoritos','Os guias que guardaste neste dispositivo.','pdc16')+`<div class="wrap zone">${user.fav.length?'<div class="duo">'+listas(user.fav)+'</div>':vazio('Ainda não tens favoritos','Usa o marcador junto ao título para guardar um guia.')}</div>`,compendio:()=>ferramentas(),progresso:()=>jornada(),mapa:()=>atlas(),livros:()=>livros()}
+ const pages={inicio:home,guias,artigo:()=>folha(artigo(param)),favoritos:()=>cover('Favoritos','Os guias que guardaste neste dispositivo.','pdc16')+`<div class="wrap zone">${user.fav.length?'<div class="duo">'+listas(user.fav)+'</div>':(favoritosCampo()?'':vazio('Ainda não tens favoritos','Usa o marcador junto ao título para guardar um guia.'))}${favoritosCampo()}</div>`,compendio:()=>ferramentas(),progresso:()=>jornada(),mapa:()=>atlas(),livros:()=>livros()}
  $('main').innerHTML=(pages[page]||home)()
  if($('#query'))filtrar()
  if(page==='mapa')ligaMapa()
+ if(page==='compendio')ligarCampo()
  if(page==='progresso')contar()
  if(page==='livros')estadoOffline()
  document.title=($('main h1')?.innerText?.replaceAll('\n',' ')||'RDR2')+' · Guia do Oeste'
@@ -28,8 +30,8 @@ function buscar(){
  modal('Pesquisar no guia',`<label class="input">${ic('search')}<input type="search" id="busca" autocomplete="off" placeholder="Ouro, cavalos, peles perfeitas…" aria-label="Pesquisar"></label><div id="sugestoes"></div>`)
  const input=$('#busca')
  input.oninput=()=>{
- const r=pesquisa(input.value)
- $('#sugestoes').innerHTML=`<small>${input.value?r.length+' resultados':'Pesquisas populares'}</small>`+(input.value?r.length?r.slice(0,10).map(linha).join(''):vazio('Não encontrei esse termo','Experimenta outra palavra.'):listas([32,9,33,37,15]))
+ const r=pesquisa(input.value),mais=sugestoesCampo(input.value)
+ $('#sugestoes').innerHTML=`<small>${input.value?r.length+mais.length+' resultados':'Pesquisas populares'}</small>`+(input.value?r.length?r.slice(0,10).map(linha).join(''):mais.length?'':vazio('Não encontrei esse termo','Experimenta outra palavra.'):listas([32,9,33,37,15]))+'<div class="buscaCampo">'+mais.join('')+'</div>'
  }
  input.onkeydown=e=>{if(e.key==='Enter')$('#sugestoes a')?.click()}
  input.oninput();input.focus()
@@ -49,15 +51,15 @@ function download(blob,name){
 }
 function mostrarFoto(p){
  if(!fotos[p])return
- const from=p.startsWith('g')?'GTABase':p.startsWith('steam')?'Steam':'PlayStation'
- lupa.innerHTML=btn('sairFoto','Fechar imagem','x')+imagem(p,fotos[p])+`<p>${fotos[p]} <small>Rockstar Games · ${from}</small></p>`
+ const from=origemFoto[p]?'Ficha do compêndio':p.startsWith('g')?'GTABase':p.startsWith('steam')?'Steam':'PlayStation'
+ lupa.innerHTML=btn('sairFoto','Fechar imagem','x')+imagem(p,fotos[p])+`<p>${esc(fotos[p])} <small>Rockstar Games · ${from}</small></p>`
  lupa.showModal()
 }
 function creditos(){
  modal('Fontes e créditos',`<div class="refs"><p>Guia independente de fãs, sem fins comerciais. Textos adaptados e ampliados a partir do guia de campo fornecido. As indicações de trajecto e equipamento são recomendações. Confirma os comandos e os preços na tua partida.</p>
- <h3>Fotografias do jogo</h3><p>Red Dead Redemption 2 © Rockstar Games e Take-Two Interactive. Capturas de divulgação do Modo História. As fotografias de ambiente ilustram os temas e não marcam coordenadas.</p>
+ <h3>Fotografias do jogo</h3><p>Red Dead Redemption 2 © Rockstar Games e Take-Two Interactive. Capturas, cartas, desenhos e ícones do Modo História. As fotografias de ambiente ilustram os temas e não marcam coordenadas.</p>
  <a href="https://www.playstation.com/en-us/games/red-dead-redemption-2/">PlayStation</a><a href="https://store.steampowered.com/app/1174180/">Steam</a><a href="https://www.gtabase.com/red-dead-redemption-2/screenshots/story-mode/">Arquivo GTABase</a>
- <h3>Leitura e consulta</h3>${fontes.map((_,i)=>source(i)).join('')}<p>Ícones Lucide e Game-icons.net (Lor​c, Delapouite e colaboradores, CC BY 3.0). Fontes Anton, Barlow Condensed e Inter.</p><a href="https://game-icons.net/">Game-icons.net</a><a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></div>`)
+ <h3>Atlas e compêndio</h3><a href="https://raiddex.com/en/red-dead-redemption-2">RaidDex · imagens, materiais e fichas</a><a href="https://www.gtabase.com/red-dead-redemption-2/">GTABase · armas, animais e cavalos</a><a href="https://github.com/jeanropke/RDR2CollectorsMap">Jean Ropke · vias e habitats</a><a href="https://rdr2map.com/">RDR2 Map · locais</a><h3>Leitura e consulta</h3>${fontes.map((_,i)=>source(i)).join('')}<p>Ícones Lucide e Game-icons.net (Lor​c, Delapouite e colaboradores, CC BY 3.0). Fontes Anton, Barlow Condensed e Inter.</p><a href="https://game-icons.net/">Game-icons.net</a><a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></div>`)
 }
 document.addEventListener('click',e=>{
  const anchor=e.target.closest('a')
@@ -94,7 +96,7 @@ document.addEventListener('input',e=>{
 document.addEventListener('change',async e=>{
  const el=e.target,k=el.dataset.pref
  if(k){user[k]=el.type==='checkbox'?el.checked:+el.value;save();revelado=false;render()}
- else if(el.dataset.task){toggle(user.checks,el.dataset.task);if(page==='progresso')contar()}
+ else if(el.dataset.task){toggle(user.checks,el.dataset.task);if(page==='progresso')contar();if(page==='mapa')mostraPontos(false)}
  else if(['tema','capitulos','level'].includes(el.id))filtrar()
  else if(el.id==='importer'&&el.files[0]){
  try{

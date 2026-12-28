@@ -3,9 +3,24 @@ import assert from 'node:assert/strict'
 import {createCanvas} from '@napi-rs/canvas'
 import {getDocument} from 'pdfjs-dist/legacy/build/pdf.mjs'
 import vm from 'node:vm'
-const keys=['guia','roteiros','catalogo','imagens','desafios']
+const keys=['guia','roteiros','catalogo','imagens','desafios','fichas','atlas']
 const ctx=vm.createContext({})
-const data=vm.runInContext(keys.map(k=>fs.readFileSync('data/'+k+'.js','utf8')).join('\n')+'\n;({artigos,fotos,locais,temas,missoes,desafios,fontes,galeriaArtigo})',ctx)
+const data=vm.runInContext(keys.map(k=>fs.readFileSync('data/'+k+'.js','utf8')).join('\n')+'\n;({artigos,fotos,locais:marcadores,fichasCampo,temas,missoes,desafios,fontes,galeriaArtigo})',ctx)
+const ids=new Set(data.fichasCampo.map(a=>a.id))
+assert.equal(ids.size,data.fichasCampo.length)
+for(const [k,n] of Object.entries({fauna:178,peixes:30,armas:64,cavalos:71,plantas:43,equipamento:79,gangues:6,cartas:144})){
+ const rows=data.fichasCampo.filter(a=>a.g===k)
+ assert.equal(rows.length,n,k)
+ if(k==='cavalos')assert.equal(new Set(rows.map(a=>a.breed)).size,19)
+ if(k==='cartas')assert.equal(new Set(rows.map(a=>a.sub+'-'+a.num)).size,144)
+ for(const a of rows){
+ assert(a.info.length>=2&&a.n&&data.fotos[a.p]&&a.url.startsWith('https://'),a.id)
+ if(a.stats)assert(a.stats.length===5&&a.stats.every(v=>v===null||Number.isFinite(v)&&v<=100&&v>=0))
+ if(['cartas','plantas'].includes(k)||a.lg!=null||a.mail!=null)assert(data.locais.some(r=>r[8]===a.id),a.id+' sem destino')
+ }
+}
+for(const r of data.locais)if(r[8])assert(ids.has(r[8])||/^breed-[0-9]+$/.test(r[8]),r[0])
+for(const [k,n] of Object.entries({'Cartas de cigarros':144,'Ossos de dinossauro':30,'Gravuras rupestres':10,'Apanhadores de sonhos':20,'Animais lendários':16,'Peixes lendários':14,'Sepulturas':9}))assert.equal(data.locais.filter(r=>r[2]===k).length,n)
 assert.equal(data.artigos.length,new Set(data.artigos.map(a=>a.title)).size)
 for(const p of Object.keys(data.fotos))assert(fs.statSync('assets/fotos/'+p+'.webp').size>0)
 for(const a of data.artigos){
@@ -13,7 +28,7 @@ for(const a of data.artigos){
  assert(data.temas.some(t=>t[0]===a.cat))
  for(const pic of data.galeriaArtigo[a.id]||[])if(typeof pic==='string')assert(data.fotos[pic])
 }
-for(const [,,,x,y,p,id] of data.locais)assert(x>0&&y>0&&x<100&&y<100&&data.fotos[p]&&data.artigos.some(a=>a.id===id))
+for(const [,,,x,y,p,id] of data.locais)assert(x>0&&y>0&&x<100&&y<100&&(!p||data.fotos[p])&&data.artigos.some(a=>a.id===id))
 assert.equal(Object.values(data.desafios).flat().length,90)
 assert.equal(data.missoes.flat().length,108)
 const strip=s=>s.normalize('NFD').replace(/[^a-zA-Z0-9]/g,'').toLowerCase()
@@ -27,8 +42,8 @@ for(const name of ['guia','sem-spoilers','atlas','listas']){
  const content=(await page.getTextContent()).items.map(x=>x.str).join(' ')
  assert(content.length>60,'Página vazia '+name+i)
  text.push(strip(content))
- if(i===2)links=(await page.getAnnotations()).filter(x=>x.dest).length
- if(name==='guia'&&[1,2,3,8,46,47,48,49,50,51,53,55,62].includes(i)||name!=='guia'&&[2,3].includes(i)){
+ if(i>=2&&i<2+Math.ceil((pdf.numPages-1)/49))links+=(await page.getAnnotations()).filter(x=>x.dest).length
+ if(name==='guia'&&[1,2,3,8,46,47,48,49,50,51,53,55,62,111,125,159,180,203].includes(i)||name!=='guia'&&[2,3,4,8,21].includes(i)){
  const viewport=page.getViewport({scale:1.06})
  const canvas=createCanvas(Math.ceil(viewport.width),Math.ceil(viewport.height))
  await page.render({canvasContext:canvas.getContext('2d'),viewport}).promise
@@ -36,7 +51,7 @@ for(const name of ['guia','sem-spoilers','atlas','listas']){
  }
  }
  console.log(name,pdf.numPages,'páginas,',links,'ligações no índice')
- assert(links>=pdf.numPages-2)
+ assert.equal(links+1+Math.ceil(links/48),pdf.numPages)
  const all=text.join('')
  if(name.includes('guia')||name==='sem-spoilers'){
  for(const a of data.artigos){
