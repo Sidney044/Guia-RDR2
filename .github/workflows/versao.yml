@@ -1,0 +1,31 @@
+name: Versão do guia
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  versao:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: node tools/audit.mjs
+      - run: npm run build
+      - name: Criar versão e anexar ficheiros
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          tag="v$(node -p "require('./package.json').version")"
+          if git rev-parse --verify -q "refs/tags/$tag" >/dev/null && [ "$(git rev-list -1 "$tag")" != "$GITHUB_SHA" ]; then
+            tag="$tag-r$GITHUB_RUN_NUMBER"
+          fi
+          if ! gh release view "$tag" >/dev/null 2>&1; then
+            gh release create "$tag" --target "$GITHUB_SHA" --title "Guia do Oeste · $tag" --generate-notes entrega/*.zip livros/*.pdf
+          fi

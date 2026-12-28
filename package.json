@@ -1,0 +1,24 @@
+{
+  "name": "guia-de-campo-rdr2",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node tools/server.mjs",
+    "build": "node tools/build.mjs",
+    "book": "node tools/book.mjs",
+    "test": "node tools/tests.mjs",
+    "release": "node tools/release.mjs"
+  },
+  "devDependencies": {
+    "@fontsource/anton": "^5",
+    "@fontsource/barlow-condensed": "^5",
+    "@fontsource/inter": "^5",
+    "lucide-static": "^0.544.0",
+    "@iconify-json/game-icons": "^1.2.0",
+    "playwright-core": "^1.55.0",
+    "sharp": "^0.34.0",
+    "pdfjs-dist": "^5.4.0",
+    "fflate": "^0.8.2"
+  }
+}

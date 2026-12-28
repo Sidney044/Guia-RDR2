@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" preserveAspectRatio="none">
+<defs>
+<pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#624f2d" stroke-width="1" opacity=".28"/></pattern>
+<pattern id="forest" width="38" height="42" patternUnits="userSpaceOnUse"><path d="M9 0 2 16H7L0 24H18L13 16H16ZM26 21 20 32H23L18 40H34L29 32H32Z" fill="#584729" opacity=".25"/></pattern>
+<pattern id="range" width="76" height="54" patternUnits="userSpaceOnUse"><path d="m-3 45 24-38 25 37m-8-9 13-15 28 30M11 30l11-19 14 22-14-10-5 7-2-5" fill="none" stroke="#785b38" stroke-width="1.7"/><path d="m22 11 19 30-12-7-8-7m31-5 21 24-18-9" fill="#92734c"/></pattern>
+<filter id="paper"><feTurbulence baseFrequency=".6" numOctaves="3" stitchTiles="stitch"/></filter>
+<radialGradient id="tan"><stop stop-color="#f2dfb0"/><stop offset="1" stop-color="#cdb483"/></radialGradient>
+<g id="star"><path d="M0-54 7-6 0 0-7-6Z M0 54 7 6 0 0-7 6Z" fill="#332318"/><path d="M0-54V0L-7-6ZM0 54V0L7 6Z" fill="#fff0bd"/></g>
+</defs>
+<rect width="960" height="600" fill="url(#tan)"/>
+<path d="M0 0H754Q672 29 702 60T566 117 284 166 46 181Z" fill="url(#range)" opacity=".65"/>
+<path d="M0 424 0 175 225 185 279 217 248 309 302 363 104 469ZM716 54 907 0 960 0 960 355 755 283Z" fill="url(#forest)"/>
+<path d="M190 600Q221 463 343 443C451 404 540 475 563 522L637 600M960 153 911 287 905 435 831 549 757 600H960M224 47 251 80 228 117 190 74Z" fill="#899f97" stroke="#5c735f" stroke-width="3"/>
+<g fill="none" stroke="#81978a" stroke-linecap="round">
+<path d="M515 0Q486 137 386 136T339 221Q264 219 289 271T341 304Q398 307 349 359T379 448M176 83Q28 176 81 264T210 394L291 451M725 0Q681 120 731 159T732 264C646 367 766 363 754 455L817 528" stroke-width="9"/>
+<path d="M756 376Q728 425 790 424T896 394M449 139 456 71 406 54 416 0M60 268 22 254 0 257" stroke-width="4"/>
+</g>
+<g stroke="#805333" stroke-width="2" stroke-dasharray="6 5" fill="none"><path d="M78 283 148 307 214 305 276 251 334 235 422 211 518 243 612 263 698 244 839 234 846 134M430 207 401 264 433 300 401 337 454 372 542 342 609 421 691 458 814 483 767 380 833 238M444 367 395 369 346 317 276 359 197 307M422 211 396 155 313 121 229 79M609 421 594 353 612 264 606 127 550 89 503 147 422 211"/></g>
+<g font-family="Georgia,serif" fill="#553a22" font-size="18" letter-spacing="4" text-anchor="middle" font-weight="bold"><text x="479" y="50">AMBARINO</text><text x="556" y="194">NEW HANOVER</text><text x="185" y="402" transform="rotate(-14 185 402)">WEST ELIZABETH</text><text x="702" y="526" transform="rotate(20 702 526)">LEMOYNE</text><text x="386" y="529" font-size="14" font-style="italic">FLAT IRON LAKE</text></g>
+<rect width="960" height="600" fill="url(#grid)"/>
+<g transform="translate(86 90)"><circle r="36" fill="#d8c397" stroke="#483321" stroke-width="2"/><circle r="32" fill="none" stroke="#483321" stroke-dasharray="2 3"/><use href="#star"/><use href="#star" transform="rotate(90)"/><use href="#star" transform="rotate(45) scale(.55)"/><use href="#star" transform="rotate(-45) scale(.55)"/><text y="-57" text-anchor="middle" font-weight="bold">N</text></g>
+<rect x="7" y="7" width="946" height="586" stroke="#493112" fill="none" stroke-width="2"/>
+</svg>

@@ -1,0 +1,34 @@
+@page{size:A4;margin:0}
+body.book{background:white;color:#231e19;line-height:1.45;--sub:#443d32;--accent:#953022;--line:#b69a6e;color-scheme:light}
+body.book:before{display:none}
+.sheet{position:relative;background:#fcf7ed;width:210mm;height:296.7mm;padding:16mm 17mm 18mm;break-after:page;overflow:hidden;print-color-adjust:exact}
+.sheet:last-child{break-after:auto}
+.sheet h1{font-size:34px;padding:18px 0 14px;text-wrap:balance}
+.kicker,.num,.label{font:700 16px barlow-condensed;letter-spacing:1.8px;text-transform:uppercase;color:#9a3021}
+.kicker{border-bottom:2px solid;padding-bottom:8px}
+.label{margin-bottom:18px;color:#775431}
+.num{position:absolute;bottom:10mm;left:17mm;right:17mm;display:flex;justify-content:space-between;border-top:1px solid #c1ac88;padding-top:6px;font-size:14px}
+.sheet section{margin:0 0 14px;break-inside:avoid}
+.sheet h3{font-size:21px;margin:10px 0 4px;color:#8b2b1a}
+.sheet p{font-size:14.8px;line-height:1.52;color:#373027}
+.sheet .ref{border-top:1px solid #ceb893;padding-top:8px;font-size:12px;color:#75553a}
+.sheet a{color:inherit}
+.toc,.cols{columns:2;column-gap:26px;margin-top:15px}
+.toc a{display:block;font:600 17px/1.65 barlow-condensed;border-bottom:1px solid #ddceb7;break-inside:avoid}
+.toc b{color:#992514;margin-right:7px}
+.sheet table{border-collapse:collapse;width:100%;margin:13px 0;font-size:13px;line-height:1.36}
+.sheet td,.sheet th{padding:7px 9px;border-bottom:1px solid #ddceb7;text-align:left}
+.sheet th{background:#31281e;color:#fff9ed}
+.sheet tr:nth-child(odd){background:#f4eddf}
+.task{display:flex;gap:8px;align-items:baseline;font-size:13.5px;line-height:1.42;margin-bottom:5px;break-inside:avoid}
+.task i{height:10px;width:10px;border:1px solid #643a2a;flex:none}
+.sheet .map{position:relative;margin:15px 0}
+.sheet .map img{width:100%;height:auto;aspect-ratio:8/5}
+.map b{position:absolute;transform:translate(-50%,-50%);background:#862d20;border:1px solid #f5edd4;border-radius:50%;font:700 15px/23px barlow-condensed;width:25px;text-align:center;color:white}
+.front{background:#211e18;color:#fcf3de}
+.front .kicker,.front .num,.front p{color:#e1c391}
+.frontTitle{font:400 110px/1.04 anton;text-transform:uppercase;margin:80px 0 30px;letter-spacing:-.02em}
+.frontTitle b{color:#ed4833;font-weight:400}
+.art{height:285px;background:linear-gradient(#211e1800,#211e1899),url(../assets/atlas.svg) center/cover;margin:50px -17mm 22px;background-size:cover}
+.front h1{font-size:39px;color:#fcf3de}
+.front .num{font-size:17px}
