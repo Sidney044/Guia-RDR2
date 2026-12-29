@@ -51,7 +51,7 @@ function download(blob,name){
 }
 function mostrarFoto(p){
  if(!fotos[p])return
- const from=origemFoto[p]?'Ficha do compêndio':p.startsWith('g')?'GTABase':p.startsWith('steam')?'Steam':'PlayStation'
+ const from=p.startsWith('campo')?'PowerPyx':p.startsWith('atlas')?'GTABase':origemFoto[p]?'Ficha do compêndio':p.startsWith('g')?'GTABase':p.startsWith('steam')?'Steam':'PlayStation'
  lupa.innerHTML=btn('sairFoto','Fechar imagem','x')+imagem(p,fotos[p])+`<p>${esc(fotos[p])} <small>Rockstar Games · ${from}</small></p>`
  lupa.showModal()
 }

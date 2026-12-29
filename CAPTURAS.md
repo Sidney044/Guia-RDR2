@@ -1,666 +1,664 @@
-# Capturas de campo a acrescentar
+# Fotografias do Atlas · v0.4.0
 
-Todas as fichas do compêndio têm imagem. Esta lista identifica os pontos sem uma vista própria nem uma imagem de tema ligada. Nos pontos com fotografia de espécie, desenho ou carta, a legenda distingue o assunto do cenário. Cada referência abre no guia com o sufixo indicado após index.html. Para ver todos os pontos, escolhe Mostrar tudo e desactiva o filtro de conteúdo perturbador.
+Os 660 pontos que faltavam na v0.3.0 estão listados abaixo. Local identifica uma captura da posição ou do acesso. Percurso identifica uma etapa de tesouro. Pessoa e Missão identificam os alvos e as histórias. Tema e Zona são referências partilhadas e ainda beneficiariam de uma captura própria. Os números do Atlas seguem a ordem interna do guia. A lista contém revelações.
 
-Para cada referência abaixo, regista o enquadramento do exterior com o minimapa, o caminho desde o acesso mais próximo e uma aproximação à interacção. Para as cartas, acrescenta o ponto de recolha correspondente. Para a caça, acrescenta o indicador de qualidade, a arma e o vestuário criado. Para Guarma, regista o percurso do acampamento até aos troncos e à cascata. A listagem pode incluir revelações da história.
-
-- #mapa/4 · New Hanover · Acampamentos · Horseshoe Overlook
-- #mapa/5 · New Hanover · Barras de ouro · Limpany
-- #mapa/6 · New Hanover · Povoações · Emerald Ranch
-- #mapa/11 · New Hanover · Estações · Flatneck Station
-- #mapa/12 · Ambarino · Lagos · O’Creagh’s Run
-- #mapa/13 · New Hanover · Vilas · Van Horn
-- #mapa/14 · New Hanover · Cartazes · Ellie Anne Swan
-- #mapa/15 · Lemoyne · Cartazes · Lindsey Wofford
-- #mapa/16 · West Elizabeth · Cartazes · Joshua Brown
-- #mapa/17 · West Elizabeth · Cartazes · Otis Skinner
-- #mapa/18 · New Austin · Cartazes · Joaquin Arroyo
-- #mapa/19 · Lemoyne · Cartazes · Mark Johnson
-- #mapa/20 · Lemoyne · Cartazes · Anthony Foreman
-- #mapa/21 · Lemoyne · Cartazes · Robbie Laidlaw
-- #mapa/22 · West Elizabeth · Cartazes · Elias Green
-- #mapa/23 · New Hanover · Cartazes · Benedict Allbright
-- #mapa/24 · New Austin · Cartazes · Esteban Cortez
-- #mapa/25 · West Elizabeth · Cartazes · Herman Zizendorf
-- #mapa/26 · Lemoyne · Cartazes · Camille de Millemont
-- #mapa/27 · West Elizabeth · Cartazes · Bart Cavanaugh
-- #mapa/172 · New Hanover · Pedidos de caça · Pedidos de caça · Valentine
-- #mapa/173 · West Elizabeth · Pedidos de caça · Pedidos de caça · Strawberry
-- #mapa/174 · Lemoyne · Pedidos de caça · Pedidos de caça · Rhodes
-- #mapa/175 · Lemoyne · Pedidos de caça · Pedidos de caça · Saint Denis
-- #mapa/176 · New Hanover · Pedidos de caça · Pedidos de caça · Van Horn Trading Post
-- #mapa/3597 · Ambarino · Pontos de interesse · Mysterious Hill Home
-- #mapa/3646 · West Elizabeth · Pontos de interesse · Mysterious Aztec Writing #5
-- #mapa/3647 · West Elizabeth · Pontos de interesse · Mysterious Aztec Writing #3
-- #mapa/3648 · West Elizabeth · Pontos de interesse · Mysterious Aztec Writing #1
-- #mapa/3649 · West Elizabeth · Pontos de interesse · Mysterious Aztec Writing #6
-- #mapa/3651 · West Elizabeth · Pontos de interesse · Mysterious Aztec Writing #4
-- #mapa/3652 · West Elizabeth · Pontos de interesse · Mysterious Aztec Writing #2
-- #mapa/3653 · New Hanover · Pontos de interesse · Coal Mine Writing
-- #mapa/3654 · Ambarino · Cabanas · Flattened Cabin
-- #mapa/3655 · New Hanover · Cabanas · Hani's Bethel
-- #mapa/3656 · Lemoyne · Cabanas · Old Harry Fen Shack
-- #mapa/3657 · West Elizabeth · Cabanas · Lenora View
-- #mapa/3658 · Ambarino · Cabanas · Clawson's Rest
-- #mapa/3659 · Ambarino · Cabanas · Dodd's Bluff
-- #mapa/3660 · New Hanover · Cabanas · Lucky's Cabin
-- #mapa/3661 · Ambarino · Cabanas · Fairvale Shanty
-- #mapa/3662 · Ambarino · Cabanas · Dormin Crest
-- #mapa/3663 · New Hanover · Cabanas · Ridge View Cabin
-- #mapa/3664 · New Hanover · Cabanas · Osman Grove Cabin
-- #mapa/3665 · Lemoyne · Cabanas · Old Trail Rise
-- #mapa/3666 · Lemoyne · Cabanas · Robard Farm
-- #mapa/3667 · Ambarino · Cabanas · Martha's Swain
-- #mapa/3668 · West Elizabeth · Cabanas · Vetter's Echo Cabin
-- #mapa/3669 · West Elizabeth · Cabanas · Shepherd's Rise Cabin
-- #mapa/3670 · Lemoyne · Cabanas · Bayall Edge Shack
-- #mapa/3671 · West Elizabeth · Cabanas · Bear Claw
-- #mapa/3672 · Lemoyne · Cabanas · Argil Rise Cabin
-- #mapa/3673 · Lemoyne · Cabanas · Crawdad Willies
-- #mapa/3674 · New Hanover · Cabanas · Old Greenbank Mill
-- #mapa/3675 · West Elizabeth · Cabanas · Taxidermist House
-- #mapa/3676 · Ambarino · Cabanas · Adler Ranch
-- #mapa/3677 · Lemoyne · Cabanas · Canebreak Manor
-- #mapa/3678 · New Hanover · Cabanas · MacLean's House
-- #mapa/3679 · Lemoyne · Cabanas · Trapper's Cabin
-- #mapa/3680 · New Hanover · Cabanas · Roadside Brothel
-- #mapa/3681 · New Hanover · Cabanas · Sawbone Clearing
-- #mapa/3682 · New Hanover · Cabanas · Manito Glade
-- #mapa/3683 · New Hanover · Cabanas · Reed Cottage
-- #mapa/3684 · New Hanover · Cabanas · Deer Cottage
-- #mapa/3685 · West Elizabeth · Cabanas · Lone Mule Stead
-- #mapa/3686 · West Elizabeth · Cabanas · Swadbass Point
-- #mapa/3687 · West Elizabeth · Cabanas · Tanner's Reach
-- #mapa/3688 · New Austin · Cabanas · Abandoned Mission
-- #mapa/3689 · New Austin · Cabanas · Rio del Lobo House
-- #mapa/3690 · New Austin · Cabanas · Lake Don Julio House
-- #mapa/3691 · New Austin · Cabanas · Silent Stead
-- #mapa/3692 · New Austin · Cabanas · The Scratching Post
-- #mapa/3693 · New Austin · Cabanas · Pleasance House
-- #mapa/3694 · New Austin · Cabanas · Venter's Place
-- #mapa/3695 · New Austin · Cabanas · Greenhollow
-- #mapa/3696 · New Hanover · Cabanas · Firwood Rise
-- #mapa/3697 · West Elizabeth · Cabanas · Stilt Shack
-- #mapa/3698 · New Austin · Cabanas · The Old Bacchus Place
-- #mapa/3699 · New Austin · Cabanas · Stillwater Cabin
-- #mapa/3700 · Lemoyne · Cabanas · Radley's House
-- #mapa/3701 · New Hanover · Cabanas · Fire Lookout Tower
-- #mapa/3702 · New Hanover · Cabanas · Doverhill
-- #mapa/3703 · Lemoyne · Cabanas · Compson's Stead
-- #mapa/3704 · West Elizabeth · Cabanas · Watson's Cabin
-- #mapa/3705 · New Hanover · Cabanas · Clingman
-- #mapa/3706 · Ambarino · Cabanas · Witches Cauldron
-- #mapa/3707 · New Hanover · Cabanas · Willard's Rest
-- #mapa/3708 · Ambarino · Cabanas · Cairn Lodge
-- #mapa/3709 · Ambarino · Cabanas · Planters Bawn
-- #mapa/3710 · Ambarino · Cabanas · Chez Porter
-- #mapa/3711 · Ambarino · Cabanas · Veteran's Homestead
-- #mapa/3712 · New Hanover · Cabanas · Van Horn Mansion
-- #mapa/3713 · Lemoyne · Cabanas · Houseboat
-- #mapa/3714 · Lemoyne · Cabanas · Catfish Jacksons
-- #mapa/3715 · New Hanover · Cabanas · Six Point Cabin
-- #mapa/3716 · New Hanover · Cabanas · Gill Landing
-- #mapa/3717 · New Hanover · Cabanas · Larned Sod
-- #mapa/3718 · New Hanover · Tesouros · All That Glitters - Jack Hall Gang Map 1
-- #mapa/3719 · Ambarino · Tesouros · All That Glitters - Jack Hall Gang Map 2
-- #mapa/3720 · Ambarino · Tesouros · All That Glitters - Jack Hall Gang Treasure
-- #mapa/3721 · Ambarino · Tesouros · Money Lending and Other Sins
-- #mapa/3722 · Lemoyne · Tesouros · Poisonous Trail Treasure Hunt - Map 2
-- #mapa/3723 · New Hanover · Tesouros · Poisonous Trail Treasure Hunt - Map 3
-- #mapa/3724 · New Hanover · Tesouros · Poisonous Trail Treasure
-- #mapa/3725 · Ambarino · Tesouros · Poisonous Trail Treasure Hunt - Start
-- #mapa/3726 · New Hanover · Tesouros · High Stakes Treasure Map - Map 2
-- #mapa/3727 · Ambarino · Tesouros · High Stakes Treasure Map - Map 3
-- #mapa/3728 · New Hanover · Tesouros · High Stakes Treasure
-- #mapa/3729 · New Austin · Tesouros · Otis Miller's Treasure
-- #mapa/3730 · New Hanover · Tesouros · Reed Cottage Treasure - Start
-- #mapa/3731 · New Hanover · Tesouros · Reed Cottage Treasure
-- #mapa/3732 · Lemoyne · Barras de ouro · Barra de ouro · Braithwaite Manor
-- #mapa/3733 · New Hanover · Tesouros · Le Tresor Des Morts Treasure - Start
-- #mapa/3734 · Lemoyne · Tesouros · Le Tresor Des Morts Treasure - Map 2
-- #mapa/3735 · Lemoyne · Tesouros · Le Tresor Des Morts Treasure
-- #mapa/3736 · New Austin · Tesouros · The Elemental Trail Treasure Hunt - Start
-- #mapa/3737 · New Austin · Tesouros · The Elemental Trail Treasure Hunt - Map 2
-- #mapa/3738 · New Austin · Tesouros · The Elemental Trail Treasure Hunt - Map 3
-- #mapa/3739 · New Austin · Tesouros · The Elemental Trail Treasure
-- #mapa/3740 · West Elizabeth · Tesouros · Landmarks of Riches Treasure Hunt - Start
-- #mapa/3741 · Lemoyne · Tesouros · Landmarks of Riches Treasure Hunt - Map 2
-- #mapa/3742 · Ambarino · Tesouros · Landmarks of Riches Treasure Hunt - Map 3
-- #mapa/3743 · Lemoyne · Tesouros · Landmarks of Riches Treasure Hunt - Map 4
-- #mapa/3744 · West Elizabeth · Tesouros · Landmarks of Riches Treasure
-- #mapa/3750 · Ambarino · Barras de ouro · Barra de ouro · Wapiti Indian Reservation
-- #mapa/3784 · Lemoyne · Cavalos selvagens · Kentucky Saddler
-- #mapa/3785 · Lemoyne · Cavalos selvagens · Kentucky Saddler
-- #mapa/3786 · New Hanover · Cavalos selvagens · Kentucky Saddler
-- #mapa/3787 · New Austin · Cavalos selvagens · Kentucky Saddler
-- #mapa/3788 · New Austin · Cavalos selvagens · American Paint
-- #mapa/3789 · New Hanover · Cavalos selvagens · Tennessee Walker
-- #mapa/3790 · New Hanover · Cavalos selvagens · Mustang
-- #mapa/3791 · New Hanover · Cavalos selvagens · American Thoroughbred
-- #mapa/3792 · New Hanover · Cavalos selvagens · Tennessee Walker
-- #mapa/3793 · Ambarino · Cavalos selvagens · Kentucky Saddler
-- #mapa/3794 · Ambarino · Cavalos selvagens · American Paint
-- #mapa/3795 · Ambarino · Cavalos selvagens · Tennessee Walker
-- #mapa/3796 · New Hanover · Cavalos selvagens · Morgan
-- #mapa/3797 · New Hanover · Cavalos selvagens · American Standardbred
-- #mapa/3798 · Ambarino · Cavalos selvagens · Kentucky Saddler
-- #mapa/3799 · Ambarino · Cavalos selvagens · Appaloosa
-- #mapa/3800 · Ambarino · Cavalos selvagens · Appaloosa
-- #mapa/3801 · Ambarino · Cavalos selvagens · Kentucky Saddler
-- #mapa/3802 · West Elizabeth · Cavalos selvagens · Morgan
-- #mapa/3803 · West Elizabeth · Cavalos selvagens · American Standardbred
-- #mapa/3804 · West Elizabeth · Cavalos selvagens · Kentucky Saddler
-- #mapa/3805 · West Elizabeth · Cavalos selvagens · Appaloosa
-- #mapa/3806 · West Elizabeth · Cavalos selvagens · Tennessee Walker
-- #mapa/3807 · West Elizabeth · Cavalos selvagens · Hungarian Half-Bred
-- #mapa/3808 · West Elizabeth · Cavalos selvagens · Kentucky Saddler
-- #mapa/3809 · West Elizabeth · Cavalos selvagens · Kentucky Saddler
-- #mapa/3810 · West Elizabeth · Cavalos selvagens · Morgan
-- #mapa/3811 · West Elizabeth · Cavalos selvagens · Nokota
-- #mapa/3812 · West Elizabeth · Cavalos selvagens · Morgan
-- #mapa/3813 · New Austin · Cavalos selvagens · Nokota
-- #mapa/3814 · New Austin · Cavalos selvagens · Morgan
-- #mapa/3815 · New Austin · Cavalos selvagens · American Thoroughbred
-- #mapa/3816 · New Austin · Cavalos selvagens · Tennessee Walker
-- #mapa/3817 · New Austin · Cavalos selvagens · Mustang
-- #mapa/3818 · New Austin · Cavalos selvagens · Tennessee Walker
-- #mapa/3819 · New Austin · Cavalos selvagens · Mustang
-- #mapa/3820 · New Austin · Cavalos selvagens · Tennessee Walker
-- #mapa/3821 · New Austin · Cavalos selvagens · American Paint
-- #mapa/3822 · New Austin · Cavalos selvagens · Kentucky Saddler
-- #mapa/3823 · New Austin · Cavalos selvagens · American Standardbred
-- #mapa/3824 · New Austin · Cavalos selvagens · Morgan
-- #mapa/3825 · New Austin · Cavalos selvagens · Nokota
-- #mapa/3826 · New Austin · Cavalos selvagens · Morgan
-- #mapa/3827 · New Austin · Cavalos selvagens · Nokota
-- #mapa/3828 · New Austin · Cavalos selvagens · American Standardbred
-- #mapa/3829 · New Austin · Cavalos selvagens · Hungarian Half-Bred
-- #mapa/3830 · New Austin · Cavalos selvagens · American Thoroughbred
-- #mapa/3831 · New Austin · Cavalos selvagens · Appaloosa
-- #mapa/3832 · New Austin · Cavalos selvagens · Kentucky Saddler
-- #mapa/3833 · New Austin · Cavalos selvagens · Mustang
-- #mapa/3834 · New Austin · Cavalos selvagens · Morgan
-- #mapa/3835 · New Austin · Cavalos selvagens · American Paint
-- #mapa/3836 · New Austin · Cavalos selvagens · Nokota
-- #mapa/3837 · New Austin · Cavalos selvagens · Morgan
-- #mapa/3841 · New Hanover · Cavalos selvagens · Appaloosa
-- #mapa/3842 · West Elizabeth · Cavalos selvagens · American Paint & Suffolk Punch
-- #mapa/3843 · Ambarino · Cavalos selvagens · American Paint
-- #mapa/3844 · Lemoyne · Loja de iscos · Iscos e amostras · Lagras
-- #mapa/3845 · Lemoyne · Barbeiros · Barbeiros · Saint Denis
-- #mapa/3846 · New Hanover · Barbeiros · Barbeiros · Valentine
-- #mapa/3847 · West Elizabeth · Barbeiros · Barbeiros · Blackwater
-- #mapa/3848 · Lemoyne · Talhantes · Talhantes · Saint Denis
-- #mapa/3849 · Lemoyne · Talhantes · Talhantes · Rhodes
-- #mapa/3850 · New Austin · Talhantes · Talhantes · Tumbleweed
-- #mapa/3851 · West Elizabeth · Talhantes · Talhantes · Strawberry
-- #mapa/3852 · New Hanover · Talhantes · Talhantes · Valentine
-- #mapa/3853 · West Elizabeth · Talhantes · Talhantes · Blackwater
-- #mapa/3854 · Lemoyne · Médicos · Médicos · Saint Denis
-- #mapa/3855 · New Hanover · Médicos · Médicos · Valentine
-- #mapa/3856 · West Elizabeth · Povoações · Beecher's Hope
-- #mapa/3857 · Lemoyne · Povoações · Caliga Hall
-- #mapa/3858 · New Hanover · Povoações · Cornwall Kerosene & Tar
-- #mapa/3859 · Lemoyne · Povoações · Braithwaite Manor
-- #mapa/3861 · New Hanover · Povoações · Butcher Creek
-- #mapa/3862 · Ambarino · Povoações · Wapiti Indian Reservation
-- #mapa/3863 · West Elizabeth · Povoações · Pronghorn Ranch
-- #mapa/3864 · West Elizabeth · Povoações · Manzanita Trading Post
-- #mapa/3867 · New Austin · Povoações · MacFarlane's Ranch
-- #mapa/3869 · New Austin · Povoações · Thieves Landing
-- #mapa/3870 · New Austin · Povoações · Benedict Point
-- #mapa/3871 · Lemoyne · Receptadores · Receptadores · Saint Denis
-- #mapa/3872 · Lemoyne · Receptadores · Receptadores · Rhodes
-- #mapa/3873 · New Hanover · Receptadores · Receptadores · Van Horn Trading Post
-- #mapa/3874 · New Hanover · Receptadores · Receptadores · Emerald Ranch
-- #mapa/3875 · Lemoyne · Receptadores · Receptador de cavalos · Clemens Cove
-- #mapa/3876 · Lemoyne · Lojas · Lojas · Saint Denis
-- #mapa/3877 · West Elizabeth · Lojas · Lojas · Strawberry
-- #mapa/3878 · Lemoyne · Lojas · Lojas · Rhodes
-- #mapa/3879 · New Austin · Lojas · Lojas · Tumbleweed
-- #mapa/3880 · West Elizabeth · Lojas · Lojas · Strawberry
-- #mapa/3881 · New Hanover · Lojas · Lojas · Valentine
-- #mapa/3882 · New Austin · Lojas · Lojas · Armadillo
-- #mapa/3883 · West Elizabeth · Lojas · Lojas · Blackwater
-- #mapa/3884 · Lemoyne · Armeiros · Armeiros · Saint Denis
-- #mapa/3885 · Lemoyne · Armeiros · Armeiros · Rhodes
-- #mapa/3886 · New Hanover · Armeiros · Armeiros · Valentine
-- #mapa/3887 · New Austin · Armeiros · Armeiros · Tumbleweed
-- #mapa/3888 · New Hanover · Armeiros · Armeiros · Annesburg
-- #mapa/3889 · New Hanover · Hotéis · Hotéis · Van Horn Trading Post
-- #mapa/3890 · West Elizabeth · Hotéis · Hotéis · Strawberry
-- #mapa/3891 · New Hanover · Hotéis · Hotéis · Valentine
-- #mapa/3892 · Lemoyne · Correios · Correios · Saint Denis
-- #mapa/3893 · New Hanover · Correios · Correios · Valentine
-- #mapa/3894 · West Elizabeth · Correios · Correios · Strawberry
-- #mapa/3895 · Lemoyne · Correios · Correios · Rhodes
-- #mapa/3896 · West Elizabeth · Correios · Correios · Strawberry
-- #mapa/3897 · West Elizabeth · Correios · Correios · Blackwater
-- #mapa/3898 · New Hanover · Correios · Correios · Van Horn Trading Post
-- #mapa/3899 · New Hanover · Correios · Correios · Emerald Ranch
-- #mapa/3900 · West Elizabeth · Correios · Correios · Strawberry
-- #mapa/3901 · New Austin · Correios · Correios · Benedict Point
-- #mapa/3902 · New Hanover · Correios · Correios · Annesburg
-- #mapa/3903 · Lemoyne · Salões · Salões · Saint Denis
-- #mapa/3904 · Lemoyne · Salões · Salões · Saint Denis
-- #mapa/3905 · New Hanover · Salões · Salões · Valentine
-- #mapa/3906 · Lemoyne · Salões · Salões · Rhodes
-- #mapa/3907 · West Elizabeth · Salões · Salões · Blackwater
-- #mapa/3908 · New Hanover · Salões · Salões · Valentine
-- #mapa/3909 · New Hanover · Salões · Salões · Van Horn Trading Post
-- #mapa/3910 · New Austin · Salões · Salões · Armadillo
-- #mapa/3911 · New Austin · Salões · Salões · Tumbleweed
-- #mapa/3912 · Lemoyne · Estábulos · Estábulos · Saint Denis
-- #mapa/3913 · West Elizabeth · Estábulos · Estábulos · Blackwater
-- #mapa/3914 · New Hanover · Estábulos · Estábulos · Valentine
-- #mapa/3915 · New Hanover · Estábulos · Estábulos · Van Horn
-- #mapa/3916 · West Elizabeth · Estábulos · Estábulos · Strawberry
-- #mapa/3917 · Lemoyne · Estábulos · Estábulos · Scarlett Meadows
-- #mapa/3918 · New Austin · Estábulos · Estábulos · Tumbleweed
-- #mapa/3919 · Lemoyne · Diligências · Diligências · Saint Denis
-- #mapa/3920 · New Hanover · Diligências · Diligências · Valentine
-- #mapa/3921 · New Hanover · Diligências · Diligências · Emerald Ranch
-- #mapa/3922 · Lemoyne · Diligências · Diligências · Rhodes
-- #mapa/3923 · West Elizabeth · Diligências · Diligências · Strawberry
-- #mapa/3924 · West Elizabeth · Diligências · Diligências · Blackwater
-- #mapa/3925 · New Austin · Diligências · Diligências · Tumbleweed
-- #mapa/3926 · New Hanover · Diligências · Diligências · Van Horn Trading Post
-- #mapa/3927 · New Austin · Diligências · Diligências · Armadillo
-- #mapa/3928 · New Austin · Diligências · Diligências · MacFarlane's Ranch
-- #mapa/3929 · New Hanover · Diligências · Diligências · Annesburg
-- #mapa/3930 · Ambarino · Diligências · Diligências · Colter
-- #mapa/3931 · Ambarino · Diligências · Diligências · Wapiti Indian Reservation
-- #mapa/3932 · Lemoyne · Alfaiates · Alfaiates · Saint Denis
-- #mapa/3933 · West Elizabeth · Alfaiates · Alfaiates · Blackwater
-- #mapa/3934 · New Austin · Estações · Estação · Benedict Point
-- #mapa/3935 · New Hanover · Estações · Estação · Van Horn
-- #mapa/3936 · New Hanover · Estações · Estação · Valentine
-- #mapa/3937 · New Hanover · Estações · Estação · Emerald Station
-- #mapa/3938 · Lemoyne · Estações · Estação · Rhodes
-- #mapa/3939 · Lemoyne · Estações · Estação · Saint Denis
-- #mapa/3940 · New Hanover · Estações · Estação · Annesburg
-- #mapa/3941 · West Elizabeth · Estações · Estação · Wallace Station
-- #mapa/3942 · West Elizabeth · Estações · Estação · Riggs Station
-- #mapa/3943 · Lemoyne · Armadilheiros · Armadilheiros · Saint Denis
-- #mapa/3944 · New Hanover · Armadilheiros · Armadilheiros · Butcher Creek
-- #mapa/3945 · West Elizabeth · Armadilheiros · Armadilheiros · Blackwater
-- #mapa/3946 · West Elizabeth · Armadilheiros · Armadilheiros · Manzanita Trading Post
-- #mapa/3947 · West Elizabeth · Armadilheiros · Armadilheiros · Pronghorn Ranch
-- #mapa/3961 · Lemoyne · Missões secundárias · Fundraiser
-- #mapa/3962 · New Hanover · Missões secundárias · All That Glitters - Jack Hall Gang Treasure Hunt
-- #mapa/3963 · New Hanover · Missões secundárias · The Noblest of Men, and a Woman
-- #mapa/3964 · West Elizabeth · Missões secundárias · Arcadia For Amateurs (I)
-- #mapa/3965 · New Hanover · Missões secundárias · A Test of Faith
-- #mapa/3966 · New Hanover · Missões secundárias · The Smell of the Grease Paint
-- #mapa/3967 · Lemoyne · Missões secundárias · The Mercies of Knowledge (I)
-- #mapa/3968 · Lemoyne · Missões secundárias · He's British, of Course
-- #mapa/3969 · Lemoyne · Missões secundárias · The Iniquities of History
-- #mapa/3970 · New Hanover · Missões secundárias · A Fisher of Fish
-- #mapa/3971 · West Elizabeth · Missões secundárias · Geology for Beginners
-- #mapa/3972 · New Hanover · Missões secundárias · American Dreams
-- #mapa/3973 · New Hanover · Missões secundárias · Smoking and Other Hobbies
-- #mapa/3974 · Lemoyne · Missões secundárias · A Bright Bouncing Boy (I)
-- #mapa/3975 · Lemoyne · Missões secundárias · The Artist's Way (I)
-- #mapa/3976 · Lemoyne · Missões secundárias · Idealism and Pragmatism for Beginners
-- #mapa/3977 · Lemoyne · Missões secundárias · No Good Deed
-- #mapa/3978 · Lemoyne · Missões secundárias · Help a Brother Out
-- #mapa/3979 · New Hanover · Missões secundárias · Oh, Brother
-- #mapa/3980 · Lemoyne · Missões secundárias · The Ties that Bind Us
-- #mapa/3981 · Lemoyne · Missões secundárias · Duchesses and Other Animals
-- #mapa/3982 · West Elizabeth · Missões secundárias · The American Inferno, Burnt Out
-- #mapa/3983 · Lemoyne · Missões secundárias · A Fine Night For It
-- #mapa/3984 · Ambarino · Missões secundárias · The Veteran
-- #mapa/3985 · New Hanover · Missões secundárias · The Wisdom of the Elders
-- #mapa/3986 · New Hanover · Missões secundárias · The Widow of Willard's Rest
-- #mapa/3987 · Lemoyne · Missões secundárias · Of Men and Angels
-- #mapa/3988 · Lemoyne · Missões secundárias · Brothers and Sisters, One and All
-- #mapa/3989 · New Hanover · Missões secundárias · Do Not Seek Absolution
-- #mapa/3990 · New Hanover · Missões secundárias · To the Ends of the Earth
-- #mapa/3991 · Lemoyne · Missões secundárias · Arcadia For Amateurs (IV)
-- #mapa/3992 · New Hanover · Missões secundárias · Arcadia For Amateurs (V)
-- #mapa/3993 · New Hanover · Missões secundárias · Arcadia For Amateurs (III)
-- #mapa/3994 · West Elizabeth · Missões secundárias · Arcadia For Amateurs (II)
-- #mapa/3995 · New Hanover · Missões secundárias · Oh, Brother (III)
-- #mapa/3996 · New Hanover · Missões secundárias · Oh, Brother (II)
-- #mapa/3997 · Lemoyne · Missões secundárias · The Ties That Bind Us (II)
-- #mapa/3998 · West Elizabeth · Missões secundárias · The Ties That Bind Us (V)
-- #mapa/3999 · New Hanover · Missões secundárias · A Bright Bouncing Boy (II)
-- #mapa/4000 · Lemoyne · Missões secundárias · The Artist's Way (II)
-- #mapa/4001 · Lemoyne · Missões secundárias · The Artist's Way (III)
-- #mapa/4002 · Lemoyne · Missões secundárias · The Mercies of Knowledge (II)
-- #mapa/4003 · Lemoyne · Missões secundárias · The Mercies of Knowledge (III)
-- #mapa/4004 · New Hanover · Missões secundárias · The Mercies of Knowledge (VI)
-- #mapa/4005 · New Hanover · Missões secundárias · A Better World, A New Friend
-- #mapa/4006 · Lemoyne · Blackjack · Blackjack · Rhodes
-- #mapa/4007 · New Hanover · Blackjack · Blackjack · Van Horn Trading Post
-- #mapa/4008 · West Elizabeth · Blackjack · Blackjack · Blackwater
-- #mapa/4009 · Lemoyne · Dominó · Dominó · Saint Denis
-- #mapa/4010 · New Hanover · Dominó · Dominó · Emerald Ranch
-- #mapa/4011 · West Elizabeth · Dominó · Dominó · Blackwater
-- #mapa/4012 · Lemoyne · Jogo da faca · Jogo da faca · Braithwaite Manor
-- #mapa/4013 · New Hanover · Jogo da faca · Jogo da faca · Van Horn Trading Post
-- #mapa/4014 · West Elizabeth · Jogo da faca · Jogo da faca · Strawberry
-- #mapa/4015 · New Hanover · Jogo da faca · Jogo da faca · Valentine
-- #mapa/4016 · Lemoyne · Póquer · Póquer · Braithwaite Manor
-- #mapa/4017 · Lemoyne · Póquer · Póquer · Saint Denis
-- #mapa/4018 · New Hanover · Póquer · Póquer · Valentine
-- #mapa/4019 · New Hanover · Póquer · Póquer · Blackwater
-- #mapa/4020 · New Austin · Póquer · Póquer · Tumbleweed
-- #mapa/4021 · West Elizabeth · Póquer · Póquer · Blackwater
-- #mapa/4022 · Lemoyne · Acampamentos · Clemens Point Camp
-- #mapa/4023 · New Hanover · Acampamentos · Beaver Hollow Camp
-- #mapa/4024 · Lemoyne · Acampamentos · Lakay Camp
-- #mapa/4026 · Lemoyne · Acampamentos · Shady Belle Camp
-- #mapa/4027 · West Elizabeth · Acampamentos · Pronghorn Ranch
-- #mapa/4028 · New Hanover · Segredos · UFO
-- #mapa/4029 · Lemoyne · Mistérios · Massive Dead Snake
-- #mapa/4030 · Ambarino · Mistérios · Witch's Cauldron
-- #mapa/4031 · Ambarino · Mistérios · Robot
-- #mapa/4032 · Ambarino · Mistérios · Conversation with a Giant - Starting Point
-- #mapa/4033 · Lemoyne · Segredos · Ghost Train
-- #mapa/4034 · New Hanover · Mistérios · Deformed Singer
-- #mapa/4035 · Lemoyne · Segredos · Vampire
-- #mapa/4036 · Ambarino · Mistérios · Conversation with a Giant - Cave
-- #mapa/4037 · New Austin · Mistérios · Mexico Glitch
-- #mapa/4038 · New Hanover · Mistérios · Glowing Pentagram
-- #mapa/4039 · New Hanover · Mistérios · Whiskey Tree
-- #mapa/4040 · New Hanover · Mistérios · Sheep Lover
-- #mapa/4041 · Lemoyne · Mistérios · Josiah Trelawny's House
-- #mapa/4042 · New Hanover · Mistérios · Missing Princess Poster
-- #mapa/4043 · West Elizabeth · Mistérios · Manzanita Post Mystery
-- #mapa/4044 · New Austin · Mistérios · Alchemist's House
-- #mapa/4045 · New Hanover · Mistérios · The Whispering Forest
-- #mapa/4046 · West Elizabeth · Mistérios · Taxidermy Gorilla
-- #mapa/4047 · Ambarino · Mistérios · Frozen Cattle Drive
-- #mapa/4048 · Lemoyne · Mistérios · Well
-- #mapa/4049 · New Austin · Segredos · Strange Man Portrait
-- #mapa/4050 · West Elizabeth · Segredos · UFO #2
-- #mapa/4051 · West Elizabeth · Mistérios · Blackwater Athletics Team
-- #mapa/4052 · West Elizabeth · Mistérios · Rock Painting #1
-- #mapa/4053 · West Elizabeth · Mistérios · Rock Painting #2
-- #mapa/4054 · West Elizabeth · Mistérios · Rock Painting #3
-- #mapa/4055 · West Elizabeth · Mistérios · Rock Painting #4
-- #mapa/4056 · Ambarino · Mistérios · Leader X Tree
-- #mapa/4057 · Lemoyne · Mistérios · Shallow Grave
-- #mapa/4058 · Lemoyne · Mistérios · Severed Arm
-- #mapa/4059 · Lemoyne · Mistérios · Pagan Symbols on a Tree (1/3)
-- #mapa/4060 · West Elizabeth · Mistérios · Pagan Ritual Painting
-- #mapa/4061 · Ambarino · Mistérios · New Hanover Rock Arrangement
-- #mapa/4062 · Lemoyne · Mistérios · Pagan Symbols on a Tree (2/3)
-- #mapa/4063 · New Hanover · Mistérios · Rains Fall
-- #mapa/4064 · New Hanover · Mistérios · Meteor Shower
-- #mapa/4065 · New Hanover · Mistérios · Joshua Burgess
-- #mapa/4066 · New Hanover · Mistérios · Miriam Wegner
-- #mapa/4067 · Lemoyne · Mistérios · Workers' Gravestone
-- #mapa/4068 · New Austin · Mistérios · El Presidio
-- #mapa/4069 · West Elizabeth · Mistérios · Precarious Wagon
-- #mapa/4070 · New Hanover · Mistérios · "Why" Trees
-- #mapa/4071 · West Elizabeth · Mistérios · Pagan Grave
-- #mapa/4072 · Lemoyne · Mistérios · Pagan Symbols on a Tree 3/3
-- #mapa/4073 · New Austin · Mistérios · Hanging Man & Hearse
-- #mapa/4074 · New Austin · Mistérios · Legendary Channel Catfish
-- #mapa/4075 · Lemoyne · Mistérios · Bayonet in Tree
-- #mapa/4076 · Lemoyne · Segredos · Ghosts of Bolger Glade
-- #mapa/4077 · West Elizabeth · Mistérios · Pan Tree
-- #mapa/4078 · Lemoyne · Mistérios · Tilly Jackson
-- #mapa/4079 · West Elizabeth · Mistérios · Greta Van Der Linde
-- #mapa/4080 · New Hanover · Mistérios · Chain Gang
-- #mapa/4081 · New Hanover · Mistérios · Cave Painting
-- #mapa/4082 · Lemoyne · Mistérios · Shiver Me Timbers
-- #mapa/4083 · New Austin · Mistérios · A Cowboy of No Name
-- #mapa/4084 · Lemoyne · Mistérios · Simon Pearson
-- #mapa/4085 · Lemoyne · Mistérios · Boat in Tree
-- #mapa/4086 · New Hanover · Mistérios · Mary-Beth Gaskill
-- #mapa/4087 · New Hanover · Mistérios · Lillie <3 Alfred
-- #mapa/4088 · New Austin · Mistérios · Thirsty Work
-- #mapa/4089 · West Elizabeth · Referências · Mount Shann
-- #mapa/4090 · New Hanover · Referências · Caliban's Seat
-- #mapa/4091 · Ambarino · Referências · Window Rock
-- #mapa/4092 · Ambarino · Referências · Cotorra Springs
-- #mapa/4093 · Ambarino · Referências · Barrow Lagoon
-- #mapa/4095 · New Hanover · Referências · Downes Ranch
-- #mapa/4096 · Lemoyne · Referências · Hill Haven Ranch
-- #mapa/4097 · New Hanover · Referências · Reed Cottage
-- #mapa/4098 · Lemoyne · Referências · Lonnie's Shack
-- #mapa/4099 · West Elizabeth · Referências · Black Bone Forest
-- #mapa/4100 · West Elizabeth · Referências · Beryl's Dream
-- #mapa/4101 · New Hanover · Referências · Emerald Station
-- #mapa/4102 · New Hanover · Referências · Granger's Hoggery
-- #mapa/4103 · Lemoyne · Referências · Hagen Orchards
-- #mapa/4104 · New Hanover · Referências · Fort Brennand
-- #mapa/4105 · New Hanover · Referências · Huron Glen
-- #mapa/4106 · New Hanover · Referências · Black Balsam Rise
-- #mapa/4107 · West Elizabeth · Referências · Millesani Claim
-- #mapa/4108 · West Elizabeth · Referências · Wallace Overlook
-- #mapa/4109 · West Elizabeth · Referências · Painted Sky
-- #mapa/4110 · West Elizabeth · Referências · Valley View
-- #mapa/4111 · New Austin · Referências · Pike's Basin
-- #mapa/4112 · New Austin · Referências · Cueva Seca
-- #mapa/4113 · New Austin · Referências · Ridgewood Farm
-- #mapa/4114 · New Austin · Referências · Repentance
-- #mapa/4115 · New Austin · Referências · Rattlesnake Hollow
-- #mapa/4116 · New Austin · Referências · Oddfellow's Rest
-- #mapa/4117 · New Austin · Referências · The Hanging Rock
-- #mapa/4118 · New Austin · Referências · Two Crows
-- #mapa/4119 · New Austin · Referências · Riley's Charge
-- #mapa/4120 · New Austin · Referências · Coot's Chapel
-- #mapa/4121 · New Austin · Referências · Brittlebrush Trawl
-- #mapa/4122 · West Elizabeth · Referências · Nekoti Rock
-- #mapa/4123 · West Elizabeth · Referências · Broken Tree
-- #mapa/4124 · West Elizabeth · Referências · Evelyn Miller Camp
-- #mapa/4125 · West Elizabeth · Referências · Cochinay
-- #mapa/4126 · West Elizabeth · Referências · Fort Riggs
-- #mapa/4127 · Lemoyne · Referências · Face Rock
-- #mapa/4128 · Lemoyne · Referências · Siltwater Strand
-- #mapa/4129 · Lemoyne · Referências · Copperhead Landing
-- #mapa/4130 · New Hanover · Referências · Mossy Flats
-- #mapa/4131 · Ambarino · Referências · Ewing Basin
-- #mapa/4132 · Lemoyne · Referências · Radley's Pasture
-- #mapa/4133 · Ambarino · Referências · The Loft
-- #mapa/4134 · West Elizabeth · Referências · Old Tom's Blind
-- #mapa/4135 · New Hanover · Referências · Carmody Dell
-- #mapa/4136 · Ambarino · Referências · Micah's Hideout
-- #mapa/4137 · Lemoyne · Referências · Prinz & Co
-- #mapa/4138 · New Austin · Referências · Gaptooth Breach
-- #mapa/4139 · New Austin · Referências · Solomon's Folly
-- #mapa/4140 · West Elizabeth · Referências · Beecher's Hope
-- #mapa/4141 · West Elizabeth · Referências · Hanging Dog Ranch
-- #mapa/4142 · New Hanover · Referências · Castor's Ridge
-- #mapa/4143 · New Hanover · Referências · Chadwick Farm
-- #mapa/4144 · New Hanover · Referências · Beaver Hollow
-- #mapa/4145 · Lemoyne · Referências · Macomb's End
-- #mapa/4146 · Lemoyne · Referências · Merkins Waller
-- #mapa/4147 · Lemoyne · Referências · Fishing Spot
-- #mapa/4148 · Lemoyne · Referências · Clemens Point
-- #mapa/4149 · Lemoyne · Referências · Shady Belle
-- #mapa/4150 · New Hanover · Referências · Guthrie Farm
-- #mapa/4151 · New Hanover · Ossos de dinossauro · Osso de dinossauro · 01
-- #mapa/4152 · New Hanover · Ossos de dinossauro · Osso de dinossauro · 02
-- #mapa/4153 · New Hanover · Ossos de dinossauro · Osso de dinossauro · 03
-- #mapa/4154 · New Hanover · Ossos de dinossauro · Osso de dinossauro · 04
-- #mapa/4155 · West Elizabeth · Ossos de dinossauro · Osso de dinossauro · 05
-- #mapa/4156 · Ambarino · Ossos de dinossauro · Osso de dinossauro · 06
-- #mapa/4157 · New Hanover · Ossos de dinossauro · Osso de dinossauro · 07
-- #mapa/4158 · New Hanover · Ossos de dinossauro · Osso de dinossauro · 08
-- #mapa/4159 · New Austin · Ossos de dinossauro · Osso de dinossauro · 09
-- #mapa/4160 · New Austin · Ossos de dinossauro · Osso de dinossauro · 10
-- #mapa/4161 · New Austin · Ossos de dinossauro · Osso de dinossauro · 11
-- #mapa/4162 · New Austin · Ossos de dinossauro · Osso de dinossauro · 12
-- #mapa/4163 · New Hanover · Ossos de dinossauro · Osso de dinossauro · 13
-- #mapa/4164 · Ambarino · Ossos de dinossauro · Osso de dinossauro · 14
-- #mapa/4165 · Ambarino · Ossos de dinossauro · Osso de dinossauro · 15
-- #mapa/4166 · Ambarino · Ossos de dinossauro · Osso de dinossauro · 16
-- #mapa/4167 · Ambarino · Ossos de dinossauro · Osso de dinossauro · 17
-- #mapa/4168 · Ambarino · Ossos de dinossauro · Osso de dinossauro · 18
-- #mapa/4169 · New Hanover · Ossos de dinossauro · Osso de dinossauro · 19
-- #mapa/4170 · New Hanover · Ossos de dinossauro · Osso de dinossauro · 20
-- #mapa/4171 · New Hanover · Ossos de dinossauro · Osso de dinossauro · 21
-- #mapa/4172 · New Hanover · Ossos de dinossauro · Osso de dinossauro · 22
-- #mapa/4173 · Ambarino · Ossos de dinossauro · Osso de dinossauro · 23
-- #mapa/4174 · West Elizabeth · Ossos de dinossauro · Osso de dinossauro · 24
-- #mapa/4175 · New Hanover · Ossos de dinossauro · Osso de dinossauro · 25
-- #mapa/4176 · West Elizabeth · Ossos de dinossauro · Osso de dinossauro · 26
-- #mapa/4177 · New Austin · Ossos de dinossauro · Osso de dinossauro · 27
-- #mapa/4178 · New Austin · Ossos de dinossauro · Osso de dinossauro · 28
-- #mapa/4179 · New Austin · Ossos de dinossauro · Osso de dinossauro · 29
-- #mapa/4180 · New Austin · Ossos de dinossauro · Osso de dinossauro · 30
-- #mapa/4181 · Ambarino · Apanhadores de sonhos · Apanhador de sonhos · 01
-- #mapa/4182 · Ambarino · Apanhadores de sonhos · Apanhador de sonhos · 02
-- #mapa/4183 · Ambarino · Apanhadores de sonhos · Apanhador de sonhos · 03
-- #mapa/4184 · Ambarino · Apanhadores de sonhos · Apanhador de sonhos · 04
-- #mapa/4185 · New Hanover · Apanhadores de sonhos · Apanhador de sonhos · 05
-- #mapa/4186 · Lemoyne · Apanhadores de sonhos · Apanhador de sonhos · 06
-- #mapa/4187 · New Hanover · Apanhadores de sonhos · Apanhador de sonhos · 07
-- #mapa/4188 · New Hanover · Apanhadores de sonhos · Apanhador de sonhos · 08
-- #mapa/4189 · New Hanover · Apanhadores de sonhos · Apanhador de sonhos · 09
-- #mapa/4190 · New Hanover · Apanhadores de sonhos · Apanhador de sonhos · 10
-- #mapa/4191 · New Hanover · Apanhadores de sonhos · Apanhador de sonhos · 11
-- #mapa/4192 · New Hanover · Apanhadores de sonhos · Apanhador de sonhos · 12
-- #mapa/4193 · New Hanover · Apanhadores de sonhos · Apanhador de sonhos · 13
-- #mapa/4194 · New Hanover · Apanhadores de sonhos · Apanhador de sonhos · 14
-- #mapa/4195 · New Hanover · Apanhadores de sonhos · Apanhador de sonhos · 15
-- #mapa/4196 · New Hanover · Apanhadores de sonhos · Apanhador de sonhos · 16
-- #mapa/4197 · New Hanover · Apanhadores de sonhos · Apanhador de sonhos · 17
-- #mapa/4198 · New Hanover · Apanhadores de sonhos · Apanhador de sonhos · 18
-- #mapa/4199 · New Hanover · Apanhadores de sonhos · Apanhador de sonhos · 19
-- #mapa/4200 · Lemoyne · Apanhadores de sonhos · Apanhador de sonhos · 20
-- #mapa/4201 · Ambarino · Gravuras rupestres · Gravura · 01
-- #mapa/4202 · Ambarino · Gravuras rupestres · Gravura · 02
-- #mapa/4203 · Ambarino · Gravuras rupestres · Gravura · 03
-- #mapa/4204 · New Hanover · Gravuras rupestres · Gravura · 04
-- #mapa/4205 · West Elizabeth · Gravuras rupestres · Gravura · 05
-- #mapa/4206 · West Elizabeth · Gravuras rupestres · Gravura · 06
-- #mapa/4207 · New Hanover · Gravuras rupestres · Gravura · 07
-- #mapa/4208 · Ambarino · Gravuras rupestres · Gravura · 08
-- #mapa/4209 · New Hanover · Gravuras rupestres · Gravura · 09
-- #mapa/4210 · New Hanover · Gravuras rupestres · Gravura · 10
-- #mapa/4211 · Ambarino · Sepulturas · Sepultura · 01
-- #mapa/4212 · Ambarino · Sepulturas · Sepultura · 02
-- #mapa/4213 · Ambarino · Sepulturas · Sepultura · 03
-- #mapa/4214 · Lemoyne · Sepulturas · Sepultura · 04
-- #mapa/4215 · Ambarino · Sepulturas · Sepultura · 05
-- #mapa/4216 · Lemoyne · Sepulturas · Sepultura · 06
-- #mapa/4217 · Lemoyne · Sepulturas · Sepultura · 07
-- #mapa/4218 · New Hanover · Sepulturas · Sepultura · 08
-- #mapa/4219 · Lemoyne · Sepulturas · Sepultura · 09
-- #mapa/4407 · Lemoyne · Exóticos · Ovos de jacaré · 01
-- #mapa/4408 · Lemoyne · Exóticos · Ovos de jacaré · 02
-- #mapa/4409 · Lemoyne · Exóticos · Ovos de jacaré · 03
-- #mapa/4410 · Lemoyne · Exóticos · Ovos de jacaré · 04
-- #mapa/4411 · Lemoyne · Exóticos · Ovos de jacaré · 05
-- #mapa/4412 · Lemoyne · Exóticos · Ovos de jacaré · 06
-- #mapa/4413 · Lemoyne · Exóticos · Ovos de jacaré · 07
-- #mapa/4414 · Lemoyne · Exóticos · Ovos de jacaré · 08
-- #mapa/4415 · Lemoyne · Exóticos · Ovos de jacaré · 09
-- #mapa/4416 · Lemoyne · Exóticos · Ovos de jacaré · 10
-- #mapa/4417 · Lemoyne · Exóticos · Ovos de jacaré · 11
-- #mapa/4418 · Lemoyne · Exóticos · Ovos de jacaré · 12
-- #mapa/4419 · Lemoyne · Exóticos · Ovos de jacaré · 13
-- #mapa/4420 · Lemoyne · Exóticos · Ovos de jacaré · 14
-- #mapa/4421 · Lemoyne · Exóticos · Ovos de jacaré · 15
-- #mapa/4422 · Lemoyne · Exóticos · Ovos de jacaré · 16
-- #mapa/4423 · Lemoyne · Exóticos · Ovos de jacaré · 17
-- #mapa/4424 · Lemoyne · Exóticos · Ovos de jacaré · 18
-- #mapa/4425 · Lemoyne · Exóticos · Ovos de jacaré · 19
-- #mapa/4426 · Lemoyne · Exóticos · Ovos de jacaré · 20
-- #mapa/4427 · New Hanover · Baús · Baú · 01
-- #mapa/4428 · New Hanover · Baús · Baú · 02
-- #mapa/4429 · New Hanover · Baús · Baú · 03
-- #mapa/4430 · New Hanover · Baús · Baú · 04
-- #mapa/4431 · New Hanover · Baús · Baú · 05
-- #mapa/4432 · Lemoyne · Baús · Baú · 06
-- #mapa/4433 · Lemoyne · Baús · Baú · 07
-- #mapa/4434 · Lemoyne · Baús · Baú · 08
-- #mapa/4435 · Lemoyne · Baús · Baú · 09
-- #mapa/4436 · Ambarino · Baús · Baú · 10
-- #mapa/4437 · Lemoyne · Baús · Baú · 11
-- #mapa/4438 · Ambarino · Baús · Baú · 12
-- #mapa/4439 · New Hanover · Baús · Baú · 13
-- #mapa/4440 · Ambarino · Baús · Baú · 14
-- #mapa/4441 · West Elizabeth · Baús · Baú · 15
-- #mapa/4442 · Lemoyne · Baús · Baú · 16
-- #mapa/4443 · Ambarino · Baús · Baú · 17
-- #mapa/4444 · West Elizabeth · Baús · Baú · 18
-- #mapa/4445 · New Austin · Baús · Baú · 19
-- #mapa/4446 · Lemoyne · Baús · Baú · 20
-- #mapa/4447 · New Hanover · Baús · Baú · 21
-- #mapa/4448 · Ambarino · Baús · Baú · 22
-- #mapa/4449 · West Elizabeth · Baús · Baú · 23
-- #mapa/4450 · Lemoyne · Baús · Baú · 24
-- #mapa/4451 · Lemoyne · Baús · Baú · 25
-- #mapa/4452 · West Elizabeth · Baús · Baú · 26
-- #mapa/4453 · West Elizabeth · Baús · Baú · 27
-- #mapa/4454 · Lemoyne · Baús · Baú · 28
-- #mapa/4455 · West Elizabeth · Baús · Baú · 29
-- #mapa/4456 · New Hanover · Baús · Baú · 30
-- #mapa/4457 · Lemoyne · Baús · Baú · 31
-- #mapa/4458 · Ambarino · Baús · Baú · 32
-- #mapa/4459 · New Hanover · Baús · Baú · 33
-- #mapa/4460 · New Hanover · Baús · Baú · 34
-- #mapa/4461 · New Hanover · Baús · Baú · 35
-- #mapa/4462 · West Elizabeth · Baús · Baú · 36
-- #mapa/4463 · Lemoyne · Baús · Baú · 37
-- #mapa/4464 · New Hanover · Baús · Baú · 38
-- #mapa/4465 · Lemoyne · Baús · Baú · 39
-- #mapa/4466 · New Hanover · Baús · Baú · 40
-- #mapa/4467 · West Elizabeth · Baús · Baú · 41
-- #mapa/4468 · Lemoyne · Baús · Baú · 42
-- #mapa/4469 · New Hanover · Baús · Baú · 43
-- #mapa/4470 · New Hanover · Baús · Baú · 44
-- #mapa/4471 · New Hanover · Baús · Baú · 45
-- #mapa/4472 · Lemoyne · Baús · Baú · 46
-- #mapa/4473 · New Hanover · Baús · Baú · 47
-- #mapa/4474 · Lemoyne · Baús · Baú · 48
-- #mapa/4475 · Ambarino · Baús · Baú · 49
-- #mapa/4476 · New Hanover · Baús · Baú · 50
-- #mapa/4477 · Lemoyne · Baús · Baú · 51
-- #mapa/4478 · New Hanover · Baús · Baú · 52
-- #mapa/4479 · West Elizabeth · Baús · Baú · 53
-- #mapa/4480 · Ambarino · Baús · Baú · 54
-- #mapa/4481 · Ambarino · Baús · Baú · 55
-- #mapa/4482 · New Hanover · Baús · Baú · 56
-- #mapa/4483 · West Elizabeth · Baús · Baú · 57
-- #mapa/4484 · New Hanover · Baús · Baú · 58
-- #mapa/4485 · New Hanover · Baús · Baú · 59
-- #mapa/4486 · Ambarino · Baús · Baú · 60
-- #mapa/4487 · Lemoyne · Baús · Baú · 61
-- #mapa/4488 · New Austin · Baús · Baú · 62
-- #mapa/4489 · New Austin · Baús · Baú · 63
-- #mapa/4490 · New Austin · Baús · Baú · 64
-- #mapa/4491 · New Austin · Baús · Baú · 65
-- #mapa/4492 · New Austin · Baús · Baú · 66
-- #mapa/4493 · New Austin · Baús · Baú · 67
-- #mapa/4494 · New Austin · Baús · Baú · 68
-- #mapa/4495 · New Austin · Baús · Baú · 69
-- #mapa/4496 · New Austin · Baús · Baú · 70
-- #mapa/4497 · New Austin · Baús · Baú · 71
-- #mapa/4498 · New Austin · Baús · Baú · 72
-- #mapa/4499 · New Hanover · Baús · Baú · 73
-- #mapa/4500 · Lemoyne · Baús · Baú · 74
-- #mapa/4501 · West Elizabeth · Baús · Baú · 75
-- #mapa/4502 · West Elizabeth · Baús · Baú · 76
-- #mapa/4503 · New Hanover · Baús · Baú · 77
-- #mapa/4504 · New Hanover · Baús · Baú · 78
-- #mapa/4505 · Ambarino · Baús · Baú · 79
-- #mapa/4506 · Lemoyne · Baús · Baú · 80
-- #mapa/4507 · New Hanover · Baús · Baú · 81
-- #mapa/4508 · New Austin · Baús · Baú · 82
-- #mapa/4509 · Ambarino · Baús · Baú · 83
-- #mapa/4510 · Lemoyne · Exóticos · Toca de lagostim · 01
-- #mapa/4511 · Lemoyne · Exóticos · Toca de lagostim · 02
-- #mapa/4512 · Lemoyne · Exóticos · Toca de lagostim · 03
-- #mapa/4513 · Lemoyne · Exóticos · Toca de lagostim · 04
-- #mapa/4514 · Lemoyne · Exóticos · Toca de lagostim · 05
-- #mapa/4515 · Lemoyne · Exóticos · Toca de lagostim · 06
-- #mapa/4516 · Lemoyne · Exóticos · Toca de lagostim · 07
-- #mapa/4517 · Lemoyne · Exóticos · Toca de lagostim · 08
-- #mapa/4518 · Lemoyne · Exóticos · Toca de lagostim · 09
-- #mapa/4519 · Lemoyne · Exóticos · Toca de lagostim · 10
-- #mapa/4520 · Lemoyne · Exóticos · Toca de lagostim · 11
-- #mapa/4521 · Lemoyne · Exóticos · Toca de lagostim · 12
-- #mapa/4522 · Lemoyne · Exóticos · Toca de lagostim · 13
-- #mapa/4523 · Lemoyne · Exóticos · Toca de lagostim · 14
-- #mapa/4524 · Lemoyne · Exóticos · Toca de lagostim · 15
-- #mapa/4525 · Lemoyne · Exóticos · Toca de lagostim · 16
-- #mapa/4526 · Lemoyne · Exóticos · Toca de lagostim · 17
-- #mapa/5335 · Ambarino · Barras de ouro · Comboio descarrilado · Granite Pass
+- #mapa/4 · Horseshoe Overlook · Tema · [atlas758](https://www.gtabase.com/red-dead-redemption-2/missions/eastward-bound)
+- #mapa/5 · Limpany · Tema · [campotr17](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-les-tresor-des-morts-1-3.jpg)
+- #mapa/6 · Emerald Ranch · Tema · [atlas895](https://www.gtabase.com/red-dead-redemption-2/characters/seamus)
+- #mapa/11 · Flatneck Station · Tema · [ps9](assets/fotos/ps9.webp)
+- #mapa/12 · O’Creagh’s Run · Tema · [campotr2](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-jack-hall-4-3.jpg)
+- #mapa/13 · Van Horn · Tema · [atlas245](https://www.gtabase.com/red-dead-redemption-2/missions/the-delights-of-van-horn)
+- #mapa/14 · Ellie Anne Swan · Pessoa · [atlas1122](https://www.gtabase.com/red-dead-redemption-2/characters/ellie-anne-swan)
+- #mapa/15 · Lindsey Wofford · Pessoa · [atlas682](https://www.gtabase.com/red-dead-redemption-2/characters/lindsey-wofford)
+- #mapa/16 · Joshua Brown · Pessoa · [atlas1161](https://www.gtabase.com/red-dead-redemption-2/characters/joshua-brown)
+- #mapa/17 · Otis Skinner · Pessoa · [atlas894](https://www.gtabase.com/red-dead-redemption-2/characters/otis-skinner)
+- #mapa/18 · Joaquin Arroyo · Pessoa · [atlas109](https://www.gtabase.com/red-dead-redemption-2/characters/joaquin-arroyo)
+- #mapa/19 · Mark Johnson · Pessoa · [atlas219](https://www.gtabase.com/red-dead-redemption-2/characters/mark-johnson)
+- #mapa/20 · Anthony Foreman · Pessoa · [atlas215](https://www.gtabase.com/red-dead-redemption-2/characters/anthony-foreman)
+- #mapa/21 · Robbie Laidlaw · Pessoa · [atlas633](https://www.gtabase.com/red-dead-redemption-2/characters/robbie-laidlaw)
+- #mapa/22 · Elias Green · Pessoa · [atlas1121](https://www.gtabase.com/red-dead-redemption-2/characters/elias-green)
+- #mapa/23 · Benedict Allbright · Pessoa · [atlas62](https://www.gtabase.com/red-dead-redemption-2/characters/benedict-allbright)
+- #mapa/24 · Esteban Cortez · Pessoa · [atlas105](https://www.gtabase.com/red-dead-redemption-2/characters/esteban-cortez)
+- #mapa/25 · Herman Zizendorf · Tema · [atlas40](https://www.gtabase.com/red-dead-redemption-2/missions/good-honest-snake-oil)
+- #mapa/26 · Camille de Millemont · Tema · [atlas40](https://www.gtabase.com/red-dead-redemption-2/missions/good-honest-snake-oil)
+- #mapa/27 · Bart Cavanaugh · Tema · [atlas40](https://www.gtabase.com/red-dead-redemption-2/missions/good-honest-snake-oil)
+- #mapa/172 · Pedidos de caça · Valentine · Tema · [atlas1029](https://www.gtabase.com/red-dead-redemption-2/strangers/a-better-world-a-new-friend-hunting-requests)
+- #mapa/173 · Pedidos de caça · Strawberry · Tema · [atlas1029](https://www.gtabase.com/red-dead-redemption-2/strangers/a-better-world-a-new-friend-hunting-requests)
+- #mapa/174 · Pedidos de caça · Rhodes · Tema · [atlas1029](https://www.gtabase.com/red-dead-redemption-2/strangers/a-better-world-a-new-friend-hunting-requests)
+- #mapa/175 · Pedidos de caça · Saint Denis · Tema · [atlas1029](https://www.gtabase.com/red-dead-redemption-2/strangers/a-better-world-a-new-friend-hunting-requests)
+- #mapa/176 · Pedidos de caça · Van Horn Trading Post · Tema · [atlas1029](https://www.gtabase.com/red-dead-redemption-2/strangers/a-better-world-a-new-friend-hunting-requests)
+- #mapa/3597 · Mysterious Hill Home · Zona · [ft16](assets/fotos/ft16.webp)
+- #mapa/3646 · Mysterious Aztec Writing #5 · Tema · [ft14](assets/fotos/ft14.webp)
+- #mapa/3647 · Mysterious Aztec Writing #3 · Tema · [ft14](assets/fotos/ft14.webp)
+- #mapa/3648 · Mysterious Aztec Writing #1 · Tema · [ft14](assets/fotos/ft14.webp)
+- #mapa/3649 · Mysterious Aztec Writing #6 · Tema · [ft14](assets/fotos/ft14.webp)
+- #mapa/3651 · Mysterious Aztec Writing #4 · Tema · [ft14](assets/fotos/ft14.webp)
+- #mapa/3652 · Mysterious Aztec Writing #2 · Tema · [ft14](assets/fotos/ft14.webp)
+- #mapa/3653 · Coal Mine Writing · Tema · [g2283](assets/fotos/g2283.webp)
+- #mapa/3654 · Flattened Cabin · Zona · [ft16](assets/fotos/ft16.webp)
+- #mapa/3655 · Hani's Bethel · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/3656 · Old Harry Fen Shack · Zona · [ft7](assets/fotos/ft7.webp)
+- #mapa/3657 · Lenora View · Zona · [g2271](assets/fotos/g2271.webp)
+- #mapa/3658 · Clawson's Rest · Zona · [g2572](assets/fotos/g2572.webp)
+- #mapa/3659 · Dodd's Bluff · Zona · [ft16](assets/fotos/ft16.webp)
+- #mapa/3660 · Lucky's Cabin · Tema · [atlas39](https://www.gtabase.com/red-dead-redemption-2/strangers/american-dreams)
+- #mapa/3661 · Fairvale Shanty · Zona · [ft16](assets/fotos/ft16.webp)
+- #mapa/3662 · Dormin Crest · Zona · [ft16](assets/fotos/ft16.webp)
+- #mapa/3663 · Ridge View Cabin · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/3664 · Osman Grove Cabin · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/3665 · Old Trail Rise · Zona · [ft7](assets/fotos/ft7.webp)
+- #mapa/3666 · Robard Farm · Zona · [atlas526](https://www.gtabase.com/red-dead-redemption-2/locations/rhodes-le)
+- #mapa/3667 · Martha's Swain · Zona · [ft16](assets/fotos/ft16.webp)
+- #mapa/3668 · Vetter's Echo Cabin · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/3669 · Shepherd's Rise Cabin · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/3670 · Bayall Edge Shack · Zona · [ft7](assets/fotos/ft7.webp)
+- #mapa/3671 · Bear Claw · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/3672 · Argil Rise Cabin · Zona · [atlas526](https://www.gtabase.com/red-dead-redemption-2/locations/rhodes-le)
+- #mapa/3673 · Crawdad Willies · Zona · [ft7](assets/fotos/ft7.webp)
+- #mapa/3674 · Old Greenbank Mill · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/3675 · Taxidermist House · Zona · [g2271](assets/fotos/g2271.webp)
+- #mapa/3676 · Adler Ranch · Zona · [ft16](assets/fotos/ft16.webp)
+- #mapa/3677 · Canebreak Manor · Zona · [g2268](assets/fotos/g2268.webp)
+- #mapa/3678 · MacLean's House · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/3679 · Trapper's Cabin · Zona · [g2268](assets/fotos/g2268.webp)
+- #mapa/3680 · Roadside Brothel · Zona · [g2283](assets/fotos/g2283.webp)
+- #mapa/3681 · Sawbone Clearing · Zona · [g2283](assets/fotos/g2283.webp)
+- #mapa/3682 · Manito Glade · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/3683 · Reed Cottage · Zona · [g2283](assets/fotos/g2283.webp)
+- #mapa/3684 · Deer Cottage · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/3685 · Lone Mule Stead · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/3686 · Swadbass Point · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/3687 · Tanner's Reach · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/3688 · Abandoned Mission · Zona · [ft6](assets/fotos/ft6.webp)
+- #mapa/3689 · Rio del Lobo House · Zona · [ft0](assets/fotos/ft0.webp)
+- #mapa/3690 · Lake Don Julio House · Zona · [ft0](assets/fotos/ft0.webp)
+- #mapa/3691 · Silent Stead · Zona · [ft0](assets/fotos/ft0.webp)
+- #mapa/3692 · The Scratching Post · Zona · [ft0](assets/fotos/ft0.webp)
+- #mapa/3693 · Pleasance House · Zona · [ft0](assets/fotos/ft0.webp)
+- #mapa/3694 · Venter's Place · Zona · [ft3](assets/fotos/ft3.webp)
+- #mapa/3695 · Greenhollow · Zona · [ft0](assets/fotos/ft0.webp)
+- #mapa/3696 · Firwood Rise · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/3697 · Stilt Shack · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/3698 · The Old Bacchus Place · Zona · [ft0](assets/fotos/ft0.webp)
+- #mapa/3699 · Stillwater Cabin · Zona · [ft0](assets/fotos/ft0.webp)
+- #mapa/3700 · Radley's House · Zona · [atlas526](https://www.gtabase.com/red-dead-redemption-2/locations/rhodes-le)
+- #mapa/3701 · Fire Lookout Tower · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/3702 · Doverhill · Tema · [atlas34](https://www.gtabase.com/red-dead-redemption-2/strangers/a-bright-bouncing-boy)
+- #mapa/3703 · Compson's Stead · Zona · [ft7](assets/fotos/ft7.webp)
+- #mapa/3704 · Watson's Cabin · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/3705 · Clingman · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/3706 · Witches Cauldron · Zona · [ft16](assets/fotos/ft16.webp)
+- #mapa/3707 · Willard's Rest · Tema · [atlas569](https://www.gtabase.com/red-dead-redemption-2/strangers/the-widow-of-willard-s-rest)
+- #mapa/3708 · Cairn Lodge · Tema · [campotr3](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-3.jpg)
+- #mapa/3709 · Planters Bawn · Zona · [ft16](assets/fotos/ft16.webp)
+- #mapa/3710 · Chez Porter · Zona · [ft16](assets/fotos/ft16.webp)
+- #mapa/3711 · Veteran's Homestead · Tema · [atlas37](https://www.gtabase.com/red-dead-redemption-2/strangers/the-veteran)
+- #mapa/3712 · Van Horn Mansion · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/3713 · Houseboat · Zona · [g2268](assets/fotos/g2268.webp)
+- #mapa/3714 · Catfish Jacksons · Zona · [ft7](assets/fotos/ft7.webp)
+- #mapa/3715 · Six Point Cabin · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/3716 · Gill Landing · Tema · [atlas666](https://www.gtabase.com/red-dead-redemption-2/characters/jeremy-gill)
+- #mapa/3717 · Larned Sod · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/3718 · All That Glitters - Jack Hall Gang Map 1 · Percurso · [campotr0](https://www.powerpyx.com/wp-content/uploads/rdr2-stranger-all-that-glitters-11.jpg)
+- #mapa/3719 · All That Glitters - Jack Hall Gang Map 2 · Percurso · [campotr1](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-jack-hall-3-3.jpg)
+- #mapa/3720 · All That Glitters - Jack Hall Gang Treasure · Percurso · [campotr2](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-jack-hall-4-3.jpg)
+- #mapa/3721 · Money Lending and Other Sins · Percurso · [campotr20](https://www.powerpyx.com/wp-content/uploads/rdr2-main-money-lending-sins-13.jpg)
+- #mapa/3722 · Poisonous Trail Treasure Hunt - Map 2 · Percurso · [campotr5](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-2-3.jpg)
+- #mapa/3723 · Poisonous Trail Treasure Hunt - Map 3 · Percurso · [campotr6](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-3-3.jpg)
+- #mapa/3724 · Poisonous Trail Treasure · Percurso · [campotr8](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-4-4.jpg)
+- #mapa/3725 · Poisonous Trail Treasure Hunt - Start · Percurso · [campotr3](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-3.jpg)
+- #mapa/3726 · High Stakes Treasure Map - Map 2 · Percurso · [campotr9](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-high-stakes-2-3.jpg)
+- #mapa/3727 · High Stakes Treasure Map - Map 3 · Percurso · [campotr10](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-high-stakes-3-3.jpg)
+- #mapa/3728 · High Stakes Treasure · Percurso · [campotr16](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-high-stakes-4-8.jpg)
+- #mapa/3729 · Otis Miller's Treasure · Tema · [campotr16](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-high-stakes-4-8.jpg)
+- #mapa/3730 · Reed Cottage Treasure - Start · Tema · [campotr16](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-high-stakes-4-8.jpg)
+- #mapa/3731 · Reed Cottage Treasure · Tema · [campotr16](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-high-stakes-4-8.jpg)
+- #mapa/3732 · Barra de ouro · Braithwaite Manor · Tema · [atlas874](https://www.gtabase.com/red-dead-redemption-2/missions/the-course-of-true-love-iii)
+- #mapa/3733 · Le Tresor Des Morts Treasure - Start · Percurso · [campotr17](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-les-tresor-des-morts-1-3.jpg)
+- #mapa/3734 · Le Tresor Des Morts Treasure - Map 2 · Percurso · [campotr18](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-les-tresor-des-morts-2-3.jpg)
+- #mapa/3735 · Le Tresor Des Morts Treasure · Percurso · [campotr19](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-les-tresor-des-morts-3-3.jpg)
+- #mapa/3736 · The Elemental Trail Treasure Hunt - Start · Tema · [campotr16](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-high-stakes-4-8.jpg)
+- #mapa/3737 · The Elemental Trail Treasure Hunt - Map 2 · Tema · [campotr16](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-high-stakes-4-8.jpg)
+- #mapa/3738 · The Elemental Trail Treasure Hunt - Map 3 · Tema · [campotr16](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-high-stakes-4-8.jpg)
+- #mapa/3739 · The Elemental Trail Treasure · Tema · [campotr16](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-high-stakes-4-8.jpg)
+- #mapa/3740 · Landmarks of Riches Treasure Hunt - Start · Tema · [campotr16](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-high-stakes-4-8.jpg)
+- #mapa/3741 · Landmarks of Riches Treasure Hunt - Map 2 · Tema · [campotr16](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-high-stakes-4-8.jpg)
+- #mapa/3742 · Landmarks of Riches Treasure Hunt - Map 3 · Tema · [campotr16](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-high-stakes-4-8.jpg)
+- #mapa/3743 · Landmarks of Riches Treasure Hunt - Map 4 · Tema · [campotr16](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-high-stakes-4-8.jpg)
+- #mapa/3744 · Landmarks of Riches Treasure · Tema · [campotr16](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-high-stakes-4-8.jpg)
+- #mapa/3750 · Barra de ouro · Wapiti Indian Reservation · Tema · [atlas949](https://www.gtabase.com/red-dead-redemption-2/characters/rains-fall)
+- #mapa/3784 · Kentucky Saddler · Tema · [fh6](assets/fotos/fh6.webp)
+- #mapa/3785 · Kentucky Saddler · Tema · [fh6](assets/fotos/fh6.webp)
+- #mapa/3786 · Kentucky Saddler · Tema · [fh6](assets/fotos/fh6.webp)
+- #mapa/3787 · Kentucky Saddler · Tema · [fh6](assets/fotos/fh6.webp)
+- #mapa/3788 · American Paint · Tema · [fh66](assets/fotos/fh66.webp)
+- #mapa/3789 · Tennessee Walker · Tema · [fh7](assets/fotos/fh7.webp)
+- #mapa/3790 · Mustang · Tema · [fh35](assets/fotos/fh35.webp)
+- #mapa/3791 · American Thoroughbred · Tema · [fh10](assets/fotos/fh10.webp)
+- #mapa/3792 · Tennessee Walker · Tema · [fh7](assets/fotos/fh7.webp)
+- #mapa/3793 · Kentucky Saddler · Tema · [fh6](assets/fotos/fh6.webp)
+- #mapa/3794 · American Paint · Tema · [fh66](assets/fotos/fh66.webp)
+- #mapa/3795 · Tennessee Walker · Tema · [fh7](assets/fotos/fh7.webp)
+- #mapa/3796 · Morgan · Tema · [fh1](assets/fotos/fh1.webp)
+- #mapa/3797 · American Standardbred · Tema · [fh4](assets/fotos/fh4.webp)
+- #mapa/3798 · Kentucky Saddler · Tema · [fh6](assets/fotos/fh6.webp)
+- #mapa/3799 · Appaloosa · Tema · [fh8](assets/fotos/fh8.webp)
+- #mapa/3800 · Appaloosa · Tema · [fh8](assets/fotos/fh8.webp)
+- #mapa/3801 · Kentucky Saddler · Tema · [fh6](assets/fotos/fh6.webp)
+- #mapa/3802 · Morgan · Tema · [fh1](assets/fotos/fh1.webp)
+- #mapa/3803 · American Standardbred · Tema · [fh4](assets/fotos/fh4.webp)
+- #mapa/3804 · Kentucky Saddler · Tema · [fh6](assets/fotos/fh6.webp)
+- #mapa/3805 · Appaloosa · Tema · [fh8](assets/fotos/fh8.webp)
+- #mapa/3806 · Tennessee Walker · Tema · [fh7](assets/fotos/fh7.webp)
+- #mapa/3807 · Hungarian Half-Bred · Tema · [fh21](assets/fotos/fh21.webp)
+- #mapa/3808 · Kentucky Saddler · Tema · [fh6](assets/fotos/fh6.webp)
+- #mapa/3809 · Kentucky Saddler · Tema · [fh6](assets/fotos/fh6.webp)
+- #mapa/3810 · Morgan · Tema · [fh1](assets/fotos/fh1.webp)
+- #mapa/3811 · Nokota · Tema · [fh11](assets/fotos/fh11.webp)
+- #mapa/3812 · Morgan · Tema · [fh1](assets/fotos/fh1.webp)
+- #mapa/3813 · Nokota · Tema · [fh11](assets/fotos/fh11.webp)
+- #mapa/3814 · Morgan · Tema · [fh1](assets/fotos/fh1.webp)
+- #mapa/3815 · American Thoroughbred · Tema · [fh10](assets/fotos/fh10.webp)
+- #mapa/3816 · Tennessee Walker · Tema · [fh7](assets/fotos/fh7.webp)
+- #mapa/3817 · Mustang · Tema · [fh35](assets/fotos/fh35.webp)
+- #mapa/3818 · Tennessee Walker · Tema · [fh7](assets/fotos/fh7.webp)
+- #mapa/3819 · Mustang · Tema · [fh35](assets/fotos/fh35.webp)
+- #mapa/3820 · Tennessee Walker · Tema · [fh7](assets/fotos/fh7.webp)
+- #mapa/3821 · American Paint · Tema · [fh66](assets/fotos/fh66.webp)
+- #mapa/3822 · Kentucky Saddler · Tema · [fh6](assets/fotos/fh6.webp)
+- #mapa/3823 · American Standardbred · Tema · [fh4](assets/fotos/fh4.webp)
+- #mapa/3824 · Morgan · Tema · [fh1](assets/fotos/fh1.webp)
+- #mapa/3825 · Nokota · Tema · [fh11](assets/fotos/fh11.webp)
+- #mapa/3826 · Morgan · Tema · [fh1](assets/fotos/fh1.webp)
+- #mapa/3827 · Nokota · Tema · [fh11](assets/fotos/fh11.webp)
+- #mapa/3828 · American Standardbred · Tema · [fh4](assets/fotos/fh4.webp)
+- #mapa/3829 · Hungarian Half-Bred · Tema · [fh21](assets/fotos/fh21.webp)
+- #mapa/3830 · American Thoroughbred · Tema · [fh10](assets/fotos/fh10.webp)
+- #mapa/3831 · Appaloosa · Tema · [fh8](assets/fotos/fh8.webp)
+- #mapa/3832 · Kentucky Saddler · Tema · [fh6](assets/fotos/fh6.webp)
+- #mapa/3833 · Mustang · Tema · [fh35](assets/fotos/fh35.webp)
+- #mapa/3834 · Morgan · Tema · [fh1](assets/fotos/fh1.webp)
+- #mapa/3835 · American Paint · Tema · [fh66](assets/fotos/fh66.webp)
+- #mapa/3836 · Nokota · Tema · [fh11](assets/fotos/fh11.webp)
+- #mapa/3837 · Morgan · Tema · [fh1](assets/fotos/fh1.webp)
+- #mapa/3841 · Appaloosa · Tema · [fh8](assets/fotos/fh8.webp)
+- #mapa/3842 · American Paint & Suffolk Punch · Tema · [fh43](assets/fotos/fh43.webp)
+- #mapa/3843 · American Paint · Tema · [fh66](assets/fotos/fh66.webp)
+- #mapa/3844 · Iscos e amostras · Lagras · Tema · [g2268](assets/fotos/g2268.webp)
+- #mapa/3845 · Barbeiros · Saint Denis · Zona · [atlas525](https://www.gtabase.com/red-dead-redemption-2/locations/saint-denis-le)
+- #mapa/3846 · Barbeiros · Valentine · Zona · [g2572](assets/fotos/g2572.webp)
+- #mapa/3847 · Barbeiros · Blackwater · Zona · [ft14](assets/fotos/ft14.webp)
+- #mapa/3848 · Talhantes · Saint Denis · Zona · [atlas525](https://www.gtabase.com/red-dead-redemption-2/locations/saint-denis-le)
+- #mapa/3849 · Talhantes · Rhodes · Zona · [atlas526](https://www.gtabase.com/red-dead-redemption-2/locations/rhodes-le)
+- #mapa/3850 · Talhantes · Tumbleweed · Zona · [ft6](assets/fotos/ft6.webp)
+- #mapa/3851 · Talhantes · Strawberry · Zona · [g2271](assets/fotos/g2271.webp)
+- #mapa/3852 · Talhantes · Valentine · Zona · [g2572](assets/fotos/g2572.webp)
+- #mapa/3853 · Talhantes · Blackwater · Zona · [ft14](assets/fotos/ft14.webp)
+- #mapa/3854 · Médicos · Saint Denis · Tema · [atlas276](https://www.gtabase.com/red-dead-redemption-2/missions/a-fork-in-the-road)
+- #mapa/3855 · Médicos · Valentine · Tema · [atlas276](https://www.gtabase.com/red-dead-redemption-2/missions/a-fork-in-the-road)
+- #mapa/3856 · Beecher's Hope · Tema · [atlas1138](https://www.gtabase.com/red-dead-redemption-2/missions/a-new-jerusalem)
+- #mapa/3857 · Caliga Hall · Tema · [atlas944](https://www.gtabase.com/red-dead-redemption-2/missions/the-course-of-true-love-ii)
+- #mapa/3858 · Cornwall Kerosene & Tar · Tema · [atlas704](https://www.gtabase.com/red-dead-redemption-2/missions/pouring-forth-oil-iv)
+- #mapa/3859 · Braithwaite Manor · Tema · [atlas874](https://www.gtabase.com/red-dead-redemption-2/missions/the-course-of-true-love-iii)
+- #mapa/3861 · Butcher Creek · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/3862 · Wapiti Indian Reservation · Tema · [atlas949](https://www.gtabase.com/red-dead-redemption-2/characters/rains-fall)
+- #mapa/3863 · Pronghorn Ranch · Tema · [atlas49](https://www.gtabase.com/red-dead-redemption-2/missions/the-wheel)
+- #mapa/3864 · Manzanita Trading Post · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/3867 · MacFarlane's Ranch · Zona · [ft0](assets/fotos/ft0.webp)
+- #mapa/3869 · Thieves Landing · Zona · [ft0](assets/fotos/ft0.webp)
+- #mapa/3870 · Benedict Point · Zona · [ft0](assets/fotos/ft0.webp)
+- #mapa/3871 · Receptadores · Saint Denis · Tema · [atlas895](https://www.gtabase.com/red-dead-redemption-2/characters/seamus)
+- #mapa/3872 · Receptadores · Rhodes · Tema · [atlas895](https://www.gtabase.com/red-dead-redemption-2/characters/seamus)
+- #mapa/3873 · Receptadores · Van Horn Trading Post · Tema · [atlas895](https://www.gtabase.com/red-dead-redemption-2/characters/seamus)
+- #mapa/3874 · Receptadores · Emerald Ranch · Tema · [atlas895](https://www.gtabase.com/red-dead-redemption-2/characters/seamus)
+- #mapa/3875 · Receptador de cavalos · Clemens Cove · Tema · [atlas895](https://www.gtabase.com/red-dead-redemption-2/characters/seamus)
+- #mapa/3876 · Lojas · Saint Denis · Tema · [atlas107](https://www.gtabase.com/red-dead-redemption-2/characters/herbert-moon)
+- #mapa/3877 · Lojas · Strawberry · Tema · [atlas107](https://www.gtabase.com/red-dead-redemption-2/characters/herbert-moon)
+- #mapa/3878 · Lojas · Rhodes · Tema · [atlas107](https://www.gtabase.com/red-dead-redemption-2/characters/herbert-moon)
+- #mapa/3879 · Lojas · Tumbleweed · Tema · [atlas107](https://www.gtabase.com/red-dead-redemption-2/characters/herbert-moon)
+- #mapa/3880 · Lojas · Strawberry · Tema · [atlas107](https://www.gtabase.com/red-dead-redemption-2/characters/herbert-moon)
+- #mapa/3881 · Lojas · Valentine · Tema · [atlas107](https://www.gtabase.com/red-dead-redemption-2/characters/herbert-moon)
+- #mapa/3882 · Lojas · Armadillo · Tema · [atlas107](https://www.gtabase.com/red-dead-redemption-2/characters/herbert-moon)
+- #mapa/3883 · Lojas · Blackwater · Tema · [atlas107](https://www.gtabase.com/red-dead-redemption-2/characters/herbert-moon)
+- #mapa/3884 · Armeiros · Saint Denis · Tema · [g2353](assets/fotos/g2353.webp)
+- #mapa/3885 · Armeiros · Rhodes · Tema · [g2353](assets/fotos/g2353.webp)
+- #mapa/3886 · Armeiros · Valentine · Tema · [g2353](assets/fotos/g2353.webp)
+- #mapa/3887 · Armeiros · Tumbleweed · Tema · [g2353](assets/fotos/g2353.webp)
+- #mapa/3888 · Armeiros · Annesburg · Tema · [g2353](assets/fotos/g2353.webp)
+- #mapa/3889 · Hotéis · Van Horn Trading Post · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/3890 · Hotéis · Strawberry · Zona · [g2271](assets/fotos/g2271.webp)
+- #mapa/3891 · Hotéis · Valentine · Zona · [g2572](assets/fotos/g2572.webp)
+- #mapa/3892 · Correios · Saint Denis · Zona · [atlas525](https://www.gtabase.com/red-dead-redemption-2/locations/saint-denis-le)
+- #mapa/3893 · Correios · Valentine · Zona · [g2572](assets/fotos/g2572.webp)
+- #mapa/3894 · Correios · Strawberry · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/3895 · Correios · Rhodes · Zona · [atlas526](https://www.gtabase.com/red-dead-redemption-2/locations/rhodes-le)
+- #mapa/3896 · Correios · Strawberry · Zona · [g2271](assets/fotos/g2271.webp)
+- #mapa/3897 · Correios · Blackwater · Zona · [ft14](assets/fotos/ft14.webp)
+- #mapa/3898 · Correios · Van Horn Trading Post · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/3899 · Correios · Emerald Ranch · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/3900 · Correios · Strawberry · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/3901 · Correios · Benedict Point · Zona · [ft0](assets/fotos/ft0.webp)
+- #mapa/3902 · Correios · Annesburg · Zona · [g2283](assets/fotos/g2283.webp)
+- #mapa/3903 · Salões · Saint Denis · Tema · [g2359](assets/fotos/g2359.webp)
+- #mapa/3904 · Salões · Saint Denis · Tema · [g2359](assets/fotos/g2359.webp)
+- #mapa/3905 · Salões · Valentine · Tema · [g2359](assets/fotos/g2359.webp)
+- #mapa/3906 · Salões · Rhodes · Tema · [g2359](assets/fotos/g2359.webp)
+- #mapa/3907 · Salões · Blackwater · Tema · [g2359](assets/fotos/g2359.webp)
+- #mapa/3908 · Salões · Valentine · Tema · [g2359](assets/fotos/g2359.webp)
+- #mapa/3909 · Salões · Van Horn Trading Post · Tema · [g2359](assets/fotos/g2359.webp)
+- #mapa/3910 · Salões · Armadillo · Tema · [g2359](assets/fotos/g2359.webp)
+- #mapa/3911 · Salões · Tumbleweed · Tema · [g2359](assets/fotos/g2359.webp)
+- #mapa/3912 · Estábulos · Saint Denis · Tema · [g2387](assets/fotos/g2387.webp)
+- #mapa/3913 · Estábulos · Blackwater · Tema · [g2387](assets/fotos/g2387.webp)
+- #mapa/3914 · Estábulos · Valentine · Tema · [g2387](assets/fotos/g2387.webp)
+- #mapa/3915 · Estábulos · Van Horn · Tema · [g2387](assets/fotos/g2387.webp)
+- #mapa/3916 · Estábulos · Strawberry · Tema · [g2387](assets/fotos/g2387.webp)
+- #mapa/3917 · Estábulos · Scarlett Meadows · Tema · [g2387](assets/fotos/g2387.webp)
+- #mapa/3918 · Estábulos · Tumbleweed · Tema · [g2387](assets/fotos/g2387.webp)
+- #mapa/3919 · Diligências · Saint Denis · Tema · [atlas896](https://www.gtabase.com/red-dead-redemption-2/characters/alden-carruthers)
+- #mapa/3920 · Diligências · Valentine · Tema · [atlas896](https://www.gtabase.com/red-dead-redemption-2/characters/alden-carruthers)
+- #mapa/3921 · Diligências · Emerald Ranch · Tema · [atlas896](https://www.gtabase.com/red-dead-redemption-2/characters/alden-carruthers)
+- #mapa/3922 · Diligências · Rhodes · Tema · [atlas896](https://www.gtabase.com/red-dead-redemption-2/characters/alden-carruthers)
+- #mapa/3923 · Diligências · Strawberry · Tema · [atlas896](https://www.gtabase.com/red-dead-redemption-2/characters/alden-carruthers)
+- #mapa/3924 · Diligências · Blackwater · Tema · [atlas896](https://www.gtabase.com/red-dead-redemption-2/characters/alden-carruthers)
+- #mapa/3925 · Diligências · Tumbleweed · Tema · [atlas896](https://www.gtabase.com/red-dead-redemption-2/characters/alden-carruthers)
+- #mapa/3926 · Diligências · Van Horn Trading Post · Tema · [atlas896](https://www.gtabase.com/red-dead-redemption-2/characters/alden-carruthers)
+- #mapa/3927 · Diligências · Armadillo · Tema · [atlas896](https://www.gtabase.com/red-dead-redemption-2/characters/alden-carruthers)
+- #mapa/3928 · Diligências · MacFarlane's Ranch · Tema · [atlas896](https://www.gtabase.com/red-dead-redemption-2/characters/alden-carruthers)
+- #mapa/3929 · Diligências · Annesburg · Tema · [atlas896](https://www.gtabase.com/red-dead-redemption-2/characters/alden-carruthers)
+- #mapa/3930 · Diligências · Colter · Tema · [atlas896](https://www.gtabase.com/red-dead-redemption-2/characters/alden-carruthers)
+- #mapa/3931 · Diligências · Wapiti Indian Reservation · Tema · [atlas949](https://www.gtabase.com/red-dead-redemption-2/characters/rains-fall)
+- #mapa/3932 · Alfaiates · Saint Denis · Zona · [atlas525](https://www.gtabase.com/red-dead-redemption-2/locations/saint-denis-le)
+- #mapa/3933 · Alfaiates · Blackwater · Zona · [ft14](assets/fotos/ft14.webp)
+- #mapa/3934 · Estação · Benedict Point · Tema · [ps9](assets/fotos/ps9.webp)
+- #mapa/3935 · Estação · Van Horn · Tema · [ps9](assets/fotos/ps9.webp)
+- #mapa/3936 · Estação · Valentine · Tema · [ps9](assets/fotos/ps9.webp)
+- #mapa/3937 · Estação · Emerald Station · Tema · [ps9](assets/fotos/ps9.webp)
+- #mapa/3938 · Estação · Rhodes · Tema · [ps9](assets/fotos/ps9.webp)
+- #mapa/3939 · Estação · Saint Denis · Tema · [ps9](assets/fotos/ps9.webp)
+- #mapa/3940 · Estação · Annesburg · Tema · [ps9](assets/fotos/ps9.webp)
+- #mapa/3941 · Estação · Wallace Station · Tema · [ps9](assets/fotos/ps9.webp)
+- #mapa/3942 · Estação · Riggs Station · Tema · [ps9](assets/fotos/ps9.webp)
+- #mapa/3943 · Armadilheiros · Saint Denis · Tema · [atlas212](https://www.gtabase.com/red-dead-redemption-2/characters/trapper)
+- #mapa/3944 · Armadilheiros · Butcher Creek · Tema · [atlas212](https://www.gtabase.com/red-dead-redemption-2/characters/trapper)
+- #mapa/3945 · Armadilheiros · Blackwater · Tema · [atlas212](https://www.gtabase.com/red-dead-redemption-2/characters/trapper)
+- #mapa/3946 · Armadilheiros · Manzanita Trading Post · Tema · [atlas212](https://www.gtabase.com/red-dead-redemption-2/characters/trapper)
+- #mapa/3947 · Armadilheiros · Pronghorn Ranch · Tema · [atlas212](https://www.gtabase.com/red-dead-redemption-2/characters/trapper)
+- #mapa/3961 · Fundraiser · Missão · [atlas393](https://www.gtabase.com/red-dead-redemption-2/strangers/fundraiser)
+- #mapa/3962 · All That Glitters - Jack Hall Gang Treasure Hunt · Missão · [atlas29](https://www.gtabase.com/red-dead-redemption-2/strangers/all-that-giltters-treasure-hunt)
+- #mapa/3963 · The Noblest of Men, and a Woman · Missão · [atlas788](https://www.gtabase.com/red-dead-redemption-2/strangers/the-noblest-of-men-and-a-woman-gunslingers)
+- #mapa/3964 · Arcadia For Amateurs (I) · Missão · [atlas1044](https://www.gtabase.com/red-dead-redemption-2/strangers/arcadia-for-amateurs)
+- #mapa/3965 · A Test of Faith · Missão · [atlas568](https://www.gtabase.com/red-dead-redemption-2/strangers/a-test-of-faith-dinosaur-bones)
+- #mapa/3966 · The Smell of the Grease Paint · Missão · [atlas613](https://www.gtabase.com/red-dead-redemption-2/strangers/the-smell-of-the-grease-paint)
+- #mapa/3967 · The Mercies of Knowledge (I) · Missão · [atlas35](https://www.gtabase.com/red-dead-redemption-2/strangers/the-mercies-of-knowledge)
+- #mapa/3968 · He's British, of Course · Missão · [atlas32](https://www.gtabase.com/red-dead-redemption-2/strangers/he-s-british-of-course)
+- #mapa/3969 · The Iniquities of History · Missão · [atlas571](https://www.gtabase.com/red-dead-redemption-2/strangers/the-iniquities-of-history)
+- #mapa/3970 · A Fisher of Fish · Missão · [atlas26](https://www.gtabase.com/red-dead-redemption-2/strangers/a-fisher-of-fish-legendary-fish)
+- #mapa/3971 · Geology for Beginners · Missão · [atlas1028](https://www.gtabase.com/red-dead-redemption-2/strangers/geology-for-beginners-rock-carvings)
+- #mapa/3972 · American Dreams · Missão · [atlas39](https://www.gtabase.com/red-dead-redemption-2/strangers/american-dreams)
+- #mapa/3973 · Smoking and Other Hobbies · Missão · [atlas567](https://www.gtabase.com/red-dead-redemption-2/strangers/smoking-and-other-hobbies-cigarette-cards)
+- #mapa/3974 · A Bright Bouncing Boy (I) · Missão · [atlas34](https://www.gtabase.com/red-dead-redemption-2/strangers/a-bright-bouncing-boy)
+- #mapa/3975 · The Artist's Way (I) · Missão · [atlas1038](https://www.gtabase.com/red-dead-redemption-2/strangers/the-artist-s-way)
+- #mapa/3976 · Idealism and Pragmatism for Beginners · Missão · [atlas36](https://www.gtabase.com/red-dead-redemption-2/strangers/idealism-and-pragmatism-for-beginners)
+- #mapa/3977 · No Good Deed · Missão · [atlas1040](https://www.gtabase.com/red-dead-redemption-2/strangers/no-good-deed)
+- #mapa/3978 · Help a Brother Out · Missão · [atlas1032](https://www.gtabase.com/red-dead-redemption-2/missions/help-a-brother-out)
+- #mapa/3979 · Oh, Brother · Missão · [atlas33](https://www.gtabase.com/red-dead-redemption-2/strangers/oh-brother)
+- #mapa/3980 · The Ties that Bind Us · Missão · [atlas1037](https://www.gtabase.com/red-dead-redemption-2/strangers/the-ties-that-bind-us)
+- #mapa/3981 · Duchesses and Other Animals · Missão · [atlas392](https://www.gtabase.com/red-dead-redemption-2/strangers/duchesses-and-other-animals-exotics)
+- #mapa/3982 · The American Inferno, Burnt Out · Missão · [atlas38](https://www.gtabase.com/red-dead-redemption-2/strangers/the-american-inferno-burnt-out)
+- #mapa/3983 · A Fine Night For It · Missão · [atlas1030](https://www.gtabase.com/red-dead-redemption-2/strangers/a-fine-night-for-it)
+- #mapa/3984 · The Veteran · Missão · [atlas37](https://www.gtabase.com/red-dead-redemption-2/strangers/the-veteran)
+- #mapa/3985 · The Wisdom of the Elders · Missão · [atlas923](https://www.gtabase.com/red-dead-redemption-2/strangers/the-wisdom-of-the-elders)
+- #mapa/3986 · The Widow of Willard's Rest · Missão · [atlas569](https://www.gtabase.com/red-dead-redemption-2/strangers/the-widow-of-willard-s-rest)
+- #mapa/3987 · Of Men and Angels · Missão · [atlas905](https://www.gtabase.com/red-dead-redemption-2/missions/of-men-and-angels)
+- #mapa/3988 · Brothers and Sisters, One and All · Missão · [atlas394](https://www.gtabase.com/red-dead-redemption-2/missions/brothers-and-sisters-one-and-all)
+- #mapa/3989 · Do Not Seek Absolution · Missão · [atlas395](https://www.gtabase.com/red-dead-redemption-2/missions/do-not-seek-absolution-ii)
+- #mapa/3990 · To the Ends of the Earth · Tema · [fb42](assets/fotos/fb42.webp)
+- #mapa/3991 · Arcadia For Amateurs (IV) · Missão · [atlas1044](https://www.gtabase.com/red-dead-redemption-2/strangers/arcadia-for-amateurs)
+- #mapa/3992 · Arcadia For Amateurs (V) · Missão · [atlas1044](https://www.gtabase.com/red-dead-redemption-2/strangers/arcadia-for-amateurs)
+- #mapa/3993 · Arcadia For Amateurs (III) · Missão · [atlas1044](https://www.gtabase.com/red-dead-redemption-2/strangers/arcadia-for-amateurs)
+- #mapa/3994 · Arcadia For Amateurs (II) · Missão · [atlas1044](https://www.gtabase.com/red-dead-redemption-2/strangers/arcadia-for-amateurs)
+- #mapa/3995 · Oh, Brother (III) · Missão · [atlas33](https://www.gtabase.com/red-dead-redemption-2/strangers/oh-brother)
+- #mapa/3996 · Oh, Brother (II) · Missão · [atlas33](https://www.gtabase.com/red-dead-redemption-2/strangers/oh-brother)
+- #mapa/3997 · The Ties That Bind Us (II) · Missão · [atlas1037](https://www.gtabase.com/red-dead-redemption-2/strangers/the-ties-that-bind-us)
+- #mapa/3998 · The Ties That Bind Us (V) · Missão · [atlas1037](https://www.gtabase.com/red-dead-redemption-2/strangers/the-ties-that-bind-us)
+- #mapa/3999 · A Bright Bouncing Boy (II) · Missão · [atlas34](https://www.gtabase.com/red-dead-redemption-2/strangers/a-bright-bouncing-boy)
+- #mapa/4000 · The Artist's Way (II) · Missão · [atlas1038](https://www.gtabase.com/red-dead-redemption-2/strangers/the-artist-s-way)
+- #mapa/4001 · The Artist's Way (III) · Missão · [atlas1038](https://www.gtabase.com/red-dead-redemption-2/strangers/the-artist-s-way)
+- #mapa/4002 · The Mercies of Knowledge (II) · Missão · [atlas35](https://www.gtabase.com/red-dead-redemption-2/strangers/the-mercies-of-knowledge)
+- #mapa/4003 · The Mercies of Knowledge (III) · Missão · [atlas35](https://www.gtabase.com/red-dead-redemption-2/strangers/the-mercies-of-knowledge)
+- #mapa/4004 · The Mercies of Knowledge (VI) · Missão · [atlas35](https://www.gtabase.com/red-dead-redemption-2/strangers/the-mercies-of-knowledge)
+- #mapa/4005 · A Better World, A New Friend · Missão · [atlas1029](https://www.gtabase.com/red-dead-redemption-2/strangers/a-better-world-a-new-friend-hunting-requests)
+- #mapa/4006 · Blackjack · Rhodes · Tema · [atlas1107](https://www.gtabase.com/red-dead-redemption-2/activities/blackjack)
+- #mapa/4007 · Blackjack · Van Horn Trading Post · Tema · [atlas1107](https://www.gtabase.com/red-dead-redemption-2/activities/blackjack)
+- #mapa/4008 · Blackjack · Blackwater · Tema · [atlas1107](https://www.gtabase.com/red-dead-redemption-2/activities/blackjack)
+- #mapa/4009 · Dominó · Saint Denis · Tema · [atlas30](https://www.gtabase.com/red-dead-redemption-2/activities/dominoes)
+- #mapa/4010 · Dominó · Emerald Ranch · Tema · [atlas30](https://www.gtabase.com/red-dead-redemption-2/activities/dominoes)
+- #mapa/4011 · Dominó · Blackwater · Tema · [atlas30](https://www.gtabase.com/red-dead-redemption-2/activities/dominoes)
+- #mapa/4012 · Jogo da faca · Braithwaite Manor · Tema · [atlas874](https://www.gtabase.com/red-dead-redemption-2/missions/the-course-of-true-love-iii)
+- #mapa/4013 · Jogo da faca · Van Horn Trading Post · Tema · [atlas1090](https://www.gtabase.com/red-dead-redemption-2/activities/five-finger-fillet)
+- #mapa/4014 · Jogo da faca · Strawberry · Tema · [atlas1090](https://www.gtabase.com/red-dead-redemption-2/activities/five-finger-fillet)
+- #mapa/4015 · Jogo da faca · Valentine · Tema · [atlas1090](https://www.gtabase.com/red-dead-redemption-2/activities/five-finger-fillet)
+- #mapa/4016 · Póquer · Braithwaite Manor · Tema · [atlas874](https://www.gtabase.com/red-dead-redemption-2/missions/the-course-of-true-love-iii)
+- #mapa/4017 · Póquer · Saint Denis · Tema · [atlas517](https://www.gtabase.com/red-dead-redemption-2/activities/poker)
+- #mapa/4018 · Póquer · Valentine · Tema · [atlas517](https://www.gtabase.com/red-dead-redemption-2/activities/poker)
+- #mapa/4019 · Póquer · Blackwater · Tema · [atlas517](https://www.gtabase.com/red-dead-redemption-2/activities/poker)
+- #mapa/4020 · Póquer · Tumbleweed · Tema · [atlas517](https://www.gtabase.com/red-dead-redemption-2/activities/poker)
+- #mapa/4021 · Póquer · Blackwater · Tema · [atlas517](https://www.gtabase.com/red-dead-redemption-2/activities/poker)
+- #mapa/4022 · Clemens Point Camp · Tema · [atlas901](https://www.gtabase.com/red-dead-redemption-2/missions/the-new-south)
+- #mapa/4023 · Beaver Hollow Camp · Tema · [pdc11](assets/fotos/pdc11.webp)
+- #mapa/4024 · Lakay Camp · Tema · [atlas136](https://www.gtabase.com/red-dead-redemption-2/missions/country-pursuits)
+- #mapa/4026 · Shady Belle Camp · Tema · [pdc11](assets/fotos/pdc11.webp)
+- #mapa/4027 · Pronghorn Ranch · Tema · [atlas49](https://www.gtabase.com/red-dead-redemption-2/missions/the-wheel)
+- #mapa/4028 · UFO · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/4029 · Massive Dead Snake · Zona · [g2268](assets/fotos/g2268.webp)
+- #mapa/4030 · Witch's Cauldron · Zona · [ft16](assets/fotos/ft16.webp)
+- #mapa/4031 · Robot · Tema · [atlas34](https://www.gtabase.com/red-dead-redemption-2/strangers/a-bright-bouncing-boy)
+- #mapa/4032 · Conversation with a Giant - Starting Point · Zona · [ft16](assets/fotos/ft16.webp)
+- #mapa/4033 · Ghost Train · Tema · [ps9](assets/fotos/ps9.webp)
+- #mapa/4034 · Deformed Singer · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/4035 · Vampire · Zona · [atlas525](https://www.gtabase.com/red-dead-redemption-2/locations/saint-denis-le)
+- #mapa/4036 · Conversation with a Giant - Cave · Zona · [ft16](assets/fotos/ft16.webp)
+- #mapa/4037 · Mexico Glitch · Zona · [ft0](assets/fotos/ft0.webp)
+- #mapa/4038 · Glowing Pentagram · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/4039 · Whiskey Tree · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/4040 · Sheep Lover · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/4041 · Josiah Trelawny's House · Tema · [atlas244](https://www.gtabase.com/red-dead-redemption-2/characters/josiah-trelawny)
+- #mapa/4042 · Missing Princess Poster · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/4043 · Manzanita Post Mystery · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/4044 · Alchemist's House · Zona · [ft0](assets/fotos/ft0.webp)
+- #mapa/4045 · The Whispering Forest · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/4046 · Taxidermy Gorilla · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/4047 · Frozen Cattle Drive · Zona · [ft16](assets/fotos/ft16.webp)
+- #mapa/4048 · Well · Zona · [ft7](assets/fotos/ft7.webp)
+- #mapa/4049 · Strange Man Portrait · Zona · [ft3](assets/fotos/ft3.webp)
+- #mapa/4050 · UFO #2 · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/4051 · Blackwater Athletics Team · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/4052 · Rock Painting #1 · Zona · [g2271](assets/fotos/g2271.webp)
+- #mapa/4053 · Rock Painting #2 · Zona · [g2271](assets/fotos/g2271.webp)
+- #mapa/4054 · Rock Painting #3 · Zona · [g2271](assets/fotos/g2271.webp)
+- #mapa/4055 · Rock Painting #4 · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/4056 · Leader X Tree · Zona · [ft16](assets/fotos/ft16.webp)
+- #mapa/4057 · Shallow Grave · Zona · [ft7](assets/fotos/ft7.webp)
+- #mapa/4058 · Severed Arm · Zona · [g2268](assets/fotos/g2268.webp)
+- #mapa/4059 · Pagan Symbols on a Tree (1/3) · Zona · [g2268](assets/fotos/g2268.webp)
+- #mapa/4060 · Pagan Ritual Painting · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/4061 · New Hanover Rock Arrangement · Zona · [ft16](assets/fotos/ft16.webp)
+- #mapa/4062 · Pagan Symbols on a Tree (2/3) · Zona · [g2268](assets/fotos/g2268.webp)
+- #mapa/4063 · Rains Fall · Zona · [g2283](assets/fotos/g2283.webp)
+- #mapa/4064 · Meteor Shower · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/4065 · Joshua Burgess · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/4066 · Miriam Wegner · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/4067 · Workers' Gravestone · Zona · [ft7](assets/fotos/ft7.webp)
+- #mapa/4068 · El Presidio · Zona · [ft0](assets/fotos/ft0.webp)
+- #mapa/4069 · Precarious Wagon · Zona · [g2271](assets/fotos/g2271.webp)
+- #mapa/4070 · "Why" Trees · Zona · [g2283](assets/fotos/g2283.webp)
+- #mapa/4071 · Pagan Grave · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/4072 · Pagan Symbols on a Tree 3/3 · Zona · [g2268](assets/fotos/g2268.webp)
+- #mapa/4073 · Hanging Man & Hearse · Zona · [ft0](assets/fotos/ft0.webp)
+- #mapa/4074 · Legendary Channel Catfish · Zona · [ft0](assets/fotos/ft0.webp)
+- #mapa/4075 · Bayonet in Tree · Zona · [ft7](assets/fotos/ft7.webp)
+- #mapa/4076 · Ghosts of Bolger Glade · Zona · [ft7](assets/fotos/ft7.webp)
+- #mapa/4077 · Pan Tree · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/4078 · Tilly Jackson · Zona · [atlas525](https://www.gtabase.com/red-dead-redemption-2/locations/saint-denis-le)
+- #mapa/4079 · Greta Van Der Linde · Zona · [ft14](assets/fotos/ft14.webp)
+- #mapa/4080 · Chain Gang · Tema · [atlas1037](https://www.gtabase.com/red-dead-redemption-2/strangers/the-ties-that-bind-us)
+- #mapa/4081 · Cave Painting · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/4082 · Shiver Me Timbers · Zona · [g2268](assets/fotos/g2268.webp)
+- #mapa/4083 · A Cowboy of No Name · Zona · [ft3](assets/fotos/ft3.webp)
+- #mapa/4084 · Simon Pearson · Tema · [atlas195](https://www.gtabase.com/red-dead-redemption-2/characters/pearson)
+- #mapa/4085 · Boat in Tree · Zona · [ft7](assets/fotos/ft7.webp)
+- #mapa/4086 · Mary-Beth Gaskill · Zona · [g2572](assets/fotos/g2572.webp)
+- #mapa/4087 · Lillie <3 Alfred · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/4088 · Thirsty Work · Zona · [ft0](assets/fotos/ft0.webp)
+- #mapa/4089 · Mount Shann · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/4090 · Caliban's Seat · Tema · [campotr0](https://www.powerpyx.com/wp-content/uploads/rdr2-stranger-all-that-glitters-11.jpg)
+- #mapa/4091 · Window Rock · Zona · [ft16](assets/fotos/ft16.webp)
+- #mapa/4092 · Cotorra Springs · Tema · [campotr1](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-jack-hall-3-3.jpg)
+- #mapa/4093 · Barrow Lagoon · Tema · [campotr10](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-high-stakes-3-3.jpg)
+- #mapa/4095 · Downes Ranch · Tema · [atlas667](https://www.gtabase.com/red-dead-redemption-2/characters/thomas-downes)
+- #mapa/4096 · Hill Haven Ranch · Zona · [atlas526](https://www.gtabase.com/red-dead-redemption-2/locations/rhodes-le)
+- #mapa/4097 · Reed Cottage · Zona · [g2283](assets/fotos/g2283.webp)
+- #mapa/4098 · Lonnie's Shack · Zona · [ft7](assets/fotos/ft7.webp)
+- #mapa/4099 · Black Bone Forest · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/4100 · Beryl's Dream · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/4101 · Emerald Station · Tema · [atlas895](https://www.gtabase.com/red-dead-redemption-2/characters/seamus)
+- #mapa/4102 · Granger's Hoggery · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/4103 · Hagen Orchards · Zona · [g2268](assets/fotos/g2268.webp)
+- #mapa/4104 · Fort Brennand · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/4105 · Huron Glen · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/4106 · Black Balsam Rise · Zona · [g2283](assets/fotos/g2283.webp)
+- #mapa/4107 · Millesani Claim · Zona · [ft13](assets/fotos/ft13.webp)
+- #mapa/4108 · Wallace Overlook · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/4109 · Painted Sky · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/4110 · Valley View · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/4111 · Pike's Basin · Zona · [ft0](assets/fotos/ft0.webp)
+- #mapa/4112 · Cueva Seca · Zona · [ft6](assets/fotos/ft6.webp)
+- #mapa/4113 · Ridgewood Farm · Zona · [ft0](assets/fotos/ft0.webp)
+- #mapa/4114 · Repentance · Zona · [ft0](assets/fotos/ft0.webp)
+- #mapa/4115 · Rattlesnake Hollow · Zona · [ft0](assets/fotos/ft0.webp)
+- #mapa/4116 · Oddfellow's Rest · Zona · [ft0](assets/fotos/ft0.webp)
+- #mapa/4117 · The Hanging Rock · Zona · [ft3](assets/fotos/ft3.webp)
+- #mapa/4118 · Two Crows · Zona · [ft3](assets/fotos/ft3.webp)
+- #mapa/4119 · Riley's Charge · Zona · [ft0](assets/fotos/ft0.webp)
+- #mapa/4120 · Coot's Chapel · Zona · [ft3](assets/fotos/ft3.webp)
+- #mapa/4121 · Brittlebrush Trawl · Zona · [ft0](assets/fotos/ft0.webp)
+- #mapa/4122 · Nekoti Rock · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/4123 · Broken Tree · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/4124 · Evelyn Miller Camp · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/4125 · Cochinay · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/4126 · Fort Riggs · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/4127 · Face Rock · Tema · [campotr5](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-2-3.jpg)
+- #mapa/4128 · Siltwater Strand · Zona · [ft7](assets/fotos/ft7.webp)
+- #mapa/4129 · Copperhead Landing · Zona · [ft7](assets/fotos/ft7.webp)
+- #mapa/4130 · Mossy Flats · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/4131 · Ewing Basin · Zona · [ft13](assets/fotos/ft13.webp)
+- #mapa/4132 · Radley's Pasture · Zona · [atlas526](https://www.gtabase.com/red-dead-redemption-2/locations/rhodes-le)
+- #mapa/4133 · The Loft · Zona · [ft16](assets/fotos/ft16.webp)
+- #mapa/4134 · Old Tom's Blind · Zona · [g2271](assets/fotos/g2271.webp)
+- #mapa/4135 · Carmody Dell · Tema · [atlas63](https://www.gtabase.com/red-dead-redemption-2/missions/the-spines-of-america)
+- #mapa/4136 · Micah's Hideout · Zona · [ft13](assets/fotos/ft13.webp)
+- #mapa/4137 · Prinz & Co · Zona · [ft7](assets/fotos/ft7.webp)
+- #mapa/4138 · Gaptooth Breach · Zona · [ft0](assets/fotos/ft0.webp)
+- #mapa/4139 · Solomon's Folly · Zona · [ft0](assets/fotos/ft0.webp)
+- #mapa/4140 · Beecher's Hope · Tema · [atlas1138](https://www.gtabase.com/red-dead-redemption-2/missions/a-new-jerusalem)
+- #mapa/4141 · Hanging Dog Ranch · Zona · [ft1](assets/fotos/ft1.webp)
+- #mapa/4142 · Castor's Ridge · Zona · [g2572](assets/fotos/g2572.webp)
+- #mapa/4143 · Chadwick Farm · Zona · [g2572](assets/fotos/g2572.webp)
+- #mapa/4144 · Beaver Hollow · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/4145 · Macomb's End · Zona · [g2268](assets/fotos/g2268.webp)
+- #mapa/4146 · Merkins Waller · Zona · [g2268](assets/fotos/g2268.webp)
+- #mapa/4147 · Fishing Spot · Zona · [g2268](assets/fotos/g2268.webp)
+- #mapa/4148 · Clemens Point · Tema · [atlas901](https://www.gtabase.com/red-dead-redemption-2/missions/the-new-south)
+- #mapa/4149 · Shady Belle · Zona · [ft7](assets/fotos/ft7.webp)
+- #mapa/4150 · Guthrie Farm · Zona · [ft12](assets/fotos/ft12.webp)
+- #mapa/4151 · Osso de dinossauro · 01 · Local · [campodinosaurbones3](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dinosaur-bone-3.jpg)
+- #mapa/4152 · Osso de dinossauro · 02 · Local · [campodinosaurbones4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dinosaur-bone-4.jpg)
+- #mapa/4153 · Osso de dinossauro · 03 · Local · [campodinosaurbones5](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dinosaur-bone-5.jpg)
+- #mapa/4154 · Osso de dinossauro · 04 · Local · [campodinosaurbones1](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dinosaur-bone-1.jpg)
+- #mapa/4155 · Osso de dinossauro · 05 · Local · [campodinosaurbones21](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dinosaur-bone-location-21-3.jpg)
+- #mapa/4156 · Osso de dinossauro · 06 · Local · [campodinosaurbones17](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dinosaur-bone-location-17-3.jpg)
+- #mapa/4157 · Osso de dinossauro · 07 · Local · [campodinosaurbones19](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dinosaur-bone-location-19-3.jpg)
+- #mapa/4158 · Osso de dinossauro · 08 · Local · [campodinosaurbones6](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dinosaur-bone-6-1.jpg)
+- #mapa/4159 · Osso de dinossauro · 09 · Local · [campodinosaurbones28](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dinosaur-bone-location-28-3.jpg)
+- #mapa/4160 · Osso de dinossauro · 10 · Local · [campodinosaurbones27](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dinosaur-bone-location-27-3.jpg)
+- #mapa/4161 · Osso de dinossauro · 11 · Local · [campodinosaurbones23](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dinosaur-bone-location-23-3.jpg)
+- #mapa/4162 · Osso de dinossauro · 12 · Local · [campodinosaurbones24](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dinosaur-bone-location-24-3.jpg)
+- #mapa/4163 · Osso de dinossauro · 13 · Local · [campodinosaurbones16](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dinosaur-bone-location-16-3.jpg)
+- #mapa/4164 · Osso de dinossauro · 14 · Local · [campodinosaurbones13](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dinosaur-bone-location-13-3.jpg)
+- #mapa/4165 · Osso de dinossauro · 15 · Local · [campodinosaurbones15](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dinosaur-bone-location-15-3.jpg)
+- #mapa/4166 · Osso de dinossauro · 16 · Local · [campodinosaurbones11](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dinosaur-bone-location-11-3.jpg)
+- #mapa/4167 · Osso de dinossauro · 17 · Local · [campodinosaurbones12](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dinosaur-bone-location-12-3.jpg)
+- #mapa/4168 · Osso de dinossauro · 18 · Local · [campodinosaurbones10](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dinosaur-bone-location-10-3.jpg)
+- #mapa/4169 · Osso de dinossauro · 19 · Local · [campodinosaurbones14](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dinosaur-bone-location-14-3.jpg)
+- #mapa/4170 · Osso de dinossauro · 20 · Local · [campodinosaurbones9](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dinosaur-bone-location-9-3.jpg)
+- #mapa/4171 · Osso de dinossauro · 21 · Local · [campodinosaurbones7](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dinosaur-bone-location-7-3.jpg)
+- #mapa/4172 · Osso de dinossauro · 22 · Local · [campodinosaurbones8](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dinosaur-bone-location-8-3.jpg)
+- #mapa/4173 · Osso de dinossauro · 23 · Local · [campodinosaurbones18](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dinosaur-bone-location-18-3.jpg)
+- #mapa/4174 · Osso de dinossauro · 24 · Local · [campodinosaurbones22](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dinosaur-bone-location-22-3.jpg)
+- #mapa/4175 · Osso de dinossauro · 25 · Local · [campodinosaurbones2](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dinosaur-bone-2.jpg)
+- #mapa/4176 · Osso de dinossauro · 26 · Local · [campodinosaurbones20](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dinosaur-bone-location-20-3.jpg)
+- #mapa/4177 · Osso de dinossauro · 27 · Local · [campodinosaurbones25](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dinosaur-bone-location-25-3.jpg)
+- #mapa/4178 · Osso de dinossauro · 28 · Local · [campodinosaurbones26](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dinosaur-bone-location-26-3.jpg)
+- #mapa/4179 · Osso de dinossauro · 29 · Local · [campodinosaurbones30](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dinosaur-bone-location-30-3.jpg)
+- #mapa/4180 · Osso de dinossauro · 30 · Local · [campodinosaurbones29](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dinosaur-bone-location-29-3.jpg)
+- #mapa/4181 · Apanhador de sonhos · 01 · Local · [campodreamcatchers20](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dreamcatcher-location-20-3.jpg)
+- #mapa/4182 · Apanhador de sonhos · 02 · Local · [campodreamcatchers1](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dreamcatcher-location-1-3.jpg)
+- #mapa/4183 · Apanhador de sonhos · 03 · Local · [campodreamcatchers18](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dreamcatcher-location-18-3.jpg)
+- #mapa/4184 · Apanhador de sonhos · 04 · Local · [campodreamcatchers19](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dreamcatcher-location-19-3.jpg)
+- #mapa/4185 · Apanhador de sonhos · 05 · Local · [campodreamcatchers15](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dreamcatcher-location-15-3.jpg)
+- #mapa/4186 · Apanhador de sonhos · 06 · Local · [campodreamcatchers9](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dreamcatcher-location-9-3.jpg)
+- #mapa/4187 · Apanhador de sonhos · 07 · Local · [campodreamcatchers12](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dreamcatcher-location-12-3.jpg)
+- #mapa/4188 · Apanhador de sonhos · 08 · Local · [campodreamcatchers14](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dreamcatcher-location-14-3.jpg)
+- #mapa/4189 · Apanhador de sonhos · 09 · Local · [campodreamcatchers16](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dreamcatcher-location-16-3.jpg)
+- #mapa/4190 · Apanhador de sonhos · 10 · Local · [campodreamcatchers17](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dreamcatcher-location-17-3.jpg)
+- #mapa/4191 · Apanhador de sonhos · 11 · Local · [campodreamcatchers8](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dreamcatcher-location-8-3.jpg)
+- #mapa/4192 · Apanhador de sonhos · 12 · Local · [campodreamcatchers13](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dreamcatcher-location-13-3.jpg)
+- #mapa/4193 · Apanhador de sonhos · 13 · Local · [campodreamcatchers7](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dreamcatcher-location-7-3.jpg)
+- #mapa/4194 · Apanhador de sonhos · 14 · Local · [campodreamcatchers10](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dreamcatcher-location-10-3.jpg)
+- #mapa/4195 · Apanhador de sonhos · 15 · Local · [campodreamcatchers6](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dreamcatcher-location-6-3.jpg)
+- #mapa/4196 · Apanhador de sonhos · 16 · Local · [campodreamcatchers5](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dreamcatcher-location-5-3.jpg)
+- #mapa/4197 · Apanhador de sonhos · 17 · Local · [campodreamcatchers3](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dreamcatcher-location-3-3.jpg)
+- #mapa/4198 · Apanhador de sonhos · 18 · Local · [campodreamcatchers4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dreamcatcher-location-4-3.jpg)
+- #mapa/4199 · Apanhador de sonhos · 19 · Local · [campodreamcatchers2](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dreamcatcher-location-2-3.jpg)
+- #mapa/4200 · Apanhador de sonhos · 20 · Local · [campodreamcatchers11](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-dreamcatcher-location-11-3.jpg)
+- #mapa/4201 · Gravura · 01 · Local · [camporockcarving1](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-rock-carving-location-1-3.jpg)
+- #mapa/4202 · Gravura · 02 · Local · [camporockcarving2](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-rock-carving-location-2-3.jpg)
+- #mapa/4203 · Gravura · 03 · Local · [camporockcarving4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-rock-carving-location-4-3.jpg)
+- #mapa/4204 · Gravura · 04 · Local · [camporockcarving3](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-rock-carving-location-3-3.jpg)
+- #mapa/4205 · Gravura · 05 · Local · [camporockcarving10](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-rock-carving-location-10-3.jpg)
+- #mapa/4206 · Gravura · 06 · Local · [camporockcarving9](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-rock-carving-location-9-3.jpg)
+- #mapa/4207 · Gravura · 07 · Local · [camporockcarving8](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-rock-carving-location-8-3.jpg)
+- #mapa/4208 · Gravura · 08 · Local · [camporockcarving5](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-rock-carving-location-5-3.jpg)
+- #mapa/4209 · Gravura · 09 · Local · [camporockcarving6](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-rock-carving-location-6-3.jpg)
+- #mapa/4210 · Gravura · 10 · Local · [camporockcarving7](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-rock-carving-location-7-3.jpg)
+- #mapa/4211 · Sepultura · 01 · Local · [campograve4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-grave-location-4-3.jpg)
+- #mapa/4212 · Sepultura · 02 · Local · [campograve2](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-grave-location-2-3.jpg)
+- #mapa/4213 · Sepultura · 03 · Local · [campograve3](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-grave-location-3-3.jpg)
+- #mapa/4214 · Sepultura · 04 · Local · [campograve7](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-grave-location-7-2.jpg)
+- #mapa/4215 · Sepultura · 05 · Local · [campograve1](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-grave-location-1-3.jpg)
+- #mapa/4216 · Sepultura · 06 · Local · [campograve8](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-grave-location-8-3.jpg)
+- #mapa/4217 · Sepultura · 07 · Local · [campograve7](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-grave-location-7-2.jpg)
+- #mapa/4218 · Sepultura · 08 · Local · [campograve5](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-grave-location-5-3.jpg)
+- #mapa/4219 · Sepultura · 09 · Local · [campograve9](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-grave-location-9-3.jpg)
+- #mapa/4407 · Ovos de jacaré · 01 · Tema · [campoeggs](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-exotic-gator-eggs.jpg)
+- #mapa/4408 · Ovos de jacaré · 02 · Tema · [campoeggs](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-exotic-gator-eggs.jpg)
+- #mapa/4409 · Ovos de jacaré · 03 · Tema · [campoeggs](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-exotic-gator-eggs.jpg)
+- #mapa/4410 · Ovos de jacaré · 04 · Tema · [campoeggs](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-exotic-gator-eggs.jpg)
+- #mapa/4411 · Ovos de jacaré · 05 · Tema · [campoeggs](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-exotic-gator-eggs.jpg)
+- #mapa/4412 · Ovos de jacaré · 06 · Tema · [campoeggs](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-exotic-gator-eggs.jpg)
+- #mapa/4413 · Ovos de jacaré · 07 · Tema · [campoeggs](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-exotic-gator-eggs.jpg)
+- #mapa/4414 · Ovos de jacaré · 08 · Tema · [campoeggs](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-exotic-gator-eggs.jpg)
+- #mapa/4415 · Ovos de jacaré · 09 · Tema · [campoeggs](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-exotic-gator-eggs.jpg)
+- #mapa/4416 · Ovos de jacaré · 10 · Tema · [campoeggs](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-exotic-gator-eggs.jpg)
+- #mapa/4417 · Ovos de jacaré · 11 · Tema · [campoeggs](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-exotic-gator-eggs.jpg)
+- #mapa/4418 · Ovos de jacaré · 12 · Tema · [campoeggs](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-exotic-gator-eggs.jpg)
+- #mapa/4419 · Ovos de jacaré · 13 · Tema · [campoeggs](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-exotic-gator-eggs.jpg)
+- #mapa/4420 · Ovos de jacaré · 14 · Tema · [campoeggs](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-exotic-gator-eggs.jpg)
+- #mapa/4421 · Ovos de jacaré · 15 · Tema · [campoeggs](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-exotic-gator-eggs.jpg)
+- #mapa/4422 · Ovos de jacaré · 16 · Tema · [campoeggs](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-exotic-gator-eggs.jpg)
+- #mapa/4423 · Ovos de jacaré · 17 · Tema · [campoeggs](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-exotic-gator-eggs.jpg)
+- #mapa/4424 · Ovos de jacaré · 18 · Tema · [campoeggs](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-exotic-gator-eggs.jpg)
+- #mapa/4425 · Ovos de jacaré · 19 · Tema · [campoeggs](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-exotic-gator-eggs.jpg)
+- #mapa/4426 · Ovos de jacaré · 20 · Tema · [campoeggs](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-exotic-gator-eggs.jpg)
+- #mapa/4427 · Baú · 01 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4428 · Baú · 02 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4429 · Baú · 03 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4430 · Baú · 04 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4431 · Baú · 05 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4432 · Baú · 06 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4433 · Baú · 07 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4434 · Baú · 08 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4435 · Baú · 09 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4436 · Baú · 10 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4437 · Baú · 11 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4438 · Baú · 12 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4439 · Baú · 13 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4440 · Baú · 14 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4441 · Baú · 15 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4442 · Baú · 16 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4443 · Baú · 17 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4444 · Baú · 18 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4445 · Baú · 19 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4446 · Baú · 20 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4447 · Baú · 21 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4448 · Baú · 22 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4449 · Baú · 23 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4450 · Baú · 24 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4451 · Baú · 25 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4452 · Baú · 26 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4453 · Baú · 27 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4454 · Baú · 28 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4455 · Baú · 29 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4456 · Baú · 30 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4457 · Baú · 31 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4458 · Baú · 32 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4459 · Baú · 33 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4460 · Baú · 34 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4461 · Baú · 35 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4462 · Baú · 36 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4463 · Baú · 37 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4464 · Baú · 38 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4465 · Baú · 39 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4466 · Baú · 40 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4467 · Baú · 41 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4468 · Baú · 42 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4469 · Baú · 43 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4470 · Baú · 44 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4471 · Baú · 45 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4472 · Baú · 46 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4473 · Baú · 47 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4474 · Baú · 48 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4475 · Baú · 49 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4476 · Baú · 50 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4477 · Baú · 51 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4478 · Baú · 52 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4479 · Baú · 53 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4480 · Baú · 54 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4481 · Baú · 55 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4482 · Baú · 56 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4483 · Baú · 57 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4484 · Baú · 58 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4485 · Baú · 59 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4486 · Baú · 60 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4487 · Baú · 61 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4488 · Baú · 62 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4489 · Baú · 63 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4490 · Baú · 64 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4491 · Baú · 65 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4492 · Baú · 66 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4493 · Baú · 67 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4494 · Baú · 68 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4495 · Baú · 69 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4496 · Baú · 70 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4497 · Baú · 71 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4498 · Baú · 72 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4499 · Baú · 73 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4500 · Baú · 74 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4501 · Baú · 75 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4502 · Baú · 76 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4503 · Baú · 77 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4504 · Baú · 78 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4505 · Baú · 79 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4506 · Baú · 80 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4507 · Baú · 81 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4508 · Baú · 82 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4509 · Baú · 83 · Tema · [campotr4](https://www.powerpyx.com/wp-content/uploads/red-dead-redemption-2-treasure-map-location-poisonous-trail-1-4.jpg)
+- #mapa/4510 · Toca de lagostim · 01 · Tema · [g2268](assets/fotos/g2268.webp)
+- #mapa/4511 · Toca de lagostim · 02 · Tema · [g2268](assets/fotos/g2268.webp)
+- #mapa/4512 · Toca de lagostim · 03 · Tema · [g2268](assets/fotos/g2268.webp)
+- #mapa/4513 · Toca de lagostim · 04 · Tema · [g2268](assets/fotos/g2268.webp)
+- #mapa/4514 · Toca de lagostim · 05 · Tema · [g2268](assets/fotos/g2268.webp)
+- #mapa/4515 · Toca de lagostim · 06 · Tema · [g2268](assets/fotos/g2268.webp)
+- #mapa/4516 · Toca de lagostim · 07 · Tema · [g2268](assets/fotos/g2268.webp)
+- #mapa/4517 · Toca de lagostim · 08 · Tema · [g2268](assets/fotos/g2268.webp)
+- #mapa/4518 · Toca de lagostim · 09 · Tema · [g2268](assets/fotos/g2268.webp)
+- #mapa/4519 · Toca de lagostim · 10 · Tema · [g2268](assets/fotos/g2268.webp)
+- #mapa/4520 · Toca de lagostim · 11 · Tema · [g2268](assets/fotos/g2268.webp)
+- #mapa/4521 · Toca de lagostim · 12 · Tema · [g2268](assets/fotos/g2268.webp)
+- #mapa/4522 · Toca de lagostim · 13 · Tema · [g2268](assets/fotos/g2268.webp)
+- #mapa/4523 · Toca de lagostim · 14 · Tema · [g2268](assets/fotos/g2268.webp)
+- #mapa/4524 · Toca de lagostim · 15 · Tema · [g2268](assets/fotos/g2268.webp)
+- #mapa/4525 · Toca de lagostim · 16 · Tema · [g2268](assets/fotos/g2268.webp)
+- #mapa/4526 · Toca de lagostim · 17 · Tema · [g2268](assets/fotos/g2268.webp)
+- #mapa/5335 · Comboio descarrilado · Granite Pass · Tema · [ps9](assets/fotos/ps9.webp)

@@ -7,3 +7,7 @@ Reconstrução da aplicação com guia ilustrado, atlas, pesquisa, perfil local,
 ## v0.3.0 · 2026-12-28
 
 Atlas com 5351 locais e compêndio com 615 fichas ilustradas
+
+## v0.4.0 · 2026-12-29
+
+Fotografias locais e referências visuais nos 660 marcadores em falta do Atlas

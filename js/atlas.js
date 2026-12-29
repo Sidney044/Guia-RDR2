@@ -68,12 +68,13 @@ const escalaMapa=()=>Math.max(1,Math.min(80,zoom))
 function mapaDetalhe(){
  const d=locais[local]
  if(!d||!listaMapa.includes(local))return `<h3>Sem resultados</h3><p>Altera os filtros ou verifica as preferências de spoilers e conteúdo perturbador.</p>`+btn('limpaMapa','Repor filtros','refresh-cw','btn')
- const [nome,reg,t,x,y,pic,id,desc,fid,capitulo,,source]=d
+ const [nome,reg,t,x,y,pic,id,desc,fid,capitulo,,source,tipoFoto]=d
+ const legendaFoto=({Local:"Vista do local ou do acesso",Zona:"Vista de referência da zona",Tema:"Exemplo do tema · a vista pode ser de outro local",Pessoa:"Pessoa procurada",Missão:"Imagem da missão",Percurso:"Etapa do percurso"})[tipoFoto]
  const a=indice.get(fid),r=regioes[reg],texto=desc||dicasMapa[t]||''
  const sobre=a&&(t==='Fauna'?a.w:t==='Plantas'?a.info[0][1]:t==='Cartas de cigarros'?a.info[0][1]:'')
  const pos=user.rota.indexOf(local)
  return `<div class="tagMapa"><small>${reg} · ${t}</small>${btn('marcaMapa',marked('local-'+local)?'Retirar dos favoritos':'Guardar local',marked('local-'+local)?'bookmark-check':'bookmark')}</div>
- <h3>${esc(nome)}</h3>${pic?`<button class="localfoto" data-act="foto:${pic}">${imagem(pic,fotos[pic])}</button><small class="legenda">${esc(fotos[pic])}</small>`:''}
+ <h3>${esc(nome)}</h3>${pic?`<button class="localfoto" data-act="foto:${pic}">${imagem(pic,fotos[pic])}</button><small class="legenda">${legendaFoto?'<strong>'+legendaFoto+'</strong><br>':''}${esc(fotos[pic])}</small>`:''}
  <p>${esc(texto)} ${sobre?esc(sobre):''}</p>
  ${chegada(local)}<p class="indicacao">${cap(capitulo)} · ${grelhaMapa(x,y)} · ${t==='Fauna'||t==='Plantas'||t.includes('lendários')||t==='Cavalos selvagens'?'Zona de procura':'Referência aproximada'}</p>
  <div class="actions">${a?link(fichaUrl(a),'Abrir ficha','book-open'):fid.startsWith('breed-')?btn('verRaca', 'Ver pelagens','book-open','btn'):''}${link('artigo/'+id,'Ler guia')}</div>

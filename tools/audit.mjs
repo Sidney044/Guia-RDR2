@@ -1,3 +1,4 @@
+import sharp from 'sharp'
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
 import {createCanvas} from '@napi-rs/canvas'
@@ -28,7 +29,11 @@ for(const a of data.artigos){
  assert(data.temas.some(t=>t[0]===a.cat))
  for(const pic of data.galeriaArtigo[a.id]||[])if(typeof pic==='string')assert(data.fotos[pic])
 }
-for(const [,,,x,y,p,id] of data.locais)assert(x>0&&y>0&&x<100&&y<100&&(!p||data.fotos[p])&&data.artigos.some(a=>a.id===id))
+for(const [,,,x,y,p,id] of data.locais)assert(x>0&&y>0&&x<100&&y<100&&(p&&data.fotos[p])&&data.artigos.some(a=>a.id===id))
+for(const id of new Set(data.locais.map(row=>row[5]))) {
+ const image=await sharp('assets/fotos/'+id+'.webp').resize(8).raw().toBuffer()
+ assert(image.length>0,id)
+}
 assert.equal(Object.values(data.desafios).flat().length,90)
 assert.equal(data.missoes.flat().length,108)
 const strip=s=>s.normalize('NFD').replace(/[^a-zA-Z0-9]/g,'').toLowerCase()
