@@ -1,6 +1,6 @@
 # Guia do Oeste · Red Dead Redemption 2
 
-Webapp em português de Portugal para consultar durante o Modo História. Inclui 38 guias, 615 fichas ilustradas, 1043 imagens locais, um atlas com 5 351 pontos e zonas, comparadores, listas e quatro PDF. É um projecto independente de fãs para uso pessoal e não comercial.
+Webapp em português de Portugal para consultar durante o Modo História. Inclui 38 guias, 615 fichas ilustradas, 1 296 imagens locais, um atlas com 5 351 pontos e zonas, comparadores, listas e quatro PDF. É um projecto independente de fãs para uso pessoal e não comercial.
 
 ## Começar
 
@@ -47,3 +47,7 @@ A branch main recebe as alterações concluídas. Para uma nova edição, selecc
 O workflow [.github/workflows/versao.yml](.github/workflows/versao.yml) audita os PDF e publica os ZIP e os quatro livros numa GitHub Release em cada envio válido a main. Se a versão já pertencer a outro commit, acrescenta o número da execução à tag. Nenhuma tag é reescrita.
 
 Consulta [o estado e as limitações](PROGRESSO.md) e [os créditos](CREDITOS.md).
+
+## Guarda-roupa e dicas avançadas
+
+Abre #roupas para pesquisar os 432 registos do Modo História por nome, categoria, receita ou origem. Os 73 acessórios do compêndio partilham o progresso com as respectivas fichas. As variantes de cor estão agrupadas. O inventário inclui peças de missão e de edições especiais. Não inclui o catálogo de Red Dead Online. Abre #dicas para consultar 26 dicas por tema e capítulo. Estas duas secções são interactivas e estão disponíveis na aplicação offline.

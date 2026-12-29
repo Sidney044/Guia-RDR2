@@ -6,7 +6,7 @@ function cabecalho(){
  <button class="search" data-act="buscar" aria-label="Pesquisar no guia">${ic('search')}<span>Pesquisar no guia</span><kbd>/</kbd></button>
  <a class="icon favlink" href="#favoritos" aria-label="Favoritos" title="Favoritos">${ic('bookmark')}${user.fav.length?'<b></b>':''}</a>
  ${btn('perfil','Preferências','settings')}</div></div>`
- $('footer').innerHTML=`<div class="wrap bar">${logo}<a href="#livros">Livros e acesso offline</a><button data-act="creditos">Fontes e créditos</button><small>v0.5.0 · Guia de fãs</small>${btn('topo','Regressar ao topo','chevron-up')}</div>`
+ $('footer').innerHTML=`<div class="wrap bar">${logo}<a href="#livros">Livros e acesso offline</a><button data-act="creditos">Fontes e créditos</button><small>v0.6.0 · Guia de fãs</small>${btn('topo','Regressar ao topo','chevron-up')}</div>`
 }
 const progress=(done,total)=>`<div class="progress"><span style="width:${total?done/total*100:0}%"></span></div>`
 const heading=(title,extra='')=>`<div class="heading"><h2>${title}</h2><i></i>${extra}</div>`
@@ -19,6 +19,7 @@ function linha(a){
 const leitura=a=>Math.max(1,Math.ceil(a.sections.flat().join(' ').split(' ').length/180))
 const listas=ids=>ids.map(id=>artigo(id)).filter(Boolean).map(linha).join('')
 const cover=(t,d,p,tag='Guia do Oeste')=>`<section class="cover">${imagem(p)}<div class="wrap"><small class="eyebrow">${tag}</small><h1>${t}</h1><p>${d}</p></div></section>`
+const atalhosOeste=()=>`<div class="novas"><a class="paper" href="#roupas">${thumb('roupas/20')}<div><small>Roupa e acessórios</small><strong>Guarda-roupa</strong></div></a><a class="paper" href="#dicas">${thumb('g3714')}<div><small>Capítulo a capítulo</small><strong>Dicas avançadas</strong></div></a></div>`
 function home(){
  const vistos=user.hist.filter(artigo).slice(0,3),dia=Math.floor(Date.now()/86400000)
  const recomendados=user.cap===1?[31,3,4]:user.cap===2?[32,1,2]:user.cap<=4?[14,13,15]:[23,24,30]
@@ -33,7 +34,7 @@ function home(){
  <div class="slider">${btn('anterior','Fotografia anterior','chevron-left')}<div aria-live="polite"><strong>${pad(slide+1)}</strong><i><b style="width:${(slide+1)*20}%"></b></i>05</div>${btn('seguinte','Fotografia seguinte','chevron-right')}</div>
  <button class="heroZoom" data-act="foto:${slides[slide]}" aria-label="Ampliar fotografia">${ic('expand')}</button>
  </div></section>
- <div class="wrap home">
+ <div class="wrap home">${atalhosOeste()}
  ${heading('Explora por tema',link('guias','Ver todos os guias'))}
  <div class="topics">${temas.slice(0,5).map(([key,title,icon,pic])=>`<a href="#guias/${key}" class="topic">${imagem(pic)}<span class="topicIcon">${ic(icon)}</span><div><h3>${title}</h3><span>${artigos.filter(a=>a.cat===key).length} guias ${ic('arrow-right')}</span></div></a>`).join('')}</div>
  <div class="columns"><section>${heading(vistos.length?'Últimas leituras':'Por onde começar',link('artigo/32','Ganhar vantagem'))}${listas(vistos.length?vistos:recomendados)}</section>
@@ -44,7 +45,7 @@ function home(){
 function guias(){
  const t=category(param)
  return cover(t?.[1]||'Todos os guias',t?.[4]||'Escolhe um tema, procura uma dúvida ou filtra pelo teu capítulo.',t?.[3]||'pdc14','Biblioteca')+
- `<div class="wrap zone"><div class="filters">
+ `<div class="wrap zone">${atalhosOeste()}<div class="filters">
  <label class="input">${ic('search')}<input type="search" placeholder="Procurar um guia…" aria-label="Procurar um guia" id="query"></label>
  <select aria-label="Tema" id="tema"><option value="">Todos os temas</option>${temas.map(([k,v])=>`<option value="${k}" ${k===param?'selected':''}>${v}</option>`).join('')}</select>
  <select aria-label="Capítulo" id="capitulos"><option value="">Todos os capítulos</option>${[1,2,3,4,5,6,7,8].map(x=>`<option value="${x}">Até ao ${cap(x)}</option>`).join('')}</select>

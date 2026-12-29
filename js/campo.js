@@ -23,7 +23,7 @@ function resultadoCampo(a){
  return `<a href="#${fichaUrl(a)}" class="cartao ${a.g}">${imagem(a.p,a.n,'loading="lazy"')}<div><small>${marked(campoCheck(a))?'✓ ':''}${esc(a.sub)}${a.num?' · '+pad(a.num):''}</small><h3>${esc(a.n)}</h3>${a.n!==a.en?'<p>'+esc(a.en)+'</p>':''}</div></a>`
 }
 function menuCampo(){
- return `<div class="wrap zone">${heading('Colecções do Modo História',link('progresso/total','Requisitos dos 100%'))}<p>Assinala cada descoberta na sua ficha. Uma raça conta uma vez, mesmo que registes várias pelagens. O progresso é pessoal e independente do contador oficial do jogo.</p><div class="grelhaCampo principal">${Object.entries(secoes).map(([k,n],i)=>{
+ return `<div class="wrap zone">${atalhosOeste()}${heading('Colecções do Modo História',link('progresso/total','Requisitos dos 100%'))}<p>Assinala cada descoberta na sua ficha. Uma raça conta uma vez, mesmo que registes várias pelagens. O progresso é pessoal e independente do contador oficial do jogo.</p><div class="grelhaCampo principal">${Object.entries(secoes).map(([k,n],i)=>{
  const a=coleccao(k),total=k==='cavalos'?19:a.length,done=k==='cavalos'?new Set(a.filter(x=>marked(campoCheck(x))).map(x=>x.breed)).size:a.filter(x=>marked(campoCheck(x))).length
  return `<a href="#compendio/${k}" class="cartao ${k}">${imagem(['fa94','fp19','fb29',a.find(x=>x.en==='White Arabian Horse')?.p,'fw31','fe0','fg2','fc29'][i],n)}<div><small>${done} / ${total} ${k==='cavalos'?'raças · '+a.length+' pelagens':'registos'}</small><h3>${n}</h3>${progress(done,total)}</div></a>`
  }).join('')}</div>${heading('Ferramentas e listas')}${tabs(Object.fromEntries(Object.entries(toolsMenu).filter(([k])=>!secoes[k]&&k!=='indice')),'')}${favoritosCampo()}</div>`

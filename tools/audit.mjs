@@ -4,9 +4,13 @@ import assert from 'node:assert/strict'
 import {createCanvas} from '@napi-rs/canvas'
 import {getDocument} from 'pdfjs-dist/legacy/build/pdf.mjs'
 import vm from 'node:vm'
-const keys=['guia','roteiros','catalogo','imagens','desafios','fichas','atlas']
+const keys=['guia','roteiros','catalogo','imagens','desafios','fichas','atlas','roupas']
 const ctx=vm.createContext({})
-const data=vm.runInContext(keys.map(k=>fs.readFileSync('data/'+k+'.js','utf8')).join('\n')+'\n;({artigos,fotos,locais:marcadores,fichasCampo,temas,missoes,desafios,fontes,galeriaArtigo})',ctx)
+const data=vm.runInContext(keys.map(k=>fs.readFileSync('data/'+k+'.js','utf8')).join('\n')+'\n;({artigos,guardaRoupa,fotos,locais:marcadores,fichasCampo,temas,missoes,desafios,fontes,galeriaArtigo})',ctx)
+for(const x of data.guardaRoupa){
+ assert(x.n&&x.c&&x.o&&x.d&&(!x.p||data.fotos[x.p]),x.n)
+ if(x.set)assert(data.guardaRoupa.some(v=>v.n===x.set),x.set)
+}
 const ids=new Set(data.fichasCampo.map(a=>a.id))
 assert.equal(ids.size,data.fichasCampo.length)
 for(const [k,n] of Object.entries({fauna:178,peixes:30,armas:64,cavalos:71,plantas:43,equipamento:79,gangues:6,cartas:144})){

@@ -31,3 +31,12 @@ Capturas de Red Dead Redemption 2, Rockstar Games. As 152 imagens adicionais sã
 ## Capturas de localização · v0.5.0
 
 Capturas de Red Dead Redemption 2 © Rockstar Games. [Shacknews](https://www.shacknews.com/article/108260/all-cigarette-card-locations-in-red-dead-redemption-2) para os pontos de recolha das cartas e [PowerPyx](https://www.powerpyx.com/red-dead-redemption-2-stranger-missions-walkthrough/) para as cenas de missão. [Créditos por imagem](CAPTURAS.md).
+
+## Guarda-roupa e estratégias · v0.6.0
+
+Imagens de Red Dead Redemption 2 © Rockstar Games. Os endereços individuais estão em data/roupas.js. Os nomes em inglês facilitam a consulta do catálogo no jogo. As receitas e os preços são indicativos.
+
+- [PowerPyx · mostruário de conjuntos e peças](https://www.powerpyx.com/red-dead-redemption-2-all-outfits-clothing-showcase/) e [RDR2.org · chapéus e máscaras](https://www.rdr2.org/guides/secret-hats-locations-guide/) para as 253 imagens, mapas e indicações de recolha.
+- [Catálogo de vestuário](https://www.rdr2.org/guides/red-dead-redemption-2-all-outfits-guide/) e [receitas do armadilheiro](https://www.rdr2.org/guides/trapper-crafting-materials-guide/) para peças, conjuntos, preços e requisitos.
+- [Enzyme77 · inventário de chapéus](https://www.youtube.com/watch?v=ox6T7mPRveI) e [guia da comunidade Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2225987566) para variantes.
+- [Pedidos de companheiros](https://www.rdr2.org/guides/item-requests-guide/) e [guia de troféus](https://www.powerpyx.com/red-dead-redemption-2-trophy-guide-roadmap/) para os encontros opcionais.

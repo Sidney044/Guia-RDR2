@@ -12,8 +12,13 @@ function render(reset=false){
  document.body.classList.toggle('big',user.grande)
  document.body.classList.toggle('still',user.semMov)
  cabecalho()
- const pages={inicio:home,guias,artigo:()=>folha(artigo(param)),favoritos:()=>cover('Favoritos','Os guias que guardaste neste dispositivo.','pdc16')+`<div class="wrap zone">${user.fav.length?'<div class="duo">'+listas(user.fav)+'</div>':(favoritosCampo()?'':vazio('Ainda não tens favoritos','Usa o marcador junto ao título para guardar um guia.'))}${favoritosCampo()}</div>`,compendio:()=>ferramentas(),progresso:()=>jornada(),mapa:()=>atlas(),livros:()=>livros()}
+ const pages={roupas:roupaPagina,dicas:dicasAvancadas,inicio:home,guias,artigo:()=>folha(artigo(param)),favoritos:()=>cover('Favoritos','Os guias que guardaste neste dispositivo.','pdc16')+`<div class="wrap zone">${user.fav.length?'<div class="duo">'+listas(user.fav)+'</div>':(favoritosCampo()?'':vazio('Ainda não tens favoritos','Usa o marcador junto ao título para guardar um guia.'))}${favoritosCampo()}</div>`,compendio:()=>ferramentas(),progresso:()=>jornada(),mapa:()=>atlas(),livros:()=>livros()}
  $('main').innerHTML=(pages[page]||home)()
+ if(page==='roupas')ligarRoupa()
+ if(page==='dicas'){
+  $('#tipoDica').onchange=$('#faseDica').onchange=mostrarDicas
+  mostrarDicas()
+ }
  if($('#query'))filtrar()
  if(page==='mapa')ligaMapa()
  if(page==='compendio')ligarCampo()
@@ -27,7 +32,7 @@ function modal(title,body){
  if(!painel.open)painel.showModal()
 }
 function buscar(){
- modal('Pesquisar no guia',`<label class="input">${ic('search')}<input type="search" id="busca" autocomplete="off" placeholder="Ouro, cavalos, peles perfeitas…" aria-label="Pesquisar"></label><div id="sugestoes"></div>`)
+ modal('Pesquisar no guia',`<label class="input">${ic('search')}<input type="search" id="busca" autocomplete="off" placeholder="Ouro, cavalos, peles perfeitas…" aria-label="Pesquisar"></label><div class="actions">${link("roupas","Pesquisar roupa")}${link("dicas","Dicas avançadas")}</div><div id="sugestoes"></div>`)
  const input=$('#busca')
  input.oninput=()=>{
  const r=pesquisa(input.value),mais=sugestoesCampo(input.value)
@@ -51,7 +56,7 @@ function download(blob,name){
 }
 function mostrarFoto(p){
  if(!fotos[p])return
- const from=p.startsWith("capturas/")?new URL(origemFoto[p]).hostname:p.startsWith('campo')?'PowerPyx':p.startsWith('atlas')?'GTABase':origemFoto[p]?'Ficha do compêndio':p.startsWith('g')?'GTABase':p.startsWith('steam')?'Steam':'PlayStation'
+ const from=(p.startsWith("capturas/")||p.startsWith("roupas/"))?new URL(origemFoto[p]).hostname:p.startsWith('campo')?'PowerPyx':p.startsWith('atlas')?'GTABase':origemFoto[p]?'Ficha do compêndio':p.startsWith('g')?'GTABase':p.startsWith('steam')?'Steam':'PlayStation'
  lupa.innerHTML=btn('sairFoto','Fechar imagem','x')+imagem(p,fotos[p])+`<p>${esc(fotos[p])} <small>Rockstar Games · ${from}</small></p>`
  lupa.showModal()
 }
@@ -71,7 +76,7 @@ document.addEventListener('click',e=>{
  const [action,v]=b.dataset.act.split(':')
  const fn={
  buscar,perfil:preferencias,creditos,fechar:()=>painel.close(),sairFoto:()=>lupa.close(),foto:()=>mostrarFoto(v),
- menu:()=>modal('Guia do Oeste',`<nav class="mobile">${$('header nav').innerHTML}${link('favoritos','Favoritos')}${link('livros','Livro e acesso offline')}</nav>`),
+ menu:()=>modal('Guia do Oeste',`<nav class="mobile">${$('header nav').innerHTML}${link('roupas','Guarda-roupa')}${link('dicas','Dicas avançadas')}${link('favoritos','Favoritos')}${link('livros','Livro e acesso offline')}</nav>`),
  fav:()=>{toggle(user.fav,+v);const inside=painel.open;const q=$('#busca')?.value
  if(page==='favoritos')render();else {cabecalho();$$('[data-act="fav:'+v+'"]').forEach(x=>x.outerHTML=fav(artigo(v)))}
  if(inside&&q!==undefined)$('#busca')?.focus()
