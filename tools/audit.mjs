@@ -4,9 +4,14 @@ import assert from 'node:assert/strict'
 import {createCanvas} from '@napi-rs/canvas'
 import {getDocument} from 'pdfjs-dist/legacy/build/pdf.mjs'
 import vm from 'node:vm'
-const keys=['guia','roteiros','catalogo','imagens','desafios','fichas','atlas','roupas']
+const keys=['guia','roteiros','catalogo','imagens','desafios','fichas','atlas','roupas','variantes']
 const ctx=vm.createContext({})
-const data=vm.runInContext(keys.map(k=>fs.readFileSync('data/'+k+'.js','utf8')).join('\n')+'\n;({artigos,guardaRoupa,fotos,locais:marcadores,fichasCampo,temas,missoes,desafios,fontes,galeriaArtigo})',ctx)
+const data=vm.runInContext(keys.map(k=>fs.readFileSync('data/'+k+'.js','utf8')).join('\n')+'\n;({artigos,variantesRoupa,origemFoto,guardaRoupa,fotos,locais:marcadores,fichasCampo,temas,missoes,desafios,fontes,galeriaArtigo})',ctx)
+assert.equal(new Set(data.variantesRoupa.map(a=>a.key)).size,data.variantesRoupa.length)
+for(const v of data.variantesRoupa){
+ assert(data.guardaRoupa[v.base]?.n===v.n&&v.cor&&v.d&&data.fotos[v.p]&&data.origemFoto[v.p]?.startsWith('https://'),v.n)
+ await sharp('assets/fotos/'+v.p+'.webp').resize(8).raw().toBuffer()
+}
 for(const x of data.guardaRoupa){
  assert(x.n&&x.c&&x.o&&x.d&&(!x.p||data.fotos[x.p]),x.n)
  if(x.set)assert(data.guardaRoupa.some(v=>v.n===x.set),x.set)

@@ -19,3 +19,7 @@ Fotografias locais e referências visuais nos 660 marcadores em falta do Atlas
 ## v0.6.0 · 2026-12-29
 
 Guarda-roupa com 432 registos e 26 dicas avançadas por capítulo
+
+## v0.7.0 · 2026-12-29
+
+Galeria de cores e variantes com 267 fichas visuais e 62 imagens novas

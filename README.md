@@ -1,6 +1,6 @@
 # Guia do Oeste · Red Dead Redemption 2
 
-Webapp em português de Portugal para consultar durante o Modo História. Inclui 38 guias, 615 fichas ilustradas, 1 296 imagens locais, um atlas com 5 351 pontos e zonas, comparadores, listas e quatro PDF. É um projecto independente de fãs para uso pessoal e não comercial.
+Webapp em português de Portugal para consultar durante o Modo História. Inclui 38 guias, 615 fichas ilustradas, 1 358 imagens locais, um atlas com 5 351 pontos e zonas, comparadores, listas e quatro PDF. É um projecto independente de fãs para uso pessoal e não comercial.
 
 ## Começar
 
@@ -51,3 +51,7 @@ Consulta [o estado e as limitações](PROGRESSO.md) e [os créditos](CREDITOS.md
 ## Guarda-roupa e dicas avançadas
 
 Abre #roupas para pesquisar os 432 registos do Modo História por nome, categoria, receita ou origem. Os 73 acessórios do compêndio partilham o progresso com as respectivas fichas. As variantes de cor estão agrupadas. O inventário inclui peças de missão e de edições especiais. Não inclui o catálogo de Red Dead Online. Abre #dicas para consultar 26 dicas por tema e capítulo. Estas duas secções são interactivas e estão disponíveis na aplicação offline.
+
+## Cores e variantes
+
+Em #roupas/variantes há 267 fichas visuais, incluindo 67 especiais. O filtro de cor usa a aparência nas capturas. A iluminação pode alterar os tons. As fichas mostram amostras do catálogo, acessórios, peças fabricadas e combinações. A cobertura das paletas de loja e das recompensas especiais é parcial. O progresso desta vista é independente da colecção de modelos e acompanha a exportação do perfil.

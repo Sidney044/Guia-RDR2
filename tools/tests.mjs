@@ -121,7 +121,7 @@ try{
   for(const f of files){const r=await fetch(f);if(!r.ok||!(await r.arrayBuffer()).byteLength)throw Error(f)}
  })
  await go('inicio');await snap('offline')
- const routes=await p.evaluate(()=>['inicio','roupas','dicas','compendio','guias','mapa','favoritos','livros',...Object.keys(toolsMenu).map(k=>'compendio/'+k),...Object.keys(goalsMenu).map(k=>'progresso/'+k),...artigos.map(a=>'artigo/'+a.id)])
+ const routes=await p.evaluate(()=>['inicio','roupas','roupas/variantes','dicas','compendio','guias','mapa','favoritos','livros',...Object.keys(toolsMenu).map(k=>'compendio/'+k),...Object.keys(goalsMenu).map(k=>'progresso/'+k),...artigos.map(a=>'artigo/'+a.id)])
  for(const width of [320,390,768,1024,1280,1366,1920]){
  await p.setViewportSize({width,height:width<450?844:880})
  for(const route of routes){
@@ -155,6 +155,19 @@ try{
  await p.selectOption('#catRoupa','Chapéus')
  assert(await p.locator('.peca').count()>50)
  assert(await p.evaluate(()=>document.body.scrollWidth<=innerWidth))
+ await p.evaluate(()=>{location.hash='#roupas/variantes'})
+ await p.waitForSelector('#corRoupa')
+ await p.selectOption('#corRoupa','Preto')
+ await p.fill('#nomeRoupa','Rambler Jacket')
+ assert.equal(await p.locator('.peca').count(),1)
+ await p.click('#limparRoupa')
+ await p.fill('#nomeRoupa','Nevada Hat')
+ await p.click('.peca .vitrine')
+ await p.locator('#lupa img').evaluate(img=>img.decode())
+ await p.keyboard.press('Escape')
+ await p.check('.peca input')
+ await p.selectOption('#estadoRoupa',{index:2})
+ assert.equal(await p.locator('.peca').count(),1)
  await p.evaluate(()=>{location.hash='#dicas'})
  await p.selectOption('#faseDica','0')
  assert(await p.locator('.conselho').count()>=24)

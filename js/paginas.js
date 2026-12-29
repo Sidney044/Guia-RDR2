@@ -6,7 +6,7 @@ function cabecalho(){
  <button class="search" data-act="buscar" aria-label="Pesquisar no guia">${ic('search')}<span>Pesquisar no guia</span><kbd>/</kbd></button>
  <a class="icon favlink" href="#favoritos" aria-label="Favoritos" title="Favoritos">${ic('bookmark')}${user.fav.length?'<b></b>':''}</a>
  ${btn('perfil','Preferências','settings')}</div></div>`
- $('footer').innerHTML=`<div class="wrap bar">${logo}<a href="#livros">Livros e acesso offline</a><button data-act="creditos">Fontes e créditos</button><small>v0.6.0 · Guia de fãs</small>${btn('topo','Regressar ao topo','chevron-up')}</div>`
+ $('footer').innerHTML=`<div class="wrap bar">${logo}<a href="#livros">Livros e acesso offline</a><button data-act="creditos">Fontes e créditos</button><small>v0.7.0 · Guia de fãs</small>${btn('topo','Regressar ao topo','chevron-up')}</div>`
 }
 const progress=(done,total)=>`<div class="progress"><span style="width:${total?done/total*100:0}%"></span></div>`
 const heading=(title,extra='')=>`<div class="heading"><h2>${title}</h2><i></i>${extra}</div>`

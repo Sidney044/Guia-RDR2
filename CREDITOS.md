@@ -40,3 +40,9 @@ Imagens de Red Dead Redemption 2 © Rockstar Games. Os endereços individuais es
 - [Catálogo de vestuário](https://www.rdr2.org/guides/red-dead-redemption-2-all-outfits-guide/) e [receitas do armadilheiro](https://www.rdr2.org/guides/trapper-crafting-materials-guide/) para peças, conjuntos, preços e requisitos.
 - [Enzyme77 · inventário de chapéus](https://www.youtube.com/watch?v=ox6T7mPRveI) e [guia da comunidade Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2225987566) para variantes.
 - [Pedidos de companheiros](https://www.rdr2.org/guides/item-requests-guide/) e [guia de troféus](https://www.powerpyx.com/red-dead-redemption-2-trophy-guide-roadmap/) para os encontros opcionais.
+
+## Cores e variantes · v0.7.0
+
+- [Guia de chapéus da comunidade Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2225987566) · 60 capturas de chapéus e máscaras. As fotografias têm os respectivos endereços em data/variantes.js.
+- [PowerPyx · A Fine Night of Debauchery](https://www.powerpyx.com/red-dead-redemption-2-a-fine-night-of-debauchery-walkthrough/) · fato de missão. [GTABase · edições especiais](https://www.gtabase.com/news/red-dead-redemption-2/red-dead-redemption-2-special-edition-ultimate-edition-pre-order-bonus-and-collector-s-box) · imagem promocional e condições de acesso.
+- [Recompensas opcionais](https://steamcommunity.com/sharedfiles/filedetails/?id=2002543938) e [casaco do conjunto The Farrier](https://www.reddit.com/r/RDR2/comments/10truap/). As outras imagens provêm do mostruário da v0.6.0. As descrições de cor são aproximações visuais. Red Dead Redemption 2 © Rockstar Games.

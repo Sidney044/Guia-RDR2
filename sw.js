@@ -1,4 +1,4 @@
-const id='guia-oeste-rdr2-9df375deb2a1d5f0'
+const id='guia-oeste-rdr2-209fc8441c51520d'
 const scope=self.registration.scope
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const r=await fetch('cache.json',{cache:'reload'})
