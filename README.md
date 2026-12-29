@@ -1,6 +1,6 @@
 # Guia do Oeste · Red Dead Redemption 2
 
-Webapp em português de Portugal para consultar durante o Modo História. Inclui 38 guias, 615 fichas ilustradas, 889 imagens locais, um atlas com 5 351 pontos e zonas, comparadores, listas e quatro PDF. É um projecto independente de fãs para uso pessoal e não comercial.
+Webapp em português de Portugal para consultar durante o Modo História. Inclui 38 guias, 615 fichas ilustradas, 1043 imagens locais, um atlas com 5 351 pontos e zonas, comparadores, listas e quatro PDF. É um projecto independente de fãs para uso pessoal e não comercial.
 
 ## Começar
 

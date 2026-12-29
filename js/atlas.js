@@ -69,7 +69,7 @@ function mapaDetalhe(){
  const d=locais[local]
  if(!d||!listaMapa.includes(local))return `<h3>Sem resultados</h3><p>Altera os filtros ou verifica as preferências de spoilers e conteúdo perturbador.</p>`+btn('limpaMapa','Repor filtros','refresh-cw','btn')
  const [nome,reg,t,x,y,pic,id,desc,fid,capitulo,,source,tipoFoto]=d
- const legendaFoto=({Local:"Vista do local ou do acesso",Zona:"Vista de referência da zona",Tema:"Exemplo do tema · a vista pode ser de outro local",Pessoa:"Pessoa procurada",Missão:"Imagem da missão",Percurso:"Etapa do percurso"})[tipoFoto]
+ const legendaFoto=({Recolha:"Captura do ponto de recolha",Pormenor:"Pormenor do local · recolha de uma carta",Local:"Vista do local ou do acesso",Zona:"Vista de referência da zona",Tema:"Exemplo do tema · a vista pode ser de outro local",Pessoa:"Pessoa procurada",Missão:"Imagem da missão",Percurso:"Etapa do percurso"})[tipoFoto] || (fid?'Imagem do compêndio · referência do alvo':'Imagem de referência')
  const a=indice.get(fid),r=regioes[reg],texto=desc||dicasMapa[t]||''
  const sobre=a&&(t==='Fauna'?a.w:t==='Plantas'?a.info[0][1]:t==='Cartas de cigarros'?a.info[0][1]:'')
  const pos=user.rota.indexOf(local)

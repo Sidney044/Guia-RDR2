@@ -140,6 +140,13 @@ try{
  await p.waitForSelector('.hero')
  assert(await p.evaluate(async()=>{await document.fonts.ready;return document.fonts.check('36px anton')&&document.querySelector('.hero img').naturalWidth>0}))
  await snap('portatil')
+ await p.evaluate(()=>{location.hash='#mapa/28'})
+ await p.waitForSelector('.localfoto img[src*="capturas/0028-"]',{state:'attached',timeout:6000})
+ await p.evaluate(()=>document.querySelector('.localfoto').click())
+ await p.waitForSelector('#lupa[open] img')
+ await p.locator('#lupa img').evaluate(img=>img.decode())
+ assert.match(await p.locator('#lupa').innerText(),/Jack Hall Gang/)
+ await p.keyboard.press('Escape')
  assert.deepEqual(errors,[])
  console.log('OK · Aplicação, modo portátil e ficheiros offline')
 }finally{await b.close();srv.close()}

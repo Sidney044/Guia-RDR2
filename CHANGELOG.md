@@ -11,3 +11,7 @@ Atlas com 5351 locais e compêndio com 615 fichas ilustradas
 ## v0.4.0 · 2026-12-29
 
 Fotografias locais e referências visuais nos 660 marcadores em falta do Atlas
+
+## v0.5.0 · 2026-12-29
+
+154 capturas de jogo para 186 marcadores e índice de coordenadas do Atlas

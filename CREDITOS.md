@@ -27,3 +27,7 @@ Os ícones temáticos provêm do [Game-icons.net](https://game-icons.net/), de L
 ## Fotografias do Atlas · v0.4.0
 
 Capturas de Red Dead Redemption 2, Rockstar Games. As 152 imagens adicionais são de GTABase (personagens, missões e actividades) e PowerPyx (coleccionáveis, ovos e percursos de tesouro). O [inventário por marcador](CAPTURAS.md) inclui as ligações às fontes e às imagens locais reaproveitadas. As legendas distinguem as vistas de referência.
+
+## Capturas de localização · v0.5.0
+
+Capturas de Red Dead Redemption 2 © Rockstar Games. [Shacknews](https://www.shacknews.com/article/108260/all-cigarette-card-locations-in-red-dead-redemption-2) para os pontos de recolha das cartas e [PowerPyx](https://www.powerpyx.com/red-dead-redemption-2-stranger-missions-walkthrough/) para as cenas de missão. [Créditos por imagem](CAPTURAS.md).
